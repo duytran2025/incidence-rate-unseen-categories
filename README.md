@@ -83,9 +83,7 @@ The overview flow chart and the detailed chart (input, process, output and quest
 ## Use of AI
 
 This work was built with AI assistance (Claude) for code and drafting. Every method choice, number and assumption is documented in
-`EXPLAIN_YOUR_WORK.md` and can be traced to a file in `outputs/`. Edit this paragraph so it states, in your own words, what you
-reviewed and changed.
-
+`EXPLAIN_YOUR_WORK.md` and can be traced to a file in `outputs/`.
 ## Known limitations
 
 See Section 5 of `METHOD.md`: unknown test sample size at prediction time, a single survey wave, noisy wording differences between
