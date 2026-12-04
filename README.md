@@ -93,4 +93,4 @@ This work was built with AI assistance (Claude and Gemini) for code and drafting
 * **Thin Canada data.** Twelve training rows; Canadian predictions lean on information pooled from other geographies and should be read with extra caution.
 * **Neighbour similarity differs.** Prediction rows have fewer close neighbours in training than training rows do; expect error somewhat above 0.072.
 * **LLM prior is the key dependency.** It must be generated the same way for prediction rows, cached, and never shown training outcomes.
-* **Next steps.** (1) more waves, to estimate drift and a time term; (2) richer, ensembled LLM priors, to cut the dominant error source; (3) active learning: run a real test only where the prediction interval straddles a decision threshold; (4) Air Conditioners AU to US application (Step 9); (5) reproducible repository (Step 10).
+* **Next steps.** (1) more waves, to estimate drift and a time term; (2) richer, ensembled LLM priors, to cut the dominant error source; (3) active learning: run a real test only where the prediction interval straddles a decision threshold.
