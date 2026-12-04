@@ -65,4 +65,10 @@ For each step: the objective, the assumption where one applies, the decision, wh
 | 9 Application | Estimate the US incidence for Air Conditioners | The typical Australia to US difference seen in paired categories, which depends on the Australian level, applies to Air Conditioners; no change over time | Anchor on the Australian 34.6%, add a shift learned from 75 categories seen in both countries, cross-check against a wording-only model | The category is measured in a neighbouring market, which is more informative than wording alone | Model-only prediction (57.6%) | Estimate 35.0%, interval 26.6% to 50.0% |
 | 10 Reproducibility | Let anyone rerun the work and get the same numbers | The same Python and package versions, and the cached LLM answers, are used; other machines may differ in the last digits | Pinned versions, one seed, cached LLM answers, a run script, a checker | The brief requires a reproducible solution | Notebooks run by hand | `python run_pipeline.py` |
 
-# 
+# Flow Chart - Overview of the steps
+
+<img width="1700" height="1963" alt="flowchart_overview" src="https://github.com/user-attachments/assets/23077457-2dc6-43b3-bca3-88b564868dc8" />
+
+# Flow Chart - Detailed
+
+<img width="2245" height="2089" alt="flowchart_detailed" src="https://github.com/user-attachments/assets/a981c5c3-65a7-4a4b-93d0-05dfa7966e75" />
