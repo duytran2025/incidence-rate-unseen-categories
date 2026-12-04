@@ -27,11 +27,8 @@ python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\
 pip install -r requirements.txt                        # exact versions used (Python 3.15.2)
 # put incidence_dataset.csv, prediction_set.csv, predictions_example.csv in data/ (or use --data-dir)
 python run_pipeline.py                                 # regenerates steps 1-9 into outputs/, roughly 10-15 minutes
-python check_submission.py                             # validates predictions.csv and the other files
 ```
-
-`make all` and `make check` do the same where `make` is available. `python run_pipeline.py --from-step 5` reruns only
-the model steps. Logs of each step are written to `logs/`.
+`python run_pipeline.py --from-step 5` reruns only the model steps. Logs of each step are written to `logs/`.
 
 ## What is where
 
@@ -46,8 +43,7 @@ the model steps. Logs of each step are written to `logs/`.
 | `llm_cache/` | the LLM prior prompts and the answers used; step 3 reads them, so no API call is needed |
 | `data/` | raw data from the template (not modified) |
 | `requirements.txt`, `.python-version`, `seeds.csv` | exact environment and every place a random seed is set |
-| `run_pipeline.py`, `check_submission.py`, `Makefile` | regenerate and validate |
-| `MANIFEST.csv` | SHA-256 fingerprint of every file shipped |
+| `run_pipeline.py`| regenerate and validate |
 
 ## The pipeline
 
