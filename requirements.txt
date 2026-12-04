@@ -1,0 +1,8 @@
+# Exact versions used to produce the shipped results. Install with: pip install -r requirements.txt
+joblib==1.6.0
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+# Optional, only for non-default options (not used for the shipped results): sentence_transformers
