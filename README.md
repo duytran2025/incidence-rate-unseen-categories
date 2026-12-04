@@ -1,6 +1,6 @@
 # Predicting category incidence for unseen categories
 
-Given a category qualifier (the wording of a survey question), this repository predicts the incidence rate a real
+Given a category qualifier (the wording of a survey question) and a country, this repository predicts the incidence rate a real
 incidence test would return, with an 80% prediction interval, and answers the Air Conditioners (Australia to
 United States) question.
 
@@ -40,7 +40,7 @@ the model steps. Logs of each step are written to `logs/`.
 | `predictions.csv` | the deliverable: prediction_id, point_estimate, lower_80, upper_80 |
 | `METHOD.md` | the method and validation write-up |
 | `APPLICATION.md` | the Air Conditioners (Australia to US) answer and trust statement |
-| `EXPLAIN_YOUR_WORK.md` | the decision behind each step and questions to rehearse |
+| `EXPLAIN_THE_WORK.md` | the decision behind each step |
 | `src/` | one script per step (steps 1-9) plus the packaging script (step 10) |
 | `outputs/` | everything the scripts produced, one folder per step |
 | `llm_cache/` | the LLM prior prompts and the answers used; step 3 reads them, so no API call is needed |
@@ -82,9 +82,15 @@ The overview flow chart and the detailed chart (input, process, output and quest
 
 ## Use of AI
 
-This work was built with AI assistance (Claude) for code and drafting. Every method choice, number and assumption is documented in
-`EXPLAIN_YOUR_WORK.md` and can be traced to a file in `outputs/`.
+This work was built with AI assistance (Claude and Gemini) for code and drafting. Every method choice, number and assumption is documented in
+`EXPLAIN_THE_WORK.md` and can be traced to a file in `outputs/`.
+
 ## Known limitations
 
-See Section 5 of `METHOD.md`: unknown test sample size at prediction time, a single survey wave, noisy wording differences between
-categories, thin Canadian data, prediction-set neighbours that differ from the validation ones, and dependence on the LLM prior.
+* **Test sample size unknown at prediction time.** Intervals assume a typical n (about 1633). A smaller real test is noisier; the interval function accepts n as an input.
+* **One wave only.** There is no time dimension, so we cannot test drift. Intervals describe the cross-section.
+* **Noisy wording differences.** Categories differ in recall window, price thresholds and 'which apply' options. 45 of 110 predictions are flagged for review (11 high priority).
+* **Thin Canada data.** Twelve training rows; Canadian predictions lean on information pooled from other geographies and should be read with extra caution.
+* **Neighbour similarity differs.** Prediction rows have fewer close neighbours in training than training rows do; expect error somewhat above 0.072.
+* **LLM prior is the key dependency.** It must be generated the same way for prediction rows, cached, and never shown training outcomes.
+* **Next steps.** (1) more waves, to estimate drift and a time term; (2) richer, ensembled LLM priors, to cut the dominant error source; (3) active learning: run a real test only where the prediction interval straddles a decision threshold; (4) Air Conditioners AU to US application (Step 9); (5) reproducible repository (Step 10).
