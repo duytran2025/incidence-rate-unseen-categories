@@ -1,6 +1,6 @@
-# 3. The validation split, the error we expect, and what the interval means
+# The validation split, the error we expect, and what the interval means
 
-## 3.1 Constructing the training/validation split from incidence_dataset.csv
+## Constructing the training/validation split from incidence_dataset.csv
 
 **Why the split matters.** The prediction set contains no category present in training. A validation split is only honest if it makes the same demand of the model: every validation row must be a category the model has not trained on.
 
@@ -15,7 +15,7 @@
 
 **What the primary split still lets through, on purpose.** Some validation categories have a similar-named neighbour in training (64-70 such families per split). That is realistic: 35.5% of prediction rows also have a close name-neighbour in training, against 45.0% of training rows. The prediction set is therefore slightly **less** favourable than our validation, which is why we expect real error to be a little higher than the cross-validation number.
 
-## 3.2 The error we expected before seeing results, and why
+## The error we expected before seeing results, and why
 
 This was written to `pre_registration.csv` (with a data fingerprint) before any model was scored.
 
@@ -29,7 +29,7 @@ This was written to `pre_registration.csv` (with a data fingerprint) before any 
 
 **What actually happened, honestly.** The final model came in at 0.0723, which is *better* than the pre-registered range. We did not move the range afterwards. Two reasons we do not simply celebrate it: (i) it is driven almost entirely by one feature group, the LLM prior, whose removal raises MAE by about 0.079 (ridge) and 0.070 (boosting), while no other group changes MAE by more than 0.003; (ii) the prior must be produced for the prediction rows in exactly the same way and without access to any training outcome. If that holds, the number is believable; if the prior leaks, it is not. This is the single largest assumption in the project.
 
-## 3.3 What the 80% interval represents
+## What the 80% interval represents
 
 > For a category-geography the model has not seen, the interval is the range within which we expect the incidence that **a new, real survey of that category and geography would return, at a typical sample size**, to fall about 80% of the time.
 
@@ -38,7 +38,7 @@ Three things that sentence does and does not say:
 * It is **averaged over rows**, with width that varies by row: wider where models disagree, where the category has no close neighbour and where predicted incidence is near the middle. Coverage is checked by subgroup, not only overall (worst subgroup gap 0.038 for the chosen method against 0.089 for a constant-width interval).
 * It is **conditional on the process staying the same**: one survey wave, the same question design and the same kind of unseen category. It does not cover a shift in time, a change of survey provider, or a category that is unlike anything in training.
 
-## 3.4 Which sources of uncertainty the interval captures, and how each behaves with more data
+## Which sources of uncertainty the interval captures, and how each behaves with more data
 
 | Source | What it is | Share of interval variance | Typical size (percentage points) | Shrinks with more data? | In the interval? |
 |---|---|---|---|---|---|
