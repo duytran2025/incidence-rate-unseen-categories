@@ -1,0 +1,60 @@
+STEP 5 - MODEL DEVELOPMENT AND SELECTION: REPORT
+================================================================
+Generated 2026-12-03 17:21.  833 training rows, 524 categories.
+
+1. METHOD
+   Eleven models were fitted from simple to rich (see model_scorecard.csv). Every model was scored on the same
+   held-out-category folds from Step 4, with hyperparameters, the neighbour target encoding and the ensemble
+   weights all chosen inside the training part of each fold (nested), so held-out categories never leak in.
+
+2. RESULT (primary scheme, whole categories held out; probability scale)
+   enet_all_nbr       MAE 0.0723   RMSE 0.0932    57.4% better than the naive baseline
+   stack_ensemble     MAE 0.0727   RMSE 0.0929    57.2% better than the naive baseline
+   hierarchical_EB    MAE 0.0732   RMSE 0.0951    56.9% better than the naive baseline
+   ridge_all_nbr      MAE 0.0735   RMSE 0.0954    56.7% better than the naive baseline
+   ridge_all          MAE 0.0744   RMSE 0.0963    56.2% better than the naive baseline
+   gbm_all_nbr        MAE 0.0758   RMSE 0.0968    55.3% better than the naive baseline
+   rf_all_nbr         MAE 0.0780   RMSE 0.0993    54.1% better than the naive baseline
+   ridge_structured   MAE 0.1519   RMSE 0.1830    10.5% better than the naive baseline
+   knn_embedding      MAE 0.1541   RMSE 0.1890     9.2% better than the naive baseline
+   geography_mean     MAE 0.1690   RMSE 0.1996     0.5% better than the naive baseline
+   global_mean        MAE 0.1698   RMSE 0.2004     0.0% better than the naive baseline
+
+   Naive baseline (global mean): 0.1698.   Noise floor: 0.0296.
+   Recommended final model: enet_all_nbr  (MAE 0.0723).
+   Simplest model within 1 standard error of the best: ridge_all (MAE 0.0744).
+
+3. STRESS TESTS FOR THE RECOMMENDED MODEL
+   Family-cluster scheme (no name-similar sibling in training): MAE 0.0758
+   Geography hold-out (a country the model never saw)        : MAE 0.0766
+   Expected error on the prediction set: between 0.072 (primary) and 0.076 (family-cluster),
+   because the prediction set has fewer close name-neighbours than the training set (see Step 4).
+
+4. PRE-REGISTERED EXPECTATION (H1 from Step 4)
+   Expected final-model MAE 0.08 to 0.10; observed 0.0723, which is BELOW (better than) the expected range.
+   The pre-registration is left unchanged; report the difference in the write-up.
+
+5. CALIBRATION OF THE POINT PREDICTIONS
+   enet_all_nbr: mean bias +0.0006, calibration slope 1.08 (1.00 is ideal).
+
+6. WHAT EACH FEATURE GROUP ADDS (ablation; positive change when dropped = the group helps)
+   llm_prior                    ridge +0.0791   gbm +0.0704   -> helps
+   wording                      ridge +0.0033   gbm +0.0007   -> helps
+   geography                    ridge +0.0024   gbm +0.0012   -> helps
+   category_name                ridge +0.0019   gbm -0.0000   -> no clear effect
+   neighbour_target_encoding    ridge +0.0010   gbm -0.0001   -> no clear effect
+   neighbour                    ridge +0.0009   gbm +0.0008   -> no clear effect
+   price                        ridge -0.0004   gbm +0.0000   -> no clear effect
+   semantic                     ridge -0.0014   gbm +0.0005   -> no clear effect
+
+   KEY FINDING: most of the accuracy gain comes from one group, 'llm_prior' (MAE rises by about
+   0.075 without it, against 0.006 for all other groups combined). The quality and provenance of
+   that feature is now the main risk: the prediction set must receive it in exactly the same way (same prompt,
+   same model, no access to the training outcomes), and the write-up should say so.
+
+7. NOTES AND LIMITS
+   - Intervals are NOT built here; Step 6 uses cv_predictions_models.csv to build calibrated intervals.
+   - hierarchical_EB is an empirical-Bayes version of the hierarchical model (partial pooling) written with
+     numpy because PyMC/Stan are not assumed to be installed; a full Bayesian fit is a possible extension.
+   - Differences smaller than the bootstrap standard error (model_selection.csv) should not be over-interpreted.
+   - The top ridge coefficients are in ridge_coefficients.csv for the interpretability argument.

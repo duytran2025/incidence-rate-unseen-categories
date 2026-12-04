@@ -1,0 +1,44 @@
+STEP 7 - FINAL FIT, PREDICTION AND FILE VALIDATION: REPORT
+==================================================================
+Generated 2026-12-03 17:51.
+
+1. WHAT WAS DONE
+   The enet_all_nbr (chosen in Step 5) was refitted on all 833 training rows, with settings tuned by an inner
+   grouped cross-validation that never saw the prediction rows, and used to predict the 110 prediction rows.
+   80% intervals come from the Step 6 interval function (method C_full_decomposition).
+
+2. EXPECTED ERROR (stated before seeing any true values for the prediction set)
+   Cross-validated MAE of enet_all_nbr on held-out categories (Step 5): 0.072 (primary scheme) and 0.076 when no
+   name-similar category is in training. So the typical miss on the probability scale is about 7.2 to 7.6
+   percentage points. The prediction set has fewer close name-neighbours than the training set (Step 4), so the
+   higher figure is the safer planning number; the noise floor from Step 2 is about 3 points.
+   Pre-registered expectation (Step 4, H1): MAE 0.08 to 0.1.
+
+3. WHAT THE INTERVAL REPRESENTS
+   An 80% prediction interval for the incidence a NEW real survey of that category-geography would return at a typical
+   sample size. It covers sampling noise (shrinks with more respondents), replicate / wording noise (does not shrink)
+   and model uncertainty (shrinks with more training categories and better features). It is NOT uncertainty about the
+   long-run true population rate. Cross-validated coverage in Step 6 was close to 80%.
+
+4. THE FILE
+   predictions.csv has 110 rows and the columns prediction_id, point_estimate, lower_80, upper_80.
+   Checks: 22 passed, 1 warnings, 0 failures (see validation_checks.csv).
+
+5. PREDICTIONS BY GEOGRAPHY (prediction set) vs TRAINING MEAN INCIDENCE
+   Australia        rows  42   mean 0.521 (range 0.222 to 0.908)   training mean 0.539
+   Canada           rows   2   mean 0.386 (range 0.385 to 0.387)   training mean 0.583
+   New Zealand      rows  32   mean 0.533 (range 0.181 to 0.904)   training mean 0.525
+   United Kingdom   rows  16   mean 0.574 (range 0.209 to 0.922)   training mean 0.600
+   United States    rows  18   mean 0.485 (range 0.268 to 0.852)   training mean 0.587
+
+6. TO READ BY HAND BEFORE SUBMITTING
+   sanity_review.csv lists 45 flagged rows (11 high priority) with reasons and wording, including the ids named in the plan
+   (P019, P011, P048, P021, P022). geography_consistency.csv compares the same category across countries;
+   1 categories differ by more than 20% and may reflect different wording.
+
+7. LIMITS
+   - The Step 5 ablation showed that most of the accuracy comes from the LLM prior. Its quality, and giving it to the
+     prediction rows in exactly the same way as to the training rows, is the main dependency.
+   - Intervals assume a typical sample size; a real test with a very small n would be noisier than shown.
+   - Error will be larger for categories unlike anything in training.
+   - The 'probability above threshold' file is a read-out of the interval, not a separately calibrated model.

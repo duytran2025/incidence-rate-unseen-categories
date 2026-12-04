@@ -1,0 +1,8 @@
+category_geography,n_rows,prediction_ids,point_estimate,lower_80,upper_80,identical_across_rows,note
+Car Leasing & Finance Services | Australia,2,"P014, P015",0.3348,0.2538,0.4369,True,same wording -> same prediction by design; the interval already includes the replicate noise that makes repeat surveys differ
+Deli / Pre-packaged meat | New Zealand,2,"P027, P028",0.7679,0.6439,0.8657,True,same wording -> same prediction by design; the interval already includes the replicate noise that makes repeat surveys differ
+Household Cleaners (Indoor) | Australia,3,"P042, P043, P044",0.8424,0.7286,0.9196,True,same wording -> same prediction by design; the interval already includes the replicate noise that makes repeat surveys differ
+"Mattresses, beds, and pillows | Australia",2,"P056, P057",0.6581,0.5363,0.7716,True,same wording -> same prediction by design; the interval already includes the replicate noise that makes repeat surveys differ
+Premium Cat Food | United States,2,"P074, P075",0.2756,0.1764,0.4177,True,same wording -> same prediction by design; the interval already includes the replicate noise that makes repeat surveys differ
+Premium Women's Clothing (Female only) | Australia,4,"P081, P082, P083, P084",0.6286,0.4862,0.7627,True,same wording -> same prediction by design; the interval already includes the replicate noise that makes repeat surveys differ
+Ticket Platforms | United Kingdom,2,"P099, P100",0.6713,0.5252,0.8007,True,same wording -> same prediction by design; the interval already includes the replicate noise that makes repeat surveys differ

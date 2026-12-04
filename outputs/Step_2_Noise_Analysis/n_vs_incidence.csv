@@ -1,0 +1,7 @@
+group,rows,intercept,slope,r_squared,spearman_n_vs_incidence
+ALL,833,6.773,-0.959,0.497,-0.727
+Australia,329,6.73,-0.847,0.625,-0.809
+Canada,12,7.321,-1.028,0.848,-0.93
+New Zealand,200,6.755,-0.956,0.807,-0.889
+United Kingdom,88,6.352,-1.186,0.477,-0.768
+United States,204,6.973,-1.13,0.504,-0.763

@@ -1,0 +1,12 @@
+factor,group_a,group_b,rows_a,rows_b,categories_a,categories_b,mean_logit_a,mean_logit_b,mean_incidence_a,mean_incidence_b,diff_logit,ci95_low,ci95_high,diff_points,ci_excludes_zero
+includes_open_likely,open-or-likely counts,Yes only,452,381,316,220,0.1541,0.4595,0.526,0.588,-0.3055,-0.4979,-0.0931,-6.208,True
+premium_luxury,premium / luxury,other,43,790,29,495,-0.3158,0.327,0.4255,0.5614,-0.6428,-0.8582,-0.4266,-13.5875,True
+gendered,gender-restricted,other,55,778,38,486,0.5939,0.2726,0.6135,0.5502,0.3214,-0.0599,0.6988,6.3343,False
+question_type,grocery conditional,simple,11,780,9,492,0.4796,0.2969,0.608,0.5545,0.1827,-0.2703,0.6031,5.3519,False
+question_type,multi option,simple,42,780,30,492,0.1881,0.2969,0.5382,0.5545,-0.1088,-0.4927,0.2749,-1.6272,False
+recall_window,12+ months,3 months or less,508,291,338,165,0.1389,0.5875,0.524,0.6116,-0.4486,-0.6703,-0.221,-8.7536,True
+geography_name,Australia,all other geographies,329,504,295,374,0.1896,0.3618,0.5387,0.5645,-0.1722,-0.2881,-0.0538,-2.5827,True
+geography_name,Canada,all other geographies,12,821,12,522,0.4699,0.2912,0.5825,0.5539,0.1787,-0.4713,0.8655,2.8614,False
+geography_name,New Zealand,all other geographies,200,633,181,446,0.1576,0.3368,0.5249,0.5637,-0.1792,-0.3195,-0.038,-3.8757,True
+geography_name,United Kingdom,all other geographies,88,745,86,490,0.6006,0.2575,0.6,0.5489,0.3431,0.0906,0.5991,5.1087,True
+geography_name,United States,all other geographies,204,629,190,432,0.4526,0.2423,0.5871,0.5437,0.2103,0.0653,0.3657,4.3314,True

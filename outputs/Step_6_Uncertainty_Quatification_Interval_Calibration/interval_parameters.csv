@@ -1,0 +1,16 @@
+parameter,value,meaning
+method,C_full_decomposition,chosen interval method
+level,0.8,nominal coverage
+n_typical,1632.73,typical respondent count used for the sampling variance
+tau2_replicate,0.02864,replicate variance from Step 2 (logit^2)
+gamma0_intercept,0.073676,model variance: constant
+gamma1_disagreement_sq,0.851087,model variance: per unit of disagreement^2
+gamma2_one_minus_similarity,0.0,model variance: per unit of (1 - nn similarity)
+gamma3_high_predicted_incidence,1.287945,"model variance: per unit of max(p - 0.5, 0)^2"
+geography_effect_United States,0.116696,extra model variance for United States (reference: Australia)
+geography_effect_New Zealand,0.061282,extra model variance for New Zealand (reference: Australia)
+geography_effect_United Kingdom,0.10154,extra model variance for United Kingdom (reference: Australia)
+geography_effect_Canada,0.252605,extra model variance for Canada (reference: Australia)
+q_lo,-1.180686,10th percentile of scaled residuals (conformal)
+q_hi,1.303529,90th percentile of scaled residuals (conformal)
+competent_models,enet_all_nbr;gbm_all_nbr;hierarchical_EB;rf_all_nbr;ridge_all;ridge_all_nbr,models whose spread is the disagreement measure

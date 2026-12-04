@@ -1,0 +1,8 @@
+scenario,mean_interval_width,change_vs_today_pct
+"Today: typical n, current model",0.2305,0.0
+Twice as many respondents per test,0.2296,-0.3673
+Ten times as many respondents per test,0.2289,-0.6624
+Unlimited respondents (no sampling noise),0.2288,-0.7363
+Model uncertainty halved (more categories / better features),0.1775,-22.9901
+Model uncertainty quartered,0.1429,-37.9925
+Unlimited respondents AND no model uncertainty (replicate-noise floor),0.0906,-60.6933

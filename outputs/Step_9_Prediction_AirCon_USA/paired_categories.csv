@@ -1,0 +1,80 @@
+category_name,geography_name_a,lg_a,k_a,sv_a,rm_a,pt_a,n_a,geography_name_u,lg_u,k_u,sv_u,rm_u,pt_u,n_u,d,excluded_because,included,ctype,home,ra,ru
+Air Fresheners & Home Fragrances,Australia,0.27076,1,0.00326,3.0,,1248.84,United States,0.66226,1,0.00649,3.0,,686.21,0.39151,,True,fmcg_care,False,-0.39501,-0.49716
+Alcohol Free Beer,Australia,-0.39398,1,0.00243,3.0,,1710.57,United States,-1.08969,1,0.00102,3.0,,5226.32,-0.69572,,True,fmcg_care,False,-0.17261,-0.33208
+Asian Foods & Condiments,Australia,0.70993,1,0.00457,3.0,,990.49,United States,0.39313,1,0.00212,3.0,,1960.07,-0.3168,,True,fmcg_care,False,0.01777,-0.39117
+Audio Content,Australia,0.72687,1,0.00446,12.0,,1020.34,United States,1.39776,1,0.0123,12.0,,511.78,0.67089,,True,digital_media,False,-0.46575,0.12267
+Baby and Child Products,Australia,-0.73039,1,0.00223,24.0,,2041.9,United States,-0.77984,2,0.00112,12.0,,4136.43,-0.04945,recall window differs (24 vs 12 months),False,other,False,-0.28839,-0.34089
+Beauty From Within Vitamins & Supplements,Australia,-0.8682,1,0.00453,3.0,,1059.47,United States,-1.04904,1,0.00133,3.0,,3907.3,-0.18084,,True,fmcg_care,False,-0.09722,-0.7453
+Beddings,Australia,-0.20731,1,0.00269,6.0,,1500.28,United States,1.57838,1,0.00493,36.0,,1431.9,1.7857,recall window differs (6 vs 36 months),False,home_durable,True,0.14493,0.37618
+Big and Tall Men's Clothing,Australia,-0.73666,1,0.00159,6.0,,2867.26,United States,-0.48038,1,0.00077,6.0,,5522.56,0.25629,,True,apparel_accessories,False,-0.3393,-0.18891
+Body Care,Australia,1.61594,1,0.00873,3.0,,828.28,United States,2.12161,1,0.00878,3.0,,1191.34,0.50567,,True,fmcg_care,False,0.16295,0.34394
+Bonding and Sealing,Australia,-0.30423,1,0.00251,12.0,,1631.5,United States,-0.13336,1,0.00539,12.0,,744.94,0.17087,,True,home_durable,True,0.42645,-0.45275
+Buy Now Pay Later Service,Australia,-0.23707,1,0.00255,12.0,,1593.3,United States,-0.37033,1,0.00141,12.0,,2936.98,-0.13327,,True,services_finance,False,0.07012,-0.62342
+Car Insurance,Australia,1.22942,1,0.00656,12.0,,871.34,United States,1.48249,1,0.01393,12.0,,476.19,0.25307,,True,services_finance,False,0.44695,0.40445
+Car Modifications,Australia,-0.63175,1,0.00225,60.0,,1962.76,United States,-0.29739,1,0.00151,60.0,,2700.62,0.33436,,True,other,False,0.72562,0.78158
+Cat Food,Australia,-0.65929,1,0.00213,3.0,,2087.19,United States,-0.61563,1,0.00145,3.0,,3021.58,0.04367,,True,fmcg_care,False,-0.3938,-0.49268
+Cat Treats,Australia,-0.94391,1,0.00164,3.0,,3018.94,United States,-0.82363,1,0.00119,3.0,,3966.55,0.12028,,True,fmcg_care,False,-0.49046,-0.63401
+Charities,Australia,0.7083,2,0.0044,12.0,,1029.94,United States,0.71048,2,0.00159,12.0,,3185.16,0.00219,,True,services_finance,False,-0.66926,-0.48551
+Children's Toys and Puzzles,Australia,0.15613,1,0.0033,12.0,,1220.66,United States,0.20694,1,0.0019,12.0,,2124.57,0.05081,,True,other,False,-0.14201,-0.48412
+Chocolate bars and blocks,Australia,1.51034,1,0.0077,3.0,,876.23,United States,1.34962,1,0.00416,3.0,,1469.75,-0.16072,,True,fmcg_care,False,0.21138,-0.5709
+Coffee,Australia,1.37325,2,0.00642,3.0,,968.54,United States,1.31646,1,0.00415,3.0,,1444.55,-0.0568,,True,fmcg_care,False,0.02389,0.00502
+Cream Cheese,Australia,0.1078,1,0.00306,3.0,,1309.22,United States,0.871,1,0.00778,3.0,,618.31,0.7632,,True,fmcg_care,False,0.13055,0.10612
+Creative tools,Australia,-0.04889,1,0.00213,12.0,,1882.06,United States,0.31137,1,0.00456,12.0,,899.24,0.36027,,True,digital_media,False,-0.20988,-0.23346
+Dating Apps & Services,Australia,-1.27022,1,0.0019,12.0,,3071.48,United States,-1.09083,1,0.00107,12.0,,4949.99,0.17938,,True,digital_media,False,-0.48548,-0.57611
+Dog Food,Australia,-0.36291,2,0.00257,3.0,,1610.66,United States,-0.23589,1,0.00163,3.0,,2495.79,0.12702,,True,fmcg_care,False,-0.54621,-0.56717
+Fast Food,Australia,1.58404,3,0.00666,3.0,,1144.84667,United States,2.7603,1,0.01094,3.0,,1632.73,1.17626,,True,fmcg_care,False,0.0623,1.06439
+Flooring,Australia,-0.58276,1,0.00225,24.0,,1930.6,United States,-0.37697,1,0.00125,24.0,,3322.34,0.20579,,True,home_durable,True,0.03007,-0.15081
+General Insurance,Australia,1.29364,1,0.00626,12.0,,945.47,United States,1.34484,1,0.01177,12.0,,517.91,0.0512,,True,services_finance,False,0.28435,0.14752
+Group Fitness,Australia,-0.34808,1,0.00219,12.0,,1882.79,United States,-0.48756,1,0.0014,12.0,,3025.12,-0.13949,,True,services_finance,False,0.38136,-0.18069
+Haircare,Australia,1.30693,1,0.00613,3.0,,972.67,United States,1.80588,1,0.00389,3.0,,2122.27,0.49895,,True,fmcg_care,False,-0.21925,0.17817
+Hats,Australia,0.3082,1,0.00334,12.0,,1225.91,United States,0.53092,1,0.00226,12.0,,1896.21,0.22272,,True,apparel_accessories,False,-0.30167,-0.00614
+Healthy Snacks,Australia,0.86181,1,0.00463,3.0,,1033.97,United States,0.93941,1,0.00319,3.0,,1552.6,0.07761,,True,fmcg_care,False,0.31047,-0.01653
+"Herbs, spices and seasonings",Australia,1.23598,1,0.0059,3.0,,970.97,United States,1.48757,1,0.00464,3.0,,1434.99,0.25158,,True,fmcg_care,False,-0.00054,-0.24164
+Homeware,Australia,1.23109,1,0.00484,12.0,,1180.14,United States,1.74423,1,0.00546,12.0,,1447.07,0.51314,,True,home_durable,True,0.30404,0.89969
+International Airlines,Australia,0.28074,1,0.00181,12.0,,2251.44,United States,-0.32438,1,0.00146,12.0,,2809.5,-0.60513,,True,services_finance,False,0.35247,-0.17959
+International Cruises,Australia,-0.41274,1,0.00174,24.0,,2392.14,United States,-0.30525,1,0.00146,24.0,,2795.33,0.1075,,True,services_finance,False,0.12512,0.2915
+International Money Transfer Services,Australia,-0.62174,2,0.00291,24.0,,1636.02,United States,-1.0254,1,0.00062,24.0,,8347.01,-0.40366,,True,services_finance,False,-0.24833,-0.15348
+Large Household Appliances,Australia,0.52045,2,0.00295,24.0,,1634.925,United States,0.61684,1,0.00621,24.0,,707.76,0.09639,,True,home_durable,True,0.18564,0.64467
+Laundry Care,Australia,1.49715,1,0.00758,3.0,,883.29,United States,2.05636,1,0.01878,3.0,,529.49,0.55921,,True,fmcg_care,False,0.06928,0.54374
+Luxury Leather Bags/Accessories,Australia,-0.78016,1,0.00209,36.0,,2224.5,United States,-0.27796,1,0.00122,24.0,100.0,3341.03,0.5022,recall window differs (36 vs 24 months); price threshold in only one country,False,apparel_accessories,False,0.03858,0.15412
+Makeup & Cosmetics,Australia,0.7195,1,0.00206,3.0,,2203.28,United States,0.74487,1,0.00243,3.0,,1888.7,0.02536,,True,fmcg_care,False,0.24222,0.42961
+Mobile Phone Services,Australia,1.14626,2,0.0047,12.0,,1236.775,United States,1.57417,1,0.00532,12.0,,1321.21,0.42791,,True,other,False,-0.54365,-0.63511
+Mortgages & Home Loans,Australia,-0.32741,3,0.00235,12.0,,1765.35333,United States,-0.49611,1,0.00122,12.0,,3472.88,-0.1687,,True,services_finance,False,0.0346,-0.25698
+New Cars,Australia,-0.27597,2,0.00158,36.0,,2897.75,United States,0.07445,1,0.00189,36.0,,2118.69,0.35042,,True,other,False,0.53993,0.79312
+Nutrition & Fitness Services,Australia,-0.05014,1,0.00283,12.0,,1415.6,United States,0.1194,1,0.00193,12.0,,2078.16,0.16954,,True,services_finance,False,-0.36833,-0.49186
+Online Car Marketplace,Australia,-0.69566,1,0.00218,36.0,,2061.9,United States,-0.8071,1,0.00124,36.0,,3782.84,-0.11144,,True,other,False,-0.76491,-0.83681
+Online Food Delivery,Australia,0.49034,1,0.00286,12.0,,1484.2,United States,0.46598,1,0.00226,12.0,,1866.13,-0.02436,,True,fmcg_care,False,0.06821,-0.05346
+Online Gambling,Australia,-0.4781,1,0.00212,12.0,,1997.57,United States,-0.55189,1,0.00117,12.0,,3685.76,-0.07379,,True,digital_media,False,-0.07928,-0.0998
+Online Retailer,Australia,1.25071,1,0.00612,12.0,,943.72,United States,2.30692,1,0.01873,12.0,,648.47,1.0562,,True,other,False,0.09191,1.04153
+Outdoor Pursuits Apparel,Australia,0.06535,1,0.0029,12.0,,1382.79,United States,0.42573,1,0.0021,12.0,,1989.79,0.36037,,True,apparel_accessories,False,-0.02887,0.26108
+Outdoor Pursuits Retailer,Australia,-0.02599,1,0.00248,12.0,,1615.33,United States,0.11846,1,0.00181,12.0,,2213.64,0.14445,,True,other,False,-0.52314,-0.63421
+Personal Banking,Australia,1.96794,2,0.00818,12.0,,1353.87,United States,2.4838,3,0.01031,12.0,,1563.66,0.51586,,True,services_finance,False,-0.79112,0.41992
+Personal Care Products,Australia,2.08802,1,0.01141,3.0,,893.38,United States,2.66077,1,0.02695,3.0,,607.7,0.57275,,True,fmcg_care,False,0.48993,0.75306
+Personal Loans Service,Australia,-0.74125,1,0.00169,36.0,,2707.74,United States,-0.67315,1,0.00089,36.0,,5031.22,0.06811,,True,services_finance,False,-0.35337,-0.68237
+Pest Control Products,Australia,0.05179,1,0.00297,3.0,,1348.43,United States,0.05356,1,0.00372,3.0,,1075.39,0.00177,,True,fmcg_care,False,-0.12748,-0.21689
+Pet Care,Australia,-0.12929,1,0.00253,12.0,,1590.02,United States,0.1935,1,0.00191,12.0,,2114.24,0.32279,,True,fmcg_care,False,-0.27073,-0.02852
+Pet Food,Australia,0.15998,1,0.00331,3.0,,1215.2,United States,0.44115,2,0.00211,3.0,,1994.185,0.28116,,True,fmcg_care,False,-0.17085,-0.15197
+Pop Music Artists,Australia,0.13302,1,0.00289,12.0,,1392.03,United States,0.30616,1,0.00182,12.0,,2254.86,0.17313,,True,digital_media,False,-0.15707,-0.11111
+Premium Cookware,Australia,0.13475,1,0.00257,36.0,,1561.38,United States,0.40347,1,0.00196,36.0,,2124.8,0.26871,,True,home_durable,True,0.53417,0.68681
+Premium Dog Food,Australia,-0.82712,1,0.00198,3.0,6.7,2384.65,United States,-0.70825,3,0.00104,3.0,10.0,6358.36,0.11887,,True,fmcg_care,False,0.12768,-0.0496
+Premium Wine,Australia,-0.33021,1,0.00184,3.0,13.4,2238.01,United States,-0.67744,1,0.00136,3.0,15.0,3280.15,-0.34723,,True,fmcg_care,False,0.02932,-0.41637
+Premium haircare (Female Only),Australia,0.06343,1,0.00325,3.0,26.8,1231.98,United States,0.15594,2,0.00176,3.0,25.0,2301.11,0.09251,,True,fmcg_care,False,0.34666,0.17321
+Real Estate Service,Australia,0.0831,2,0.00295,24.0,,1369.185,United States,0.42058,1,0.00026,24.0,,16256.91,0.33748,,True,home_durable,True,0.17823,0.34645
+Rugs,Australia,-0.10661,1,0.00182,24.0,,2200.17,United States,0.38959,1,0.00193,24.0,,2149.49,0.4962,,True,home_durable,True,0.35661,0.44739
+"Sandals, flip-flops & open-toed footwear",Australia,0.67865,1,0.00386,12.0,,1159.43,United States,0.69057,1,0.00239,12.0,,1881.37,0.01192,,True,apparel_accessories,False,-0.10775,0.12194
+Self Tan (Female Only),Australia,-0.56093,2,0.00181,12.0,,2406.29,United States,-0.81711,1,0.00131,12.0,,3590.8,-0.25618,,True,fmcg_care,False,-0.23707,-0.58996
+Skincare (Female Only),Australia,1.09536,4,0.00555,3.0,,1232.435,United States,1.22177,1,0.00405,3.0,,1404.55,0.12641,,True,fmcg_care,False,0.6165,-0.35646
+Social Media Platforms,Australia,1.56877,1,0.00793,12.0,,884.38,United States,2.0198,1,0.00656,12.0,,1474.56,0.45103,,True,digital_media,False,0.08911,1.00958
+Soft drinks,Australia,1.39797,1,0.00643,3.0,,978.66,United States,1.81751,1,0.00679,3.0,,1224.62,0.41954,,True,fmcg_care,False,0.83144,0.66119
+Sports Merchandise,Australia,0.31134,1,0.00194,12.0,,2117.42,United States,0.583,1,0.00229,12.0,,1902.87,0.27166,,True,apparel_accessories,False,0.36222,0.24525
+Sports beverages and powders,Australia,-0.15781,1,0.00245,3.0,,1641.32,United States,0.43284,1,0.006,3.0,,698.72,0.59065,,True,fmcg_care,False,0.07995,0.38873
+Sportswear,Australia,0.44723,1,0.0022,12.0,,1912.34,United States,0.80242,1,0.00171,12.0,,2732.43,0.35519,,True,apparel_accessories,False,-0.22057,0.05496
+Streaming Services,Australia,0.99922,1,0.0048,12.0,,1059.37,United States,1.28445,1,0.00365,12.0,,1614.81,0.28523,,True,digital_media,False,0.34601,0.33175
+Streetwear,Australia,1.10338,1,0.00602,12.0,,887.45,United States,1.61457,1,0.00434,12.0,,1666.36,0.51119,,True,apparel_accessories,False,0.88854,1.31778
+Sugar confectionery,Australia,0.94277,1,0.00538,3.0,,921.38,United States,1.2837,1,0.00378,3.0,,1559.05,0.34093,,True,fmcg_care,False,0.57679,0.56466
+Suncare,Australia,0.33304,2,0.00223,12.0,,1841.59,United States,0.40962,1,0.00208,12.0,,2003.32,0.07658,,True,fmcg_care,False,-0.29969,-0.30512
+"Underwear, socks, and basics",Australia,1.65675,1,0.00542,12.0,,1370.17,United States,2.09883,1,0.00684,6.0,,1503.06,0.44208,recall window differs (12 vs 6 months),False,apparel_accessories,False,0.10296,0.37234
+Virtual Assistants,Australia,0.22096,1,0.00307,12.0,,1317.4,United States,0.40396,1,0.00639,12.0,,651.41,0.18299,,True,digital_media,False,-0.37334,-0.28198
+Vitamins and Dietary Supplements,Australia,0.73854,3,0.00427,3.0,,1074.75,United States,0.94796,2,0.00299,3.0,,1665.285,0.20942,,True,fmcg_care,False,0.99531,0.5022
+Wine,Australia,0.41599,1,0.00367,3.0,,1136.32,United States,-0.03749,2,0.00171,3.0,,2341.14,-0.45348,,True,fmcg_care,False,0.15801,-0.25001
+Yoghurt,Australia,1.39696,1,0.00694,3.0,,906.61,United States,1.13843,1,0.00524,3.0,,1037.72,-0.25853,,True,fmcg_care,False,0.40061,-0.36445

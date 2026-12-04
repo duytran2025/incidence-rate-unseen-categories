@@ -1,0 +1,24 @@
+check,status,detail
+"columns are exactly prediction_id, point_estimate, lower_80, upper_80 (in that order)",PASS,"found ['prediction_id', 'point_estimate', 'lower_80', 'upper_80']"
+exactly 110 rows,PASS,110 rows
+prediction_ids are unique,PASS,110 unique of 110
+all three numeric columns are numeric,PASS,"{'point_estimate': 'float64', 'lower_80': 'float64', 'upper_80': 'float64'}"
+no missing or infinite values,PASS,0 bad cells
+0 <= lower_80,PASS,min lower 0.1134
+lower_80 < point_estimate,PASS,0 violations
+point_estimate < upper_80,PASS,0 violations
+upper_80 <= 1,PASS,max upper 0.9668
+"RE-READ FROM DISK: columns are exactly prediction_id, point_estimate, lower_80, upper_80 (in that order)",PASS,"found ['prediction_id', 'point_estimate', 'lower_80', 'upper_80']"
+RE-READ FROM DISK: exactly 110 rows,PASS,110 rows
+RE-READ FROM DISK: prediction_ids are unique,PASS,110 unique of 110
+RE-READ FROM DISK: all three numeric columns are numeric,PASS,"{'point_estimate': 'float64', 'lower_80': 'float64', 'upper_80': 'float64'}"
+RE-READ FROM DISK: no missing or infinite values,PASS,0 bad cells
+RE-READ FROM DISK: 0 <= lower_80,PASS,min lower 0.1134
+RE-READ FROM DISK: lower_80 < point_estimate,PASS,0 violations
+RE-READ FROM DISK: point_estimate < upper_80,PASS,0 violations
+RE-READ FROM DISK: upper_80 <= 1,PASS,max upper 0.9668
+file read back from disk equals the in-memory table (to 6 decimals),PASS,re-read with pandas
+LLM prior available for every prediction row,PASS,0 rows without it
+all point estimates lie inside the range seen in training,PASS,training range 0.047 to 0.999
+no category differs by more than 20 points across geographies,WARN,1 flagged in geography_consistency.csv
+repeated category-geographies get identical predictions,PASS,same wording

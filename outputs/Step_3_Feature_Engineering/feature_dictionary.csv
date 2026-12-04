@@ -1,0 +1,61 @@
+feature,group,kind,description,source,missing_values,uses_outcome
+recall_months,wording,numeric,"How far back the question asks, in months (first window found).","regex on question_text, then on qualifying options",blank when no window is stated; see recall_known,no
+recall_months_max,wording,numeric,"Longest window found anywhere in the question or options, in months.",regex on question_text and qualifying options,blank when no window is stated,no
+log_recall_months,wording,numeric,Natural log of recall_months (windows span 1 month to 5 years).,log(recall_months),blank when recall_months is blank,no
+recall_known,wording,binary,1 if a recall window could be read from the text.,recall_months is not blank,never missing,no
+n_windows_in_question,wording,count,Number of different time windows stated in the question text.,regex on question_text,never missing,no
+includes_open_likely,wording,binary,"1 if a 'No, but I am open or likely to...' answer also qualifies (expected to raise incidence).",Step 1 column includes_open_likely,never missing,no
+n_q,wording,count,Number of distinct qualifying options (after removing repeats).,Step 1 column n_q,never missing,no
+n_dq,wording,count,Number of distinct disqualifying options.,Step 1 column n_dq,never missing,no
+n_q_core,wording,count,Qualifying options excluding the open-or-likely ones.,n_q minus open-or-likely options,never missing,no
+multi_option_flag,wording,binary,1 if three or more core qualifying options (broad 'any of these' screener).,n_q_core >= 3,never missing,no
+which_apply_flag,wording,binary,1 if the question is a 'which of the following apply / best describes you' type.,regex on question_text,never missing,no
+grocery_conditional_flag,wording,binary,1 if qualifying requires being a household grocery shopper (caps incidence).,'grocery' in qualifying options,never missing,no
+has_note,wording,binary,1 if the question carries a '(Note: ...)' definition.,'(note' in question_text,never missing,no
+question_n_words,wording,count,Number of words in the question text including the note.,question_text,never missing,no
+mentions_future_flag,wording,binary,"1 if the question text itself talks about future intent (next, plan to, intend...).",regex on question_text,never missing,no
+gender_female_only,category_name,binary,Category name is tagged '(Female only)'.,regex on category_name,never missing,no
+gender_male_only,category_name,binary,Category name is tagged '(Male only)'.,regex on category_name,never missing,no
+gender_both_genders,category_name,binary,Category name is tagged '(Both genders)'.,regex on category_name,never missing,no
+name_mentions_women,category_name,binary,Name mentions women/ladies/female outside any bracket tag.,regex on category_name,never missing,no
+name_mentions_men,category_name,binary,Name mentions men/male outside any bracket tag.,regex on category_name,never missing,no
+premium_luxury_flag,category_name,binary,Name says premium / luxury / designer / high-end.,regex on category_name,never missing,no
+premium_in_question_flag,category_name,binary,Question or note says premium / luxury / designer.,regex on question_text,never missing,no
+midprice_flag,category_name,binary,Name says mid-priced / mid-range.,regex on category_name,never missing,no
+location_specific_flag,category_name,binary,Category or question names a place or says domestic/local (narrows the audience). Heuristic: spot-check parse_check.csv.,regex on category_name and question_text,never missing,no
+has_price_threshold,price,binary,1 if a price threshold is written in the question.,regex on question_text / options,never missing,no
+price_threshold_usd_approx,price,numeric,The threshold converted to USD with rough fixed rates (for ordering only).,regex + FX_TO_USD in this script,blank when no price is written,no
+log_price_threshold_usd,price,numeric,Natural log of price_threshold_usd_approx.,log(price_threshold_usd_approx),blank when no price is written,no
+price_is_upper_limit,price,binary,"1 if the threshold is a ceiling ('less than $400'), 0 if a floor or absent.",regex near the price,never missing,no
+geo_australia,geography,binary,1 if the row is for Australia.,geography_name,never missing,no
+geo_canada,geography,binary,1 if the row is for Canada.,geography_name,never missing,no
+geo_new_zealand,geography,binary,1 if the row is for New Zealand.,geography_name,never missing,no
+geo_united_kingdom,geography,binary,1 if the row is for United Kingdom.,geography_name,never missing,no
+geo_united_states,geography,binary,1 if the row is for United States.,geography_name,never missing,no
+emb_01,semantic,numeric,Component 1 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_02,semantic,numeric,Component 2 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_03,semantic,numeric,Component 3 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_04,semantic,numeric,Component 4 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_05,semantic,numeric,Component 5 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_06,semantic,numeric,Component 6 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_07,semantic,numeric,Component 7 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_08,semantic,numeric,Component 8 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_09,semantic,numeric,Component 9 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_10,semantic,numeric,Component 10 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_11,semantic,numeric,Component 11 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_12,semantic,numeric,Component 12 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_13,semantic,numeric,Component 13 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_14,semantic,numeric,Component 14 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_15,semantic,numeric,Component 15 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_16,semantic,numeric,Component 16 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_17,semantic,numeric,Component 17 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_18,semantic,numeric,Component 18 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_19,semantic,numeric,Component 19 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+emb_20,semantic,numeric,Component 20 of a 20-component tfidf text embedding of category name + question.,tfidf embedding of category_name + question_text (no outcomes used),never missing,no
+nn_top1_similarity,neighbour,numeric,Name similarity (0 to 1) to the single most similar OTHER training category. Low = no close relative.,cosine similarity of category-family names,never missing,no
+nn_topk_mean_similarity,neighbour,numeric,Mean similarity to the 5 most similar other training categories.,cosine similarity of category-family names,never missing,no
+family_siblings_in_train,neighbour,count,Number of other training categories in the same family (e.g. 'Skincare' for 'Skincare (Female Only)').,category_family match,never missing,no
+has_family_sibling_in_train,neighbour,binary,1 if at least one other training category shares the family.,family_siblings_in_train > 0,never missing,no
+llm_prior,llm_prior,numeric,An LLM's guess (0 to 1) of the share of adults in that country who qualify.,llm_prior_responses.csv (model answers to llm_prior_requests.csv),blank when no answer was supplied,no
+llm_prior_logit,llm_prior,numeric,Logit of llm_prior.,logit(llm_prior),blank when no answer was supplied,no
+llm_prior_available,llm_prior,binary,1 if an LLM prior was supplied for the row.,llm_prior is not blank,never missing,no

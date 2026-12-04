@@ -1,0 +1,22 @@
+factor,level,rows,categories,mean_incidence,median_incidence,mean_logit,sd_logit,se_mean_logit_cluster
+gendered,False,778,486,0.5502,0.5334,0.2726,0.993,0.0427
+gendered,True,55,38,0.6135,0.5585,0.5939,1.0136,0.1743
+geography_name,Australia,329,295,0.5387,0.5224,0.1896,0.8266,0.0475
+geography_name,Canada,12,12,0.5825,0.5753,0.4699,1.1723,0.3384
+geography_name,New Zealand,200,181,0.5249,0.4972,0.1576,1.0343,0.0775
+geography_name,United Kingdom,88,86,0.6,0.5828,0.6006,1.29,0.1396
+geography_name,United States,204,190,0.5871,0.5912,0.4526,1.0146,0.0723
+includes_open_likely,False,381,220,0.588,0.585,0.4595,1.0765,0.0721
+includes_open_likely,True,452,316,0.526,0.4993,0.1541,0.9024,0.0488
+premium_luxury,False,790,495,0.5614,0.5479,0.327,1.0077,0.0436
+premium_luxury,True,43,29,0.4255,0.4182,-0.3158,0.4591,0.0821
+question_type,grocery_conditional,11,9,0.608,0.6269,0.4796,0.6517,0.2396
+question_type,multi_option,42,30,0.5382,0.5374,0.1881,1.1332,0.2243
+question_type,simple,780,492,0.5545,0.5342,0.2969,0.9937,0.0426
+recall_bucket,1 month,16,12,0.657,0.6386,0.7585,0.849,0.261
+recall_bucket,2-3 months,275,154,0.6089,0.6038,0.5776,1.0743,0.0823
+recall_bucket,6 months,15,12,0.6542,0.7563,0.7952,1.0894,0.3064
+recall_bucket,12 months,369,249,0.5654,0.5527,0.329,0.9043,0.0555
+recall_bucket,2-3 years,121,76,0.4271,0.3816,-0.3096,0.6487,0.0821
+recall_bucket,5+ years,18,15,0.3285,0.3465,-0.7419,0.4013,0.1072
+recall_bucket,unknown,19,16,0.4097,0.2976,-0.4599,1.1808,0.3024

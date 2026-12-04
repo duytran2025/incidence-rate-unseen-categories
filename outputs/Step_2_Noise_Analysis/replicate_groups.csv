@@ -1,0 +1,56 @@
+category_name,geography_name,rows,mean_incidence,min_incidence,max_incidence,range_points,expected_range_points_from_sampling,Q,df,C,p_value_heterogeneity,identical_wording,used_in_pooled_estimate
+Allergy Relief,Australia,2,0.4893,0.4697,0.5089,3.9192,2.3703,4.4824,1,364.0775,0.0342,True,True
+Baby and Child Products,United States,2,0.3144,0.3062,0.3227,1.65,1.3083,2.6095,1,890.4201,0.1062,True,True
+Cafes,Australia,2,0.8737,0.8711,0.8762,0.5132,1.9113,0.1188,1,109.9019,0.7303,True,True
+Cafes,New Zealand,2,0.7952,0.705,0.8853,18.0352,2.3248,85.8673,1,124.86,0.0,True,True
+Car Rental,Australia,2,0.3418,0.3006,0.3831,8.2516,1.8649,32.1622,1,474.7175,0.0,True,True
+"Caravan, Campervan & Motorhome Rentals",Australia,2,0.2589,0.2478,0.27,2.2161,1.9194,2.1363,1,319.98,0.1439,True,True
+Charities,Australia,2,0.67,0.6634,0.6766,1.3254,2.6557,0.4088,1,227.4922,0.5226,True,True
+Charities,New Zealand,5,0.6242,0.5689,0.6574,8.8546,2.2805,31.8147,4,1415.3963,0.0,True,True
+Charities,United Kingdom,2,0.8454,0.8239,0.8669,4.2974,3.0661,2.7353,1,50.0556,0.0982,True,True
+Charities,United States,2,0.6668,0.5975,0.7361,13.8532,1.6196,124.9431,1,628.7288,0.0,True,True
+Charity Lotteries or Art Union,Australia,2,0.4971,0.4872,0.507,1.9831,2.0237,1.5761,1,500.8106,0.2093,True,True
+Clothing (Both Genders),United States,2,0.9306,0.9274,0.9338,0.6371,1.2786,0.4039,1,82.9717,0.5251,True,True
+Coffee,Australia,2,0.7979,0.7959,0.7999,0.3944,2.3422,0.0466,1,155.8138,0.8291,True,True
+Coffee,United Kingdom,2,0.8347,0.8332,0.8363,0.3092,1.9929,0.0398,1,158.2776,0.842,True,True
+Deodorants & Body Sprays,United States,2,0.8621,0.8607,0.8634,0.2756,1.5969,0.0488,1,181.8686,0.8251,True,True
+Disability Services,Australia,2,0.216,0.2134,0.2185,0.5123,1.2617,0.2707,1,591.283,0.6029,True,True
+Dog Food,Australia,2,0.4104,0.3919,0.4289,3.7026,2.2208,4.5595,1,389.0286,0.0327,True,True
+Domestic Tourism - North Island,New Zealand,2,0.3661,0.2905,0.4417,15.1134,1.6979,126.9707,1,585.8072,0.0,True,True
+Fast Food,Australia,3,0.8286,0.7976,0.8532,5.5604,2.0563,11.4575,2,315.6424,0.0033,True,True
+Fast Food,New Zealand,2,0.8786,0.8751,0.882,0.686,1.5739,0.3061,1,148.0279,0.5801,True,True
+Furniture & Homeware,Australia,2,0.6307,0.6159,0.6456,2.9706,2.4147,2.5031,1,307.4989,0.1136,True,True
+Gin,New Zealand,2,0.2359,0.2181,0.2537,3.5614,1.3598,11.2301,1,573.5928,0.0008,True,True
+Higher Education Institutions,Australia,4,0.3069,0.2891,0.329,3.9917,1.892,8.4367,3,1259.1079,0.0378,True,True
+Higher Education Institutions,New Zealand,4,0.3022,0.2732,0.3458,7.2583,1.9393,19.2374,3,1332.3053,0.0002,True,True
+International Money Transfer Services,Australia,2,0.3494,0.348,0.3508,0.277,2.2255,0.0255,1,343.0764,0.8732,True,True
+International Money Transfer Services,New Zealand,2,0.3655,0.3644,0.3667,0.2311,1.9192,0.0238,1,479.5901,0.8774,True,True
+KiwiSaver,New Zealand,2,0.583,0.5161,0.6499,13.3711,2.3452,53.0112,1,345.6883,0.0,True,True
+Large Household Appliances,Australia,2,0.6272,0.6199,0.6346,1.4734,2.3059,0.674,1,339.4177,0.4117,True,True
+Mobile Phone Services,Australia,2,0.7588,0.7582,0.7595,0.1311,2.2744,0.0055,1,212.8904,0.9411,True,True
+Mortgages & Home Loans,Australia,3,0.4189,0.4065,0.4396,3.3081,2.1357,4.6445,2,855.3363,0.0981,True,True
+New Cars,Australia,2,0.4316,0.4097,0.4535,4.3839,1.7699,10.1321,1,633.6642,0.0015,True,True
+Peanut or Nut Butter,Australia,2,0.6635,0.6467,0.6803,3.3618,2.5429,2.8784,1,253.604,0.0898,True,True
+Personal Banking,Australia,2,0.8774,0.8752,0.8795,0.4254,1.7527,0.0956,1,122.296,0.7571,True,True
+Personal Banking,United States,3,0.9199,0.8958,0.9494,5.3588,1.2495,24.6871,2,219.2324,0.0,True,True
+Personal Loans Service,New Zealand,2,0.2788,0.2619,0.2957,3.3788,1.5643,7.7081,1,544.9316,0.0055,True,True
+Pet Food,United States,2,0.6085,0.6047,0.6124,0.7723,1.9811,0.2496,1,474.9679,0.6174,True,True
+Pre-mixed alcoholic drinks/RTDs,New Zealand,2,0.348,0.3452,0.3508,0.5576,1.6752,0.1824,1,603.8773,0.6693,True,True
+Premium Dog Food,United States,3,0.3311,0.2996,0.3858,8.6261,1.3083,70.7103,2,2154.4367,0.0,True,True
+Premium haircare (Female Only),United States,2,0.5389,0.536,0.5418,0.5717,1.8872,0.1507,1,569.5481,0.6978,True,True
+Real Estate Service,Australia,2,0.5207,0.4955,0.5459,5.04,2.4481,6.9345,1,339.4917,0.0085,True,True
+Self Tan (Female Only),Australia,2,0.3637,0.3394,0.388,4.8635,1.7759,12.2414,1,553.0619,0.0005,True,True
+Skincare (Both Genders),United States,2,0.6778,0.6716,0.6841,1.2506,1.8962,0.7103,1,433.073,0.3993,True,True
+Skincare (Female Only),Australia,4,0.7454,0.6406,0.7879,14.7289,2.3859,113.2914,3,634.8304,0.0,True,True
+Sportswear,New Zealand,2,0.5299,0.5268,0.5329,0.6109,2.3791,0.1083,1,360.1784,0.7421,True,True
+Suncare,Australia,2,0.5825,0.5789,0.5861,0.7224,2.0836,0.1974,1,447.5301,0.6568,True,True
+Superannuation Funds,Australia,2,0.6094,0.6087,0.61,0.127,2.1585,0.0057,1,399.6475,0.9399,True,True
+Sweet Baked Goods,Australia,2,0.7799,0.7567,0.803,4.6389,2.5793,5.2933,1,144.1421,0.0214,True,True
+Vitamins and Dietary Supplements,Australia,3,0.6765,0.6628,0.6985,3.5643,2.5852,3.5502,2,469.5449,0.1695,True,True
+Vitamins and Dietary Supplements,New Zealand,2,0.5649,0.5457,0.5841,3.8442,2.3221,4.4897,1,366.6755,0.0341,True,True
+Vitamins and Dietary Supplements,United States,2,0.7207,0.7178,0.7236,0.5755,1.9962,0.1366,1,334.2216,0.7117,True,True
+Vocational Training,Australia,2,0.3544,0.3519,0.357,0.5085,1.9321,0.1138,1,460.6003,0.7359,True,True
+Whisky/Bourbon,New Zealand,2,0.2767,0.2527,0.3007,4.7971,1.5889,14.9919,1,519.9211,0.0001,True,True
+Whisky/Bourbon,United States,2,0.3593,0.3521,0.3666,1.4488,2.0399,0.8195,1,413.6904,0.3653,True,True
+Wine,United States,2,0.4906,0.489,0.4922,0.316,1.8726,0.0468,1,585.0721,0.8288,True,True
+Yoghurt,New Zealand,2,0.7824,0.7758,0.789,1.3274,2.3234,0.5356,1,176.1574,0.4642,True,True

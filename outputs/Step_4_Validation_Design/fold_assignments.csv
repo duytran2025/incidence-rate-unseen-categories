@@ -1,0 +1,834 @@
+row_id,category_name,geography_name,category_family,cluster_id,primary_r1,primary_r2,primary_r3,primary_r4,primary_r5,family_r1,family_r2,family_r3,random_r1,random_r2,random_r3,geography_holdout
+0,Accounting Services (Sole Traders),Australia,accounting services,accounting services (sole traders),2,1,0,4,0,4,4,0,4,2,1,Australia
+1,Accounting Services (Sole Traders),New Zealand,accounting services,accounting services (sole traders),2,1,0,4,0,4,4,0,1,2,2,New Zealand
+2,Acne & Preventative Treatments,Australia,acne and preventative treatments,acne & preventative treatments,3,2,0,3,2,2,0,2,2,2,0,Australia
+3,Activewear,Australia,activewear,activewear,3,3,3,1,4,3,0,2,0,3,1,Australia
+4,Additional Residential Construction,Australia,additional residential construction,additional residential construction,1,2,2,3,1,0,3,0,1,1,3,Australia
+5,Adventure Holidays,United Kingdom,adventure holidays,adventure holidays,4,0,3,4,1,4,1,3,0,1,4,United Kingdom
+6,Adventure Holidays,United States,adventure holidays,adventure holidays,4,0,3,4,1,4,1,3,0,1,0,United States
+7,Adventure Sport Amusements,Australia,adventure sport amusements,adventure sport amusements,1,4,0,1,3,1,4,3,2,2,1,Australia
+8,Air Conditioners,Australia,air conditioners,air conditioners,1,3,3,0,4,1,0,4,0,2,2,Australia
+9,Air Fresheners & Home Fragrances,Australia,air fresheners and home fragrances,air fresheners & home fragrances,3,2,1,0,3,2,3,1,4,2,0,Australia
+10,Air Fresheners & Home Fragrances,New Zealand,air fresheners and home fragrances,air fresheners & home fragrances,3,2,1,0,3,2,3,1,0,4,3,New Zealand
+11,Air Fresheners & Home Fragrances,United States,air fresheners and home fragrances,air fresheners & home fragrances,3,2,1,0,3,2,3,1,4,1,1,United States
+12,Airlines,Australia,airlines,airlines,4,2,3,1,1,4,2,1,4,1,2,Australia
+13,Alcohol Free Beer,Australia,alcohol free beer,alcohol free beer,3,4,2,2,1,1,0,2,2,1,0,Australia
+14,Alcohol Free Beer,United Kingdom,alcohol free beer,alcohol free beer,3,4,2,2,1,1,0,2,1,1,2,United Kingdom
+15,Alcohol Free Beer,United States,alcohol free beer,alcohol free beer,3,4,2,2,1,1,0,2,2,1,4,United States
+16,Allergy Relief,Australia,allergy relief,allergy relief,4,3,1,4,4,0,3,0,2,2,0,Australia
+17,Allergy Relief,Australia,allergy relief,allergy relief,4,3,1,4,4,0,3,0,4,4,3,Australia
+18,Allergy Relief,New Zealand,allergy relief,allergy relief,4,3,1,4,4,0,3,0,2,1,1,New Zealand
+19,Allergy Relief,United Kingdom,allergy relief,allergy relief,4,3,1,4,4,0,3,0,2,3,2,United Kingdom
+20,Amusements,New Zealand,amusements,adventure sport amusements,4,0,0,3,0,1,4,3,0,4,4,New Zealand
+21,Amusements,United Kingdom,amusements,adventure sport amusements,4,0,0,3,0,1,4,3,3,2,3,United Kingdom
+22,Antacids,Australia,antacids,antacids,2,3,2,2,0,3,2,2,2,1,1,Australia
+23,Appearance Services,Australia,appearance services,appearance services,0,3,4,2,2,1,4,4,0,0,1,Australia
+24,Appearance Services,New Zealand,appearance services,appearance services,0,3,4,2,2,1,4,4,0,0,3,New Zealand
+25,Apples,New Zealand,apples,apples,4,4,3,1,3,3,1,4,3,4,4,New Zealand
+26,Artwork Retailers,Australia,artwork retailers,artwork retailers,2,2,3,2,3,3,2,1,2,3,2,Australia
+27,Asian Foods & Condiments,Australia,asian foods and condiments,asian foods & condiments,3,3,2,4,1,2,2,3,3,4,4,Australia
+28,Asian Foods & Condiments,United States,asian foods and condiments,asian foods & condiments,3,3,2,4,1,2,2,3,3,0,0,United States
+29,At home COVID-19 treatment,New Zealand,at home covid 19 treatment,at home covid-19 treatment,4,4,2,0,0,1,1,4,4,3,2,New Zealand
+30,At-Home Fitness,United States,at home fitness,at-home fitness,2,4,0,1,3,1,0,0,2,2,2,United States
+31,At-Home Monitoring Devices,United Kingdom,at home monitoring devices,at-home monitoring devices,2,3,0,1,0,4,2,1,0,1,2,United Kingdom
+32,Attractions,Australia,attractions,attractions,2,1,0,1,1,1,0,2,1,3,0,Australia
+33,Auckland Malls,New Zealand,auckland malls,auckland malls,2,3,0,3,1,2,2,4,1,0,2,New Zealand
+34,Audio Content,Australia,audio content,audio content,0,2,3,3,4,3,3,0,2,0,3,Australia
+35,Audio Content,United States,audio content,audio content,0,2,3,3,4,3,3,0,0,2,0,United States
+36,Australian News & Media Sources,Australia,australian news and media sources,australian news & media sources,1,2,2,2,1,1,4,1,1,2,3,Australia
+37,Auto Glass Repair & Replacement Service,New Zealand,auto glass repair and replacement service,auto glass repair & replacement service,0,0,3,3,2,0,3,1,1,2,2,New Zealand
+38,Automotive Care,United States,automotive care,automotive care,2,2,0,1,1,2,3,3,1,4,0,United States
+39,Baby & Child Products Retailer,Australia,baby and child products retailer,baby & child products retailer,2,0,2,3,3,1,2,2,0,0,0,Australia
+40,Baby & Child Products Retailer,New Zealand,baby and child products retailer,baby & child products retailer,2,0,2,3,3,1,2,2,0,1,1,New Zealand
+41,Baby & Toddler Food,United States,baby and toddler food,baby & toddler food,1,4,3,0,2,0,1,2,1,1,0,United States
+42,Baby and Child Apparel,Australia,baby and child apparel,baby and child apparel,2,4,1,1,3,0,2,4,1,3,1,Australia
+43,Baby and Child Products,Australia,baby and child products,baby & child products retailer,1,4,1,2,1,1,2,2,1,3,0,Australia
+44,Baby and Child Products,New Zealand,baby and child products,baby & child products retailer,1,4,1,2,1,1,2,2,4,3,2,New Zealand
+45,Baby and Child Products,United States,baby and child products,baby & child products retailer,1,4,1,2,1,1,2,2,4,2,2,United States
+46,Baby and Child Products,United States,baby and child products,baby & child products retailer,1,4,1,2,1,1,2,2,1,3,2,United States
+47,Bags & Purses,United States,bags and purses,bags & purses,0,1,3,0,1,3,4,3,2,3,2,United States
+48,Bakeries,Australia,bakeries,bakeries,1,1,1,2,0,4,4,1,3,4,2,Australia
+49,Bakery Goods,New Zealand,bakery goods,bakery goods,0,3,2,2,2,2,0,4,1,0,1,New Zealand
+50,Baking Ingredients,New Zealand,baking ingredients,baking ingredients,1,4,2,1,3,4,2,1,0,2,2,New Zealand
+51,Baking Ingredients,United States,baking ingredients,baking ingredients,1,4,2,1,3,4,2,1,3,0,0,United States
+52,Bananas,New Zealand,bananas,bananas,3,0,0,1,0,0,0,1,4,4,1,New Zealand
+53,Bathroom Fixtures & Furniture,New Zealand,bathroom fixtures and furniture,bathroom fixtures & furniture,3,0,1,2,3,2,4,1,2,1,4,New Zealand
+54,Bathroom Repairs Service,Australia,bathroom repairs service,bathroom repairs service,2,4,2,4,0,0,2,1,3,1,0,Australia
+55,Bathroom Retailers,United Kingdom,bathroom retailers,bathroom retailers,4,1,2,2,0,3,1,4,4,1,3,United Kingdom
+56,Batteries,United States,batteries,batteries,3,0,4,3,3,3,2,3,0,0,4,United States
+57,Beauty From Within Vitamins & Supplements,Australia,beauty from within vitamins and supplements,beauty from within vitamins & supplements,3,2,1,3,2,2,4,1,0,2,3,Australia
+58,Beauty From Within Vitamins & Supplements,United States,beauty from within vitamins and supplements,beauty from within vitamins & supplements,3,2,1,3,2,2,4,1,2,2,3,United States
+59,Bedding & Bathroom Textiles,United States,bedding and bathroom textiles,bedding & bathroom textiles,1,3,0,0,4,1,3,1,1,2,3,United States
+60,Beddings,Australia,beddings,beddings,3,2,4,0,3,3,0,1,2,2,4,Australia
+61,Beddings,New Zealand,beddings,beddings,3,2,4,0,3,3,0,1,3,4,3,New Zealand
+62,Beddings,United States,beddings,beddings,3,2,4,0,3,3,0,1,3,2,3,United States
+63,Beds and Mattresses Retailer,New Zealand,beds and mattresses retailer,beds and mattresses retailer,3,2,0,3,0,0,3,2,4,0,4,New Zealand
+64,Beer,United Kingdom,beer,beer,0,2,1,2,0,3,4,3,4,3,1,United Kingdom
+65,Beer,United States,beer,beer,0,2,1,2,0,3,4,3,1,1,0,United States
+66,Big and Tall Men's Clothing,Australia,big and tall men s clothing,big and tall men's clothing,4,2,1,2,4,2,2,3,0,4,3,Australia
+67,Big and Tall Men's Clothing,United States,big and tall men s clothing,big and tall men's clothing,4,2,1,2,4,2,2,3,0,0,0,United States
+68,Biscuits,United Kingdom,biscuits,biscuits,0,0,4,4,3,0,2,3,1,1,0,United Kingdom
+69,Blinds & Window Furnishings,Australia,blinds and window furnishings,blinds & window furnishings,2,2,1,4,4,1,1,4,1,4,0,Australia
+70,Body Care,Australia,body care,body care,3,0,4,0,2,1,1,4,2,0,4,Australia
+71,Body Care,United States,body care,body care,3,0,4,0,2,1,1,4,2,4,2,United States
+72,Bonding and Sealing,Australia,bonding and sealing,bonding and sealing,3,3,0,0,0,4,2,3,3,1,3,Australia
+73,Bonding and Sealing,New Zealand,bonding and sealing,bonding and sealing,3,3,0,0,0,4,2,3,0,4,2,New Zealand
+74,Bonding and Sealing,United States,bonding and sealing,bonding and sealing,3,3,0,0,0,4,2,3,4,3,1,United States
+75,Book Retailer,Australia,book retailer,book retailer,1,2,0,1,3,4,1,1,4,1,2,Australia
+76,Booking Software,United States,booking software,booking software,0,1,1,2,2,2,4,1,4,3,1,United States
+77,Brand Health Trackers,Australia,brand health trackers,brand health trackers,2,1,4,1,4,1,4,3,3,3,4,Australia
+78,Breakfast Foods,New Zealand,breakfast foods,breakfast foods,2,0,4,3,2,4,3,0,4,1,3,New Zealand
+79,Breakfast Foods,United Kingdom,breakfast foods,breakfast foods,2,0,4,3,2,4,3,0,3,2,0,United Kingdom
+80,Breakfast Foods,United States,breakfast foods,breakfast foods,2,0,4,3,2,4,3,0,1,1,0,United States
+81,Breakfast or Health Foods,Australia,breakfast or health foods,breakfast foods,0,4,2,2,4,4,3,0,1,2,1,Australia
+82,Breakfast or Health Foods,New Zealand,breakfast or health foods,breakfast foods,0,4,2,2,4,4,3,0,2,3,3,New Zealand
+83,Butter,United Kingdom,butter,butter,1,4,3,4,3,1,2,3,4,4,3,United Kingdom
+84,"Butter, Margarine & Oil-based Spreads",New Zealand,butter margarine and oil based spreads,"butter, margarine & oil-based spreads",1,3,1,2,0,0,0,1,4,0,4,New Zealand
+85,Buy Now Pay Later (Gimmie),Australia,buy now pay later,buy now pay later (gimmie),3,1,0,4,2,2,1,0,2,3,1,Australia
+86,Buy Now Pay Later Service,Australia,buy now pay later service,buy now pay later (gimmie),1,1,2,1,0,2,1,0,0,4,4,Australia
+87,Buy Now Pay Later Service,United States,buy now pay later service,buy now pay later (gimmie),1,1,2,1,0,2,1,0,0,0,2,United States
+88,Cafe Non-dairy Milk,Australia,cafe non dairy milk,cafe non-dairy milk,2,3,4,4,3,2,3,3,2,1,0,Australia
+89,Cafe Non-dairy Milk,New Zealand,cafe non dairy milk,cafe non-dairy milk,2,3,4,4,3,2,3,3,3,2,1,New Zealand
+90,Cafes,Australia,cafes,cafes,2,1,0,3,4,4,0,3,0,0,0,Australia
+91,Cafes,Australia,cafes,cafes,2,1,0,3,4,4,0,3,1,1,3,Australia
+92,Cafes,New Zealand,cafes,cafes,2,1,0,3,4,4,0,3,4,1,2,New Zealand
+93,Cafes,New Zealand,cafes,cafes,2,1,0,3,4,4,0,3,2,1,2,New Zealand
+94,Camping Equipments,Australia,camping equipments,camping equipments,4,3,3,4,2,0,3,0,0,0,0,Australia
+95,Camping Equipments,New Zealand,camping equipments,camping equipments,4,3,3,4,2,0,3,0,1,0,2,New Zealand
+96,Canned Soup,United Kingdom,canned soup,canned soup,4,2,3,0,1,2,4,2,2,4,0,United Kingdom
+97,Canned Tuna,Australia,canned tuna,canned tuna,2,0,4,2,2,2,1,2,4,2,2,Australia
+98,Caps,Australia,caps,caps,4,2,1,3,4,1,0,3,0,1,0,Australia
+99,Car & Motorhome Rentals,Australia,car and motorhome rentals,car & motorhome rentals,3,3,0,0,4,4,3,2,4,4,3,Australia
+100,Car & Motorhome Rentals,New Zealand,car and motorhome rentals,car & motorhome rentals,3,3,0,0,4,4,3,2,4,4,3,New Zealand
+101,Car Dealership,New Zealand,car dealership,car dealership,0,4,1,1,3,0,3,4,2,1,0,New Zealand
+102,Car Finance,Australia,car finance,car finance,2,1,4,3,4,1,0,0,1,3,2,Australia
+103,Car Insurance,Australia,car insurance,car insurance,3,4,0,3,2,1,3,4,4,1,4,Australia
+104,Car Insurance,United States,car insurance,car insurance,3,4,0,3,2,1,3,4,3,3,3,United States
+105,Car Listing Websites,Canada,car listing websites,car listing websites,1,0,3,3,4,0,4,3,4,4,3,(always in training)
+106,Car Listing Websites,United Kingdom,car listing websites,car listing websites,1,0,3,3,4,0,4,3,4,1,3,United Kingdom
+107,Car Listing Websites,United States,car listing websites,car listing websites,1,0,3,3,4,0,4,3,4,0,2,United States
+108,Car Modifications,Australia,car modifications,car modifications,4,4,4,1,1,2,3,0,1,0,1,Australia
+109,Car Modifications,United Kingdom,car modifications,car modifications,4,4,4,1,1,2,3,0,0,0,0,United Kingdom
+110,Car Modifications,United States,car modifications,car modifications,4,4,4,1,1,2,3,0,0,0,4,United States
+111,Car Rental,Australia,car rental,car rental,4,4,4,0,3,4,1,4,2,3,0,Australia
+112,Car Rental,Australia,car rental,car rental,4,4,4,0,3,4,1,4,2,1,3,Australia
+113,Car Rental,New Zealand,car rental,car rental,4,4,4,0,3,4,1,4,2,0,3,New Zealand
+114,Car Subscriptions,United Kingdom,car subscriptions,car subscriptions,0,0,0,0,2,4,0,1,3,2,1,United Kingdom
+115,Car sunshades,Australia,car sunshades,car sunshades,3,3,3,3,4,3,4,1,1,1,4,Australia
+116,"Caravan, Campervan & Motorhome Rentals",Australia,caravan campervan and motorhome rentals,car & motorhome rentals,3,3,1,0,4,4,3,2,2,1,4,Australia
+117,"Caravan, Campervan & Motorhome Rentals",Australia,caravan campervan and motorhome rentals,car & motorhome rentals,3,3,1,0,4,4,3,2,3,0,1,Australia
+118,Carpets,Australia,carpets,carpets,4,4,0,1,4,1,4,2,1,1,3,Australia
+119,Carpets,New Zealand,carpets,carpets,4,4,0,1,4,1,4,2,1,4,0,New Zealand
+120,Cashback Platforms or Services,Australia,cashback platforms or services,cashback platforms or services,2,1,2,0,2,0,2,2,2,1,4,Australia
+121,Casual Footwear/Sneakers,Canada,casual footwear sneakers,casual footwear/sneakers,1,2,3,2,0,3,4,1,4,0,1,(always in training)
+122,Casual Footwear/Sneakers,United States,casual footwear sneakers,casual footwear/sneakers,1,2,3,2,0,3,4,1,1,2,0,United States
+123,Cat Food,Australia,cat food,cat food,1,1,1,1,1,1,0,2,1,4,4,Australia
+124,Cat Food,United States,cat food,cat food,1,1,1,1,1,1,0,2,2,1,3,United States
+125,Cat Treats,Australia,cat treats,cat treats,0,4,4,1,1,4,4,4,3,4,3,Australia
+126,Cat Treats,United States,cat treats,cat treats,0,4,4,1,1,4,4,4,2,4,1,United States
+127,Charities,Australia,charities,charities,0,4,1,1,0,0,4,0,3,2,3,Australia
+128,Charities,Australia,charities,charities,0,4,1,1,0,0,4,0,4,3,0,Australia
+129,Charities,Canada,charities,charities,0,4,1,1,0,0,4,0,2,0,3,(always in training)
+130,Charities,New Zealand,charities,charities,0,4,1,1,0,0,4,0,4,2,1,New Zealand
+131,Charities,New Zealand,charities,charities,0,4,1,1,0,0,4,0,3,2,0,New Zealand
+132,Charities,New Zealand,charities,charities,0,4,1,1,0,0,4,0,3,3,2,New Zealand
+133,Charities,New Zealand,charities,charities,0,4,1,1,0,0,4,0,0,3,0,New Zealand
+134,Charities,New Zealand,charities,charities,0,4,1,1,0,0,4,0,1,0,0,New Zealand
+135,Charities,United Kingdom,charities,charities,0,4,1,1,0,0,4,0,1,3,4,United Kingdom
+136,Charities,United Kingdom,charities,charities,0,4,1,1,0,0,4,0,0,4,3,United Kingdom
+137,Charities,United States,charities,charities,0,4,1,1,0,0,4,0,1,4,4,United States
+138,Charities,United States,charities,charities,0,4,1,1,0,0,4,0,3,0,4,United States
+139,Charities (incl. engagement),Australia,charities,charities,1,0,4,2,1,0,4,0,2,0,1,Australia
+140,Charity Lotteries or Art Union,Australia,charity lotteries or art union,charity lotteries or art union,1,2,4,2,0,3,1,2,0,2,3,Australia
+141,Charity Lotteries or Art Union,Australia,charity lotteries or art union,charity lotteries or art union,1,2,4,2,0,3,1,2,2,2,4,Australia
+142,Chicken Products,New Zealand,chicken products,chicken products,0,4,1,4,0,1,0,0,3,3,3,New Zealand
+143,Children's Merchandise,Australia,children s merchandise,children's merchandise,1,1,4,2,1,3,3,4,3,4,1,Australia
+144,Children's Television,Australia,children s television,children's television,2,4,4,2,4,1,4,3,0,4,1,Australia
+145,Children's Toys & Puzzles Retailers,United Kingdom,children s toys and puzzles retailers,children's toys & puzzles retailers,3,3,2,4,0,4,3,0,1,4,2,United Kingdom
+146,Children's Toys and Puzzles,Australia,children s toys and puzzles,children's toys & puzzles retailers,2,2,4,1,1,4,3,0,4,0,3,Australia
+147,Children's Toys and Puzzles,United States,children s toys and puzzles,children's toys & puzzles retailers,2,2,4,1,1,4,3,0,2,2,2,United States
+148,Children’s Charities,Australia,children s charities,charities,1,0,1,0,1,0,4,0,3,3,1,Australia
+149,Chilled Desserts,Australia,chilled desserts,chilled desserts,3,2,4,1,2,0,0,2,1,1,4,Australia
+150,Chilled Fruit Juices,Australia,chilled fruit juices,chilled fruit juices,4,2,1,1,3,1,0,3,4,0,4,Australia
+151,Chilled Packaged Snacks,Australia,chilled packaged snacks,chilled packaged snacks,4,0,2,2,0,3,1,1,3,4,1,Australia
+152,Chocolate,Australia,chocolate,biscuits,0,1,2,1,1,0,2,3,4,4,0,Australia
+153,Chocolate,New Zealand,chocolate,biscuits,0,1,2,1,1,0,2,3,0,2,4,New Zealand
+154,Chocolate Biscuits,Australia,chocolate biscuits,biscuits,4,2,0,2,2,0,2,3,2,1,3,Australia
+155,Chocolate Biscuits,New Zealand,chocolate biscuits,biscuits,4,2,0,2,2,0,2,3,0,0,3,New Zealand
+156,Chocolate bars and blocks,Australia,chocolate bars and blocks,biscuits,1,3,3,4,1,0,2,3,3,0,3,Australia
+157,Chocolate bars and blocks,New Zealand,chocolate bars and blocks,biscuits,1,3,3,4,1,0,2,3,2,2,0,New Zealand
+158,Chocolate bars and blocks,United States,chocolate bars and blocks,biscuits,1,3,3,4,1,0,2,3,2,1,4,United States
+159,Clothing (Both Genders),United States,clothing,big and tall men's clothing,4,2,3,4,4,2,2,3,2,3,1,United States
+160,Clothing (Both Genders),United States,clothing,big and tall men's clothing,4,2,3,4,4,2,2,3,1,3,4,United States
+161,Coffee,Australia,coffee,coffee,2,2,2,2,3,4,4,0,2,2,1,Australia
+162,Coffee,Australia,coffee,coffee,2,2,2,2,3,4,4,0,3,3,3,Australia
+163,Coffee,New Zealand,coffee,coffee,2,2,2,2,3,4,4,0,1,2,2,New Zealand
+164,Coffee,United Kingdom,coffee,coffee,2,2,2,2,3,4,4,0,1,4,4,United Kingdom
+165,Coffee,United Kingdom,coffee,coffee,2,2,2,2,3,4,4,0,4,0,4,United Kingdom
+166,Coffee,United States,coffee,coffee,2,2,2,2,3,4,4,0,3,4,0,United States
+167,Coffee Alternatives,United States,coffee alternatives,coffee alternatives,1,1,0,4,0,4,4,4,4,1,3,United States
+168,Coffee Machines,Australia,coffee machines,coffee,2,0,4,2,0,4,4,0,0,4,1,Australia
+169,Cold & Flu Relief,Australia,cold and flu relief,cold & flu relief,4,1,3,4,3,1,3,0,1,4,0,Australia
+170,Commercial Property Investment,New Zealand,commercial property investment,commercial property investment,2,2,1,3,2,3,3,3,2,0,3,New Zealand
+171,Computer Repair Service,Australia,computer repair service,computer repair service,2,3,0,2,1,0,4,4,0,4,1,Australia
+172,Construction/Building Hardware,Australia,construction building hardware,construction/building hardware,1,1,0,1,0,1,4,1,0,0,1,Australia
+173,"Coupons, Discounts and Vouchers",Australia,coupons discounts and vouchers,"coupons, discounts and vouchers",2,0,4,0,4,1,3,3,4,3,1,Australia
+174,Craft Beer,Australia,craft beer,beer,1,2,4,0,1,3,4,3,2,4,0,Australia
+175,Craft Beer,New Zealand,craft beer,beer,1,2,4,0,1,3,4,3,0,1,1,New Zealand
+176,Craft Beer,United Kingdom,craft beer,beer,1,2,4,0,1,3,4,3,1,4,1,United Kingdom
+177,Cream Cheese,Australia,cream cheese,cream cheese,3,0,3,4,3,1,0,1,0,2,2,Australia
+178,Cream Cheese,United States,cream cheese,cream cheese,3,0,3,4,3,1,0,1,2,4,2,United States
+179,Creative tools,Australia,creative tools,creative tools,3,0,2,3,3,0,0,3,1,0,4,Australia
+180,Creative tools,United States,creative tools,creative tools,3,0,2,3,3,0,0,3,3,4,3,United States
+181,Credit Building Providers,United States,credit building providers,credit building providers,0,1,0,4,3,1,1,4,0,2,2,United States
+182,Credit Cards,New Zealand,credit cards,credit cards,1,2,4,0,1,0,1,2,4,2,1,New Zealand
+183,Credit Cards,United States,credit cards,credit cards,1,2,4,0,1,0,1,2,1,1,0,United States
+184,Credit Checks,Australia,credit checks,credit checks,4,1,0,0,2,0,1,1,0,0,4,Australia
+185,"Crumbs, Coatings and Sauces",Australia,crumbs coatings and sauces,"crumbs, coatings and sauces",1,2,4,1,4,0,3,4,1,2,3,Australia
+186,"Crumbs, Coatings and Sauces",New Zealand,crumbs coatings and sauces,"crumbs, coatings and sauces",1,2,4,1,4,0,3,4,2,0,2,New Zealand
+187,Currency Exchange Services,Australia,currency exchange services,currency exchange services,0,3,3,0,3,3,2,1,4,2,0,Australia
+188,Currency Exchange Services,New Zealand,currency exchange services,currency exchange services,0,3,3,0,3,3,2,1,1,4,2,New Zealand
+189,Custom Printed Products,United Kingdom,custom printed products,custom printed products,2,1,4,2,0,2,2,3,2,4,0,United Kingdom
+190,Custom Printed Products,United States,custom printed products,custom printed products,2,1,4,2,0,2,2,3,4,3,3,United States
+191,DIY Tools,United States,diy tools,diy tools,4,3,3,3,4,3,1,4,2,3,0,United States
+192,Dairy & Meat Alternatives,United States,dairy and meat alternatives,coffee alternatives,1,3,2,3,1,4,4,4,3,3,1,United States
+193,Dairy-free yoghurt,Australia,dairy free yoghurt,dairy-free yoghurt,3,3,3,1,2,4,1,1,4,1,4,Australia
+194,Dating Apps & Services,Australia,dating apps and services,dating apps & services,0,3,1,0,2,3,2,3,1,0,4,Australia
+195,Dating Apps & Services,United States,dating apps and services,dating apps & services,0,3,1,0,2,3,2,3,4,3,2,United States
+196,Dental Flossing Products,Australia,dental flossing products,dental flossing products,1,0,0,3,0,1,2,4,3,0,1,Australia
+197,Deodorants & Body Sprays,United States,deodorants and body sprays,deodorants & body sprays,0,1,4,0,4,1,3,4,2,1,3,United States
+198,Deodorants & Body Sprays,United States,deodorants and body sprays,deodorants & body sprays,0,1,4,0,4,1,3,4,3,2,2,United States
+199,Department Stores,Australia,department stores,department stores,0,2,1,3,1,4,4,0,3,4,1,Australia
+200,Designer Fashion,United States,designer fashion,designer fashion,0,2,2,4,4,4,2,2,3,1,2,United States
+201,Designer Women's Clothing,Australia,designer women s clothing,big and tall men's clothing,3,0,0,4,2,2,2,3,2,3,3,Australia
+202,Dessert Cafes & Restaurants,Australia,dessert cafes and restaurants,dessert cafes & restaurants,4,2,2,1,0,0,1,3,4,3,0,Australia
+203,Desserts,New Zealand,desserts,chilled desserts,2,3,1,2,1,0,0,2,0,1,4,New Zealand
+204,Digital Cameras & Accessories,Australia,digital cameras and accessories,digital cameras & accessories,2,0,4,1,3,1,2,0,3,1,1,Australia
+205,Digital Frames,United States,digital frames,digital frames,4,0,1,1,0,4,0,3,0,3,3,United States
+206,Disability Services,Australia,disability services,disability services,3,4,0,4,2,2,3,4,4,1,1,Australia
+207,Disability Services,Australia,disability services,disability services,3,4,0,4,2,2,3,4,1,1,2,Australia
+208,Dishwasher Products,Australia,dishwasher products,dishwasher products,3,3,3,4,1,4,0,3,1,3,0,Australia
+209,Dishwasher Products,New Zealand,dishwasher products,dishwasher products,3,3,3,4,1,4,0,3,1,2,4,New Zealand
+210,Dog Food,Australia,dog food,dog food,3,1,4,4,0,4,0,1,4,2,1,Australia
+211,Dog Food,Australia,dog food,dog food,3,1,4,4,0,4,0,1,2,2,0,Australia
+212,Dog Food,New Zealand,dog food,dog food,3,1,4,4,0,4,0,1,3,1,4,New Zealand
+213,Dog Food,United Kingdom,dog food,dog food,3,1,4,4,0,4,0,1,2,2,1,United Kingdom
+214,Dog Food,United States,dog food,dog food,3,1,4,4,0,4,0,1,0,1,2,United States
+215,Dog Treats,Australia,dog treats,cat treats,0,0,0,3,1,4,4,4,3,1,4,Australia
+216,Dog Treats,United Kingdom,dog treats,cat treats,0,0,0,3,1,4,4,4,0,0,0,United Kingdom
+217,Domestic Accommodation Services,United States,domestic accommodation services,domestic accommodation services,3,1,4,4,4,0,1,1,4,0,4,United States
+218,Domestic Airlines,United States,domestic airlines,airlines,3,3,0,4,0,4,2,1,3,4,1,United States
+219,Domestic Holiday Destinations,New Zealand,domestic holiday destinations,domestic holiday destinations,0,4,4,0,1,0,0,3,0,0,3,New Zealand
+220,Domestic Tourism - All NZ,New Zealand,domestic tourism all nz,domestic tourism - all nz,2,2,1,4,1,4,2,1,3,3,2,New Zealand
+221,Domestic Tourism - North Island,New Zealand,domestic tourism north island,domestic tourism - all nz,0,1,4,4,3,4,2,1,1,0,4,New Zealand
+222,Domestic Tourism - North Island,New Zealand,domestic tourism north island,domestic tourism - all nz,0,1,4,4,3,4,2,1,0,0,2,New Zealand
+223,Domestic Tourism - South Island,New Zealand,domestic tourism south island,domestic tourism - all nz,0,4,2,1,3,4,2,1,2,2,2,New Zealand
+224,Domestic Transport,New Zealand,domestic transport,domestic transport,4,2,1,4,3,4,1,3,3,4,4,New Zealand
+225,Door/Cabinetry Hardware,Australia,door cabinetry hardware,door/cabinetry hardware,3,4,4,3,3,4,3,0,0,3,4,Australia
+226,Drink Mixers,New Zealand,drink mixers,drink mixers,0,3,1,0,3,1,2,0,3,4,3,New Zealand
+227,Dry Shampoo (Female Only),Australia,dry shampoo,dry shampoo (female only),2,3,3,0,3,4,0,4,2,0,0,Australia
+228,Eco Products,Australia,eco products,eco products,3,1,4,1,4,4,3,3,2,0,2,Australia
+229,Eggs,New Zealand,eggs,eggs,1,3,3,2,3,3,0,3,0,4,2,New Zealand
+230,Electronic Retailers,United Kingdom,electronic retailers,electronic retailers,2,0,3,3,2,2,0,4,0,4,1,United Kingdom
+231,Electronics Retailers,Australia,electronics retailers,electronic retailers,3,4,0,0,4,2,0,4,0,4,0,Australia
+232,Electronics Retailers,New Zealand,electronics retailers,electronic retailers,3,4,0,0,4,2,0,4,3,2,3,New Zealand
+233,Energy Drinks,Australia,energy drinks,energy drinks,2,1,1,3,1,0,2,4,2,0,2,Australia
+234,Energy Drinks,New Zealand,energy drinks,energy drinks,2,1,1,3,1,0,2,4,1,3,4,New Zealand
+235,Entertainment and Events,United Kingdom,entertainment and events,entertainment and events,1,4,2,1,0,1,0,4,3,3,3,United Kingdom
+236,Equipment Rental Services,New Zealand,equipment rental services,equipment rental services,1,3,0,2,0,4,1,3,4,0,2,New Zealand
+237,Erectile Disfunction,New Zealand,erectile disfunction,erectile disfunction,1,4,4,0,3,3,2,1,2,3,1,New Zealand
+238,Essential Oils,Australia,essential oils,essential oils,0,4,0,1,2,4,2,2,0,2,4,Australia
+239,Event Listing Websites/Apps,Australia,event listing websites apps,car listing websites,2,3,1,4,2,0,4,3,0,3,2,Australia
+240,Everyday Cheese,New Zealand,everyday cheese,everyday cheese,3,0,2,4,4,4,0,3,0,3,1,New Zealand
+241,Everyday Cheese,United States,everyday cheese,everyday cheese,3,0,2,4,4,4,0,3,1,2,0,United States
+242,Exercise Equipment,United States,exercise equipment,exercise equipment,3,1,1,1,2,2,4,2,4,0,1,United States
+243,Experiences Retailer,Australia,experiences retailer,experiences retailer,4,3,2,4,1,1,0,0,0,2,2,Australia
+244,Extra-Curricular Organizations,United States,extra curricular organizations,extra-curricular organizations,2,3,0,2,3,3,0,1,0,1,2,United States
+245,Eye Care,United Kingdom,eye care,eye care,4,1,3,3,3,1,4,0,1,2,3,United Kingdom
+246,Eye Care,United States,eye care,eye care,4,1,3,3,3,1,4,0,3,0,3,United States
+247,Eyewear & Eyecare Providers,United Kingdom,eyewear and eyecare providers,eyewear & eyecare providers,0,4,1,3,3,0,0,4,1,2,4,United Kingdom
+248,Facial Suncare Products,Australia,facial suncare products,facial suncare products,1,0,0,1,0,4,1,1,4,0,0,Australia
+249,Family Services Charities,Australia,family services charities,charities,4,1,4,4,2,0,4,0,2,2,3,Australia
+250,Fast Casual Restaurants,United States,fast casual restaurants,fast casual restaurants,2,1,4,1,3,2,4,2,2,4,3,United States
+251,Fast Food,Australia,fast food,dog food,1,0,2,3,3,4,0,1,0,1,1,Australia
+252,Fast Food,Australia,fast food,dog food,1,0,2,3,3,4,0,1,1,1,4,Australia
+253,Fast Food,Australia,fast food,dog food,1,0,2,3,3,4,0,1,4,0,1,Australia
+254,Fast Food,New Zealand,fast food,dog food,1,0,2,3,3,4,0,1,3,2,1,New Zealand
+255,Fast Food,New Zealand,fast food,dog food,1,0,2,3,3,4,0,1,1,3,2,New Zealand
+256,Fast Food,United States,fast food,dog food,1,0,2,3,3,4,0,1,2,4,4,United States
+257,Female Clothing (Black Pepper),Australia,female clothing,big and tall men's clothing,0,1,1,4,4,2,2,3,3,0,1,Australia
+258,Female Clothing (Black Pepper),New Zealand,female clothing,big and tall men's clothing,0,1,1,4,4,2,2,3,4,2,1,New Zealand
+259,Female Clothing (Female Only),Canada,female clothing,big and tall men's clothing,1,0,2,3,1,2,2,3,0,2,2,(always in training)
+260,"Female Contraception, Fertility or Period Trackers (Female Only)",United States,female contraception fertility or period trackers,"female contraception, fertility or period trackers (female only)",4,1,3,2,3,0,4,1,0,3,4,United States
+261,Female Fashion,Australia,female fashion,female fashion,2,0,4,4,4,3,1,3,0,2,1,Australia
+262,Female Fashion,New Zealand,female fashion,female fashion,2,0,4,4,4,3,1,3,0,4,0,New Zealand
+263,Female Skincare,Australia,female skincare,female skincare,2,4,0,2,2,3,1,2,2,1,0,Australia
+264,Female Skincare,New Zealand,female skincare,female skincare,2,4,0,2,2,3,1,2,3,3,2,New Zealand
+265,Feminine Hygiene Products (Female Only),Australia,feminine hygiene products,feminine hygiene products (female only),1,3,1,3,4,0,2,4,3,0,0,Australia
+266,Fertility and Pregnancy Vitamins/Supplements,Australia,fertility and pregnancy vitamins supplements,fertility and pregnancy vitamins/supplements,3,4,0,1,0,1,3,1,4,3,4,Australia
+267,Fertility and Pregnancy Vitamins/Supplements,United Kingdom,fertility and pregnancy vitamins supplements,fertility and pregnancy vitamins/supplements,3,4,0,1,0,1,3,1,1,1,0,United Kingdom
+268,Fertility or IVF service,Australia,fertility or ivf service,fertility or ivf service,3,1,0,0,0,0,1,1,1,0,1,Australia
+269,Festivals,Australia,festivals,festivals,1,4,0,3,2,3,3,0,3,1,3,Australia
+270,Financial News & Media Sources,Australia,financial news and media sources,australian news & media sources,4,3,3,3,1,1,4,1,1,4,2,Australia
+271,Fine Jewellery,New Zealand,fine jewellery,fine jewellery,0,4,0,4,3,3,4,1,2,4,4,New Zealand
+272,Fitness Services (Female Only),Australia,fitness services,at-home fitness,3,4,2,1,4,1,0,0,4,1,4,Australia
+273,Fitness apps & services,United States,fitness apps and services,at-home fitness,0,1,4,2,1,1,0,0,1,3,2,United States
+274,Flavoured Milk,Australia,flavoured milk,flavoured milk,4,4,2,3,3,0,1,2,2,0,1,Australia
+275,Flavoured Milk,New Zealand,flavoured milk,flavoured milk,4,4,2,3,3,0,1,2,2,1,2,New Zealand
+276,Floor Cleaning Appliances,Australia,floor cleaning appliances,floor cleaning appliances,0,0,3,0,1,3,4,3,3,4,2,Australia
+277,Flooring,Australia,flooring,flooring,0,4,2,3,2,2,0,3,1,0,1,Australia
+278,Flooring,New Zealand,flooring,flooring,0,4,2,3,2,2,0,3,4,1,3,New Zealand
+279,Flooring,United Kingdom,flooring,flooring,0,4,2,3,2,2,0,3,3,0,0,United Kingdom
+280,Flooring,United States,flooring,flooring,0,4,2,3,2,2,0,3,0,3,0,United States
+281,Flooring Retailers,Australia,flooring retailers,flooring,4,0,1,4,3,2,0,3,3,2,3,Australia
+282,Flooring Retailers,New Zealand,flooring retailers,flooring,4,0,1,4,3,2,0,3,4,0,0,New Zealand
+283,Florists and Floral Delivery Services,United States,florists and floral delivery services,florists and floral delivery services,3,3,3,3,3,3,3,4,3,4,4,United States
+284,Footwear,United States,footwear,footwear,0,2,0,2,2,4,4,0,2,0,0,United States
+285,Formal Footwear/Dress Shoes,Australia,formal footwear dress shoes,formal footwear/dress shoes,1,0,2,3,3,2,1,4,1,3,4,Australia
+286,Four-Wheel Drive Insurance,Australia,four wheel drive insurance,four-wheel drive insurance,1,2,2,4,3,4,4,3,3,2,1,Australia
+287,Fragrances,Australia,fragrances,air fresheners & home fragrances,0,3,2,4,4,2,3,1,1,2,1,Australia
+288,Free-from Baked Goods,Australia,free from baked goods,free-from baked goods,2,2,2,0,1,4,0,0,4,2,3,Australia
+289,Free-from Baked Goods,New Zealand,free from baked goods,free-from baked goods,2,2,2,0,1,4,0,0,1,0,0,New Zealand
+290,Fresh Meat & Poultry,Australia,fresh meat and poultry,fresh meat & poultry,4,4,1,2,1,1,4,2,3,2,3,Australia
+291,Fresh Milk (Dairy),Australia,fresh milk,fresh milk (dairy),4,4,0,1,2,2,4,2,1,1,3,Australia
+292,Fresh Milk (Dairy),New Zealand,fresh milk,fresh milk (dairy),4,4,0,1,2,2,4,2,1,0,0,New Zealand
+293,Fresh Produce Box Delivery,United Kingdom,fresh produce box delivery,fresh produce box delivery,2,2,4,4,4,2,0,2,4,0,3,United Kingdom
+294,Fresh Tomatoes,New Zealand,fresh tomatoes,fresh tomatoes,3,2,1,2,1,1,4,3,4,0,3,New Zealand
+295,Frozen Asian Food,United States,frozen asian food,frozen asian food,4,1,0,4,0,4,2,0,2,1,2,United States
+296,Frozen Oven Chips,New Zealand,frozen oven chips,frozen oven chips,4,4,1,3,2,0,0,4,0,0,1,New Zealand
+297,Fruit-Flavoured Alcoholic Drinks,United Kingdom,fruit flavoured alcoholic drinks,fruit-flavoured alcoholic drinks,0,4,4,0,2,3,3,1,3,1,1,United Kingdom
+298,Fuel Stations,New Zealand,fuel stations,fuel stations,0,2,0,4,3,3,0,4,2,4,3,New Zealand
+299,Funeral Services,Australia,funeral services,funeral services,2,0,3,2,1,3,4,1,1,4,1,Australia
+300,Furniture,Australia,furniture,bathroom fixtures & furniture,1,1,4,1,0,2,4,1,2,4,4,Australia
+301,Furniture,New Zealand,furniture,bathroom fixtures & furniture,1,1,4,1,0,2,4,1,3,0,0,New Zealand
+302,Furniture & Homeware,Australia,furniture and homeware,bathroom fixtures & furniture,4,4,2,1,1,2,4,1,4,0,3,Australia
+303,Furniture & Homeware,Australia,furniture and homeware,bathroom fixtures & furniture,4,4,2,1,1,2,4,1,0,3,3,Australia
+304,Gambling,New Zealand,gambling,gambling,2,3,2,2,1,2,3,3,4,1,1,New Zealand
+305,Garden Care,Australia,garden care,garden care,3,0,3,3,1,3,0,2,3,0,4,Australia
+306,Garden Watering Systems,Australia,garden watering systems,garden watering systems,0,0,0,1,2,0,2,3,2,2,4,Australia
+307,Gel Nail Polish (Female Only),United Kingdom,gel nail polish,gel nail polish (female only),4,4,1,3,3,2,4,4,1,3,4,United Kingdom
+308,General Insurance,Australia,general insurance,car insurance,2,1,3,4,0,1,3,4,2,3,2,Australia
+309,General Insurance,New Zealand,general insurance,car insurance,2,1,3,4,0,1,3,4,3,2,0,New Zealand
+310,General Insurance,United States,general insurance,car insurance,2,1,3,4,0,1,3,4,0,3,1,United States
+311,Gifting Retailer,United States,gifting retailer,gifting retailer,2,3,0,3,3,3,1,2,3,4,3,United States
+312,Gin,New Zealand,gin,gin,4,0,3,1,0,1,2,4,0,3,2,New Zealand
+313,Gin,New Zealand,gin,gin,4,0,3,1,0,1,2,4,1,4,1,New Zealand
+314,Gin,United Kingdom,gin,gin,4,0,3,1,0,1,2,4,1,4,1,United Kingdom
+315,Group Fitness,Australia,group fitness,group fitness,0,4,4,2,1,2,0,0,4,1,3,Australia
+316,Group Fitness,United States,group fitness,group fitness,0,4,4,2,1,2,0,0,1,1,3,United States
+317,Guided Holidays,Australia,guided holidays,guided holidays,2,0,0,1,1,1,4,3,1,1,4,Australia
+318,Gyms,Australia,gyms,gyms,4,3,3,3,1,0,3,0,1,1,3,Australia
+319,Gyms,New Zealand,gyms,gyms,4,3,3,3,1,0,3,0,0,4,2,New Zealand
+320,Hair Extensions and Accessories (FEMALE ONLY),Australia,hair extensions and accessories,hair extensions and accessories (female only),2,1,0,2,2,4,3,0,2,1,4,Australia
+321,Hair Regrowth,Australia,hair regrowth,hair regrowth,4,1,1,3,3,1,3,4,1,4,3,Australia
+322,Hair Removal,Australia,hair removal,hair removal,1,1,1,0,1,2,3,1,2,4,4,Australia
+323,Hair Styling Tools,Australia,hair styling tools,hair styling tools,3,4,0,2,1,4,0,1,0,3,1,Australia
+324,Haircare,Australia,haircare,haircare,1,3,0,4,0,0,1,4,1,0,1,Australia
+325,Haircare,United Kingdom,haircare,haircare,1,3,0,4,0,0,1,4,0,3,3,United Kingdom
+326,Haircare,United States,haircare,haircare,1,3,0,4,0,0,1,4,0,2,4,United States
+327,Hats,Australia,hats,hats,1,4,4,3,4,0,2,0,4,2,1,Australia
+328,Hats,United States,hats,hats,1,4,4,3,4,0,2,0,0,2,4,United States
+329,Hay Fever,New Zealand,hay fever,hay fever,4,1,1,3,2,3,1,3,3,4,2,New Zealand
+330,"Headphones, speakers and other audio electronics",United States,headphones speakers and other audio electronics,"headphones, speakers and other audio electronics",2,2,2,3,3,4,0,2,1,4,2,United States
+331,Health & Beauty Retailers,Australia,health and beauty retailers,health & beauty retailers,1,0,2,0,0,4,1,1,1,1,0,Australia
+332,Health & Wellness Retailer,United Kingdom,health and wellness retailer,health & wellness retailer,1,4,0,1,4,3,3,0,0,4,3,United Kingdom
+333,Health Drinks,Australia,health drinks,health drinks,0,3,2,1,0,2,4,2,2,0,2,Australia
+334,Health Drinks,New Zealand,health drinks,health drinks,0,3,2,1,0,2,4,2,3,4,4,New Zealand
+335,Health Foods,New Zealand,health foods,breakfast foods,1,0,3,1,1,4,3,0,0,0,4,New Zealand
+336,Health Insurance Comparison Websites,Australia,health insurance comparison websites,health insurance comparison websites,1,2,0,3,3,0,3,4,2,0,2,Australia
+337,Health Insurance Providers,Australia,health insurance providers,car insurance,3,3,2,2,4,1,3,4,4,2,2,Australia
+338,Health Insurance Providers,New Zealand,health insurance providers,car insurance,3,3,2,2,4,1,3,4,1,1,1,New Zealand
+339,Health Supplements,New Zealand,health supplements,health supplements,1,3,4,3,1,3,3,1,2,2,0,New Zealand
+340,Health-Enhancing Supplements,New Zealand,health enhancing supplements,health supplements,3,0,2,2,0,3,3,1,0,1,2,New Zealand
+341,Health-Enhancing Supplements,United Kingdom,health enhancing supplements,health supplements,3,0,2,2,0,3,3,1,4,4,3,United Kingdom
+342,Healthcare Membership Program,United States,healthcare membership program,healthcare membership program,1,1,3,2,0,0,4,4,2,4,3,United States
+343,Healthier Drinks,United Kingdom,healthier drinks,health drinks,1,0,3,2,2,2,4,2,1,4,0,United Kingdom
+344,Healthy Snacks,Australia,healthy snacks,healthy snacks,1,4,0,3,4,2,1,3,4,2,4,Australia
+345,Healthy Snacks,New Zealand,healthy snacks,healthy snacks,1,4,0,3,4,2,1,3,0,3,0,New Zealand
+346,Healthy Snacks,United States,healthy snacks,healthy snacks,1,4,0,3,4,2,1,3,4,3,4,United States
+347,Heating & Cooling Systems,Australia,heating and cooling systems,heating & cooling systems,2,3,0,1,3,0,1,0,1,0,3,Australia
+348,Heating & Cooling Systems,New Zealand,heating and cooling systems,heating & cooling systems,2,3,0,1,3,0,1,0,2,0,4,New Zealand
+349,Heating Systems,New Zealand,heating systems,heating & cooling systems,0,2,1,0,4,0,1,0,3,3,1,New Zealand
+350,"Herbs, spices and seasonings",Australia,herbs spices and seasonings,"herbs, spices and seasonings",2,4,3,0,3,0,2,4,0,3,1,Australia
+351,"Herbs, spices and seasonings",United States,herbs spices and seasonings,"herbs, spices and seasonings",2,4,3,0,3,0,2,4,3,3,1,United States
+352,Higher Education Institutions,Australia,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,3,1,4,Australia
+353,Higher Education Institutions,Australia,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,4,2,0,Australia
+354,Higher Education Institutions,Australia,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,4,4,0,Australia
+355,Higher Education Institutions,Australia,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,2,3,2,Australia
+356,Higher Education Institutions,Canada,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,2,3,4,(always in training)
+357,Higher Education Institutions,New Zealand,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,3,3,0,New Zealand
+358,Higher Education Institutions,New Zealand,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,1,0,4,New Zealand
+359,Higher Education Institutions,New Zealand,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,1,1,4,New Zealand
+360,Higher Education Institutions,New Zealand,higher education institutions,higher education institutions,3,3,0,4,4,3,3,4,4,0,0,New Zealand
+361,Higher Education Websites,Australia,higher education websites,higher education institutions,0,3,0,0,3,3,3,4,1,1,4,Australia
+362,Hobby & Craft Retailer,Australia,hobby and craft retailer,hobby & craft retailer,4,2,2,2,0,4,1,0,1,0,1,Australia
+363,Holiday Destinations,Australia,holiday destinations,domestic holiday destinations,4,1,4,0,2,0,0,3,3,4,2,Australia
+364,Home Improvement Retailer,Australia,home improvement retailer,home improvement retailer,3,3,4,3,1,0,0,0,3,0,2,Australia
+365,Home Improvement Retailer,New Zealand,home improvement retailer,home improvement retailer,3,3,4,3,1,0,0,0,0,3,4,New Zealand
+366,Homeware,Australia,homeware,bathroom fixtures & furniture,3,3,2,3,0,2,4,1,3,3,3,Australia
+367,Homeware,United States,homeware,bathroom fixtures & furniture,3,3,2,3,0,2,4,1,4,1,1,United States
+368,Homeware Retailers,New Zealand,homeware retailers,bathroom fixtures & furniture,1,3,2,1,0,2,4,1,4,4,2,New Zealand
+369,Honey,Australia,honey,honey,2,3,3,4,3,2,4,3,4,3,2,Australia
+370,Hormone Optimisation,United States,hormone optimisation,hormone optimisation,1,2,1,4,2,2,4,0,1,3,0,United States
+371,Hormone Products/Services (Female Only),United Kingdom,hormone products services,hormone products/services (female only),2,3,2,4,1,1,0,2,1,0,3,United Kingdom
+372,Hospitality Reward programs,United States,hospitality reward programs,hospitality reward programs,4,0,4,0,0,2,1,2,3,3,3,United States
+373,Hot Rotisserie Meats,Australia,hot rotisserie meats,hot rotisserie meats,0,2,2,4,4,4,1,4,0,0,3,Australia
+374,Hot Tubs,United Kingdom,hot tubs,hot tubs,0,3,3,2,3,4,3,1,0,0,0,United Kingdom
+375,Hotels,New Zealand,hotels,hotels,1,2,3,2,2,2,0,2,1,2,1,New Zealand
+376,Hotels - Vegas,United States,hotels vegas,hotels,4,2,2,2,2,2,0,2,3,2,2,United States
+377,Household Fixtures,Australia,household fixtures,household fixtures,1,2,0,1,2,0,0,3,4,1,1,Australia
+378,Humanitarian Charities,Australia,humanitarian charities,humanitarian charities,0,4,0,2,3,0,4,2,3,4,0,Australia
+379,"Hunting, shooting and fishing (Apparel and Equipment)",United States,hunting shooting and fishing,"hunting, shooting and fishing (apparel and equipment)",3,4,0,0,3,3,4,1,1,3,2,United States
+380,Icecream or frozen desserts,United States,icecream or frozen desserts,icecream or frozen desserts,3,0,1,2,1,0,2,4,0,4,1,United States
+381,Imperfect Fruit and Vegetable Boxes,Australia,imperfect fruit and vegetable boxes,imperfect fruit and vegetable boxes,1,4,3,1,0,2,2,3,2,0,2,Australia
+382,In-Home Care,New Zealand,in home care,in-home care,0,0,1,1,3,2,0,0,3,2,0,New Zealand
+383,In-store Charity Donations,Australia,in store charity donations,in-store charity donations,2,4,0,3,4,0,0,0,1,4,2,Australia
+384,Indoor & Outdoor Cleaners,Australia,indoor and outdoor cleaners,indoor & outdoor cleaners,2,1,2,2,0,3,3,0,2,2,3,Australia
+385,Indoor & Outdoor Cleaners,New Zealand,indoor and outdoor cleaners,indoor & outdoor cleaners,2,1,2,2,0,3,3,0,1,0,3,New Zealand
+386,Insect Repellent,United States,insect repellent,insect repellent,3,2,0,2,4,0,4,2,0,1,1,United States
+387,Insurance,New Zealand,insurance,car insurance,4,1,1,0,3,1,3,4,2,2,4,New Zealand
+388,International Airlines,Australia,international airlines,airlines,1,0,3,3,2,4,2,1,1,3,3,Australia
+389,International Airlines,United Kingdom,international airlines,airlines,1,0,3,3,2,4,2,1,3,3,1,United Kingdom
+390,International Airlines,United States,international airlines,airlines,1,0,3,3,2,4,2,1,1,1,4,United States
+391,International Cruises,Australia,international cruises,international cruises,1,2,1,1,2,1,1,2,2,4,4,Australia
+392,International Cruises,United States,international cruises,international cruises,1,2,1,1,2,1,1,2,4,2,3,United States
+393,International Money Transfer Services,Australia,international money transfer services,international money transfer services,3,3,4,1,2,0,2,4,4,2,2,Australia
+394,International Money Transfer Services,Australia,international money transfer services,international money transfer services,3,3,4,1,2,0,2,4,1,3,3,Australia
+395,International Money Transfer Services,New Zealand,international money transfer services,international money transfer services,3,3,4,1,2,0,2,4,4,0,4,New Zealand
+396,International Money Transfer Services,New Zealand,international money transfer services,international money transfer services,3,3,4,1,2,0,2,4,4,2,0,New Zealand
+397,International Money Transfer Services,United States,international money transfer services,international money transfer services,3,3,4,1,2,0,2,4,0,0,3,United States
+398,International Travel Bookings,United Kingdom,international travel bookings,international travel bookings,4,1,1,4,4,0,2,4,2,4,2,United Kingdom
+399,Internet Provider,Australia,internet provider,internet provider,0,4,1,0,0,4,3,1,1,2,0,Australia
+400,Internet Provider,New Zealand,internet provider,internet provider,0,4,1,0,0,4,3,1,0,2,0,New Zealand
+401,Internet Safety Service,New Zealand,internet safety service,internet safety service,3,3,4,4,0,2,0,4,1,2,4,New Zealand
+402,Jeans,Australia,jeans,jeans,2,0,2,0,0,1,1,2,0,4,4,Australia
+403,Jewellery and Accessories,United States,jewellery and accessories,fine jewellery,3,4,1,0,4,3,4,1,2,4,3,United States
+404,Job Listings Websites,Australia,job listings websites,car listing websites,0,3,4,0,2,0,4,3,0,4,1,Australia
+405,Kids' Beverages,United States,kids beverages,kids' beverages,2,4,2,1,3,0,0,0,2,0,0,United States
+406,Kids’ Packaged Snacks,Australia,kids packaged snacks,chilled packaged snacks,1,1,4,3,2,3,1,1,3,2,3,Australia
+407,Kitchenware,United States,kitchenware,kitchenware,4,3,1,0,1,2,0,0,3,1,4,United States
+408,Kitchenware Retailers,Australia,kitchenware retailers,kitchenware,2,1,1,0,2,2,0,0,4,4,0,Australia
+409,KiwiSaver,New Zealand,kiwisaver,kiwisaver,4,3,1,0,2,4,3,2,4,3,2,New Zealand
+410,KiwiSaver,New Zealand,kiwisaver,kiwisaver,4,3,1,0,2,4,3,2,0,4,2,New Zealand
+411,Landscaping Services,New Zealand,landscaping services,landscaping services,0,3,4,4,2,0,1,2,0,1,2,New Zealand
+412,Large Household Appliance Retailers,Australia,large household appliance retailers,large household appliance retailers,1,1,2,3,2,2,2,2,0,1,0,Australia
+413,Large Household Appliances,Australia,large household appliances,large household appliance retailers,4,4,2,1,3,2,2,2,3,2,0,Australia
+414,Large Household Appliances,Australia,large household appliances,large household appliance retailers,4,4,2,1,3,2,2,2,3,4,0,Australia
+415,Large Household Appliances,New Zealand,large household appliances,large household appliance retailers,4,4,2,1,3,2,2,2,4,2,1,New Zealand
+416,Large Household Appliances,United States,large household appliances,large household appliance retailers,4,4,2,1,3,2,2,2,3,4,4,United States
+417,Laundry Care,Australia,laundry care,laundry care,1,0,2,0,4,3,0,2,0,4,3,Australia
+418,Laundry Care,United Kingdom,laundry care,laundry care,1,0,2,0,4,3,0,2,1,3,2,United Kingdom
+419,Laundry Care,United States,laundry care,laundry care,1,0,2,0,4,3,0,2,0,2,3,United States
+420,Laundry Stain Removers,Australia,laundry stain removers,laundry stain removers,2,2,0,2,4,2,3,2,0,0,3,Australia
+421,Laundry Stain Removers,New Zealand,laundry stain removers,laundry stain removers,2,2,0,2,4,2,3,2,2,1,1,New Zealand
+422,Lawyers/Law Firms,Australia,lawyers law firms,lawyers/law firms,0,4,2,3,4,4,4,4,3,0,0,Australia
+423,Life Insurance Providers,Australia,life insurance providers,car insurance,1,1,1,2,2,1,3,4,0,1,1,Australia
+424,Life Insurance Providers,New Zealand,life insurance providers,car insurance,1,1,1,2,2,1,3,4,4,3,2,New Zealand
+425,Lip Balm,United Kingdom,lip balm,lip balm,4,0,0,4,1,1,3,1,2,3,4,United Kingdom
+426,Liquid Cooking Stock,Australia,liquid cooking stock,liquid cooking stock,3,1,4,0,1,0,3,2,3,3,1,Australia
+427,Liquor Retailer,Australia,liquor retailer,liquor retailer,3,2,3,0,2,3,3,0,2,3,2,Australia
+428,Liquor Retailer,New Zealand,liquor retailer,liquor retailer,3,2,3,0,2,3,3,0,3,2,0,New Zealand
+429,Loans or Lending Services,Australia,loans or lending services,loans or lending services,0,1,1,2,0,2,2,2,0,0,0,Australia
+430,Long-life Fruit Juices,United States,long life fruit juices,long-life fruit juices,4,0,3,1,0,4,4,3,2,4,0,United States
+431,Lotteries,Australia,lotteries,charity lotteries or art union,3,3,2,0,4,3,1,2,4,0,2,Australia
+432,Lotteries,United Kingdom,lotteries,charity lotteries or art union,3,3,2,0,4,3,1,2,1,0,3,United Kingdom
+433,Loungewear,Australia,loungewear,loungewear,3,3,1,3,3,4,1,1,2,0,1,Australia
+434,Loyalty Programmes,Australia,loyalty programmes,loyalty programmes,1,3,0,1,2,3,1,2,0,3,2,Australia
+435,Luggage & Travel products,Australia,luggage and travel products,luggage & travel products,1,3,4,0,0,0,2,4,3,2,4,Australia
+436,Luxury Car Hire,United Kingdom,luxury car hire,luxury car hire,4,3,4,4,1,4,2,3,0,1,4,United Kingdom
+437,Luxury Cruises,United States,luxury cruises,luxury cruises,4,2,2,2,4,0,0,4,1,4,2,United States
+438,Luxury Fine Jewellery (Excl. Watches),Australia,luxury fine jewellery,fine jewellery,1,3,4,2,0,3,4,1,0,1,3,Australia
+439,Luxury Hotels,Australia,luxury hotels,hotels,1,4,1,0,1,2,0,2,4,3,0,Australia
+440,Luxury Hotels - Tasmania,Australia,luxury hotels tasmania,hotels,1,4,3,3,0,2,0,2,3,1,3,Australia
+441,Luxury Leather Bags/Accessories,Australia,luxury leather bags accessories,luxury leather bags/accessories,2,1,4,0,1,0,1,4,3,2,4,Australia
+442,Luxury Leather Bags/Accessories,New Zealand,luxury leather bags accessories,luxury leather bags/accessories,2,1,4,0,1,0,1,4,3,1,0,New Zealand
+443,Luxury Leather Bags/Accessories,United Kingdom,luxury leather bags accessories,luxury leather bags/accessories,2,1,4,0,1,0,1,4,4,2,2,United Kingdom
+444,Luxury Leather Bags/Accessories,United States,luxury leather bags accessories,luxury leather bags/accessories,2,1,4,0,1,0,1,4,4,3,2,United States
+445,Luxury Marketplace,United States,luxury marketplace,luxury marketplace,2,3,3,0,3,2,3,0,4,4,4,United States
+446,Luxury Real Estate Service,Australia,luxury real estate service,luxury real estate service,3,3,1,3,0,2,3,0,1,1,4,Australia
+447,Luxury Tours,United States,luxury tours,luxury tours,2,4,3,1,4,2,1,4,3,4,2,United States
+448,Makeup & Cosmetics,Australia,makeup and cosmetics,makeup & cosmetics,1,0,0,1,4,3,1,1,4,2,1,Australia
+449,Makeup & Cosmetics,New Zealand,makeup and cosmetics,makeup & cosmetics,1,0,0,1,4,3,1,1,2,3,0,New Zealand
+450,Makeup & Cosmetics,United States,makeup and cosmetics,makeup & cosmetics,1,0,0,1,4,3,1,1,4,2,1,United States
+451,"Mattresses, beds, and pillows (Online Channel)",United States,mattresses beds and pillows,beds and mattresses retailer,0,2,0,1,3,0,3,2,4,1,2,United States
+452,Meal Delivery,New Zealand,meal delivery,meal delivery,2,2,1,2,0,2,4,2,2,0,3,New Zealand
+453,Meal Kit Delivery Service,Australia,meal kit delivery service,meal delivery,2,4,2,4,1,2,4,2,0,2,0,Australia
+454,Meal Kit Subscriptions,United States,meal kit subscriptions,car subscriptions,4,4,4,4,0,4,0,1,3,4,4,United States
+455,Meal Kits & Meal Planning Services,New Zealand,meal kits and meal planning services,meal kits & meal planning services,2,2,1,4,2,3,4,2,3,0,1,New Zealand
+456,Meat Alternatives,Australia,meat alternatives,coffee alternatives,2,4,4,0,0,4,4,4,4,4,0,Australia
+457,Meat and Seafood,United States,meat and seafood,meat and seafood,0,0,1,4,2,0,4,1,2,1,3,United States
+458,Medical Diagnostic Services,New Zealand,medical diagnostic services,medical diagnostic services,4,0,0,2,3,0,4,1,2,2,1,New Zealand
+459,Medical Research Organisations,Australia,medical research organisations,medical research organisations,3,1,1,4,0,4,0,0,1,3,0,Australia
+460,Memory or Cognitive Products,Australia,memory or cognitive products,memory or cognitive products,1,1,3,4,0,4,1,4,1,4,0,Australia
+461,Men's Activewear,United States,men s activewear,activewear,4,0,2,3,1,3,0,2,4,2,4,United States
+462,Men's Athleisure Wear,United States,men s athleisure wear,men's athleisure wear,1,2,4,1,0,2,0,3,3,0,0,United States
+463,Men's Clothing,United States,men s clothing,big and tall men's clothing,1,1,3,2,4,2,2,3,0,4,2,United States
+464,Men's Formal Footwear/Dress Shoes,Australia,men s formal footwear dress shoes,formal footwear/dress shoes,0,0,2,4,4,2,1,4,3,2,3,Australia
+465,Men's Online Health Providers,Australia,men s online health providers,car insurance,1,0,3,0,2,1,3,4,1,3,1,Australia
+466,Men's Performance Wear,United States,men s performance wear,men's performance wear,0,2,1,4,3,0,4,3,3,0,0,United States
+467,Men's Personal Care Products (Male Only),United States,men s personal care products,men's personal care products (male only),1,1,2,4,2,0,2,2,3,3,0,United States
+468,Mental Health Services,Australia,mental health services,mental health services,3,1,3,3,2,0,3,2,3,3,2,Australia
+469,Mental Performance Supplements,Australia,mental performance supplements,men's performance wear,1,1,2,3,2,0,4,3,4,0,1,Australia
+470,Mental Performance Supplements,New Zealand,mental performance supplements,men's performance wear,1,1,2,3,2,0,4,3,0,4,2,New Zealand
+471,Men’s Major Sporting Events,New Zealand,men s major sporting events,men’s major sporting events,2,4,1,1,0,1,3,1,4,0,4,New Zealand
+472,Mid Priced Wine,New Zealand,mid priced wine,mid priced wine,0,1,4,1,2,0,2,1,3,2,0,New Zealand
+473,Mid Priced Wine,United Kingdom,mid priced wine,mid priced wine,0,1,4,1,2,0,2,1,4,0,2,United Kingdom
+474,Mobile Gaming Accessories,United States,mobile gaming accessories,mobile gaming accessories,0,0,0,3,3,0,2,4,4,3,4,United States
+475,Mobile Phone Services,Australia,mobile phone services,mobile phone services,2,0,2,0,1,3,2,2,0,3,4,Australia
+476,Mobile Phone Services,Australia,mobile phone services,mobile phone services,2,0,2,0,1,3,2,2,0,1,4,Australia
+477,Mobile Phone Services,New Zealand,mobile phone services,mobile phone services,2,0,2,0,1,3,2,2,3,4,1,New Zealand
+478,Mobile Phone Services,United States,mobile phone services,mobile phone services,2,0,2,0,1,3,2,2,3,2,2,United States
+479,Money Transfer Services,New Zealand,money transfer services,international money transfer services,2,1,3,2,3,0,2,4,4,1,0,New Zealand
+480,Money Transfer Services,United States,money transfer services,international money transfer services,2,1,3,2,3,0,2,4,2,1,4,United States
+481,Mortgage & Investing,New Zealand,mortgage and investing,mortgage & investing,1,4,2,2,0,2,3,3,1,3,1,New Zealand
+482,Mortgages & Home Loans,Australia,mortgages and home loans,mortgages & home loans,0,3,2,0,4,0,1,4,3,3,3,Australia
+483,Mortgages & Home Loans,Australia,mortgages and home loans,mortgages & home loans,0,3,2,0,4,0,1,4,3,3,4,Australia
+484,Mortgages & Home Loans,Australia,mortgages and home loans,mortgages & home loans,0,3,2,0,4,0,1,4,3,0,0,Australia
+485,Mortgages & Home Loans,New Zealand,mortgages and home loans,mortgages & home loans,0,3,2,0,4,0,1,4,3,0,1,New Zealand
+486,Mortgages & Home Loans,United States,mortgages and home loans,mortgages & home loans,0,3,2,0,4,0,1,4,0,3,0,United States
+487,Mouthwash,Australia,mouthwash,mouthwash,4,0,2,4,4,2,3,2,1,2,3,Australia
+488,Movie Theatres,United States,movie theatres,movie theatres,3,1,4,0,1,1,0,4,4,4,1,United States
+489,Mānuka Honey,United States,manuka honey,honey,3,4,3,0,1,2,4,3,0,0,2,United States
+490,NBA Sponsors,United States,nba sponsors,nba sponsors,3,1,2,3,2,2,3,1,2,3,3,United States
+491,NFL Sponsors,United States,nfl sponsors,nba sponsors,4,1,3,4,3,2,3,1,1,2,3,United States
+492,Nail Polish,United States,nail polish,gel nail polish (female only),1,3,2,1,3,2,4,4,3,4,0,United States
+493,National Football League (NFL),United States,national football league,national football league (nfl),1,1,3,2,4,4,1,3,3,1,4,United States
+494,National Sports Leagues,United States,national sports leagues,national sports leagues,0,2,4,3,4,0,2,0,4,3,0,United States
+495,Natural Deodorant,Australia,natural deodorant,natural deodorant,1,2,0,2,0,1,4,4,1,0,4,Australia
+496,Natural Deodorant,United Kingdom,natural deodorant,natural deodorant,1,2,0,2,0,1,4,4,2,1,3,United Kingdom
+497,Natural Health Supplements,Australia,natural health supplements,health supplements,2,0,4,3,3,3,3,1,2,3,3,Australia
+498,Natural Health Supplements,New Zealand,natural health supplements,health supplements,2,0,4,3,3,3,3,1,4,1,2,New Zealand
+499,New Builds,Australia,new builds,new builds,3,2,4,2,3,3,3,3,2,3,2,Australia
+500,New Cars,Australia,new cars,new cars,0,3,4,1,3,4,1,2,4,2,4,Australia
+501,New Cars,Australia,new cars,new cars,0,3,4,1,3,4,1,2,3,1,0,Australia
+502,New Cars,New Zealand,new cars,new cars,0,3,4,1,3,4,1,2,2,1,3,New Zealand
+503,New Cars,United States,new cars,new cars,0,3,4,1,3,4,1,2,2,2,3,United States
+504,New Electric Cars,New Zealand,new electric cars,new electric cars,2,2,4,3,3,3,0,1,1,0,1,New Zealand
+505,New Utes/SUVs,Australia,new utes suvs,new utes/suvs,0,3,3,3,3,2,2,0,0,1,3,Australia
+506,New Utes/SUVs,New Zealand,new utes suvs,new utes/suvs,0,3,3,3,3,2,2,0,4,4,0,New Zealand
+507,New York News,Australia,new york news,new york news,4,2,3,4,4,3,1,4,2,1,2,Australia
+508,News or Media Sources,Australia,news or media sources,australian news & media sources,4,0,3,2,1,1,4,1,0,4,1,Australia
+509,News or Media Sources,New Zealand,news or media sources,australian news & media sources,4,0,3,2,1,1,4,1,3,0,2,New Zealand
+510,Nicotine Products,United Kingdom,nicotine products,nicotine products,0,2,4,4,0,0,4,3,2,4,2,United Kingdom
+511,Non-Dairy Milk,Australia,non dairy milk,cafe non-dairy milk,2,4,4,1,4,2,3,3,3,2,4,Australia
+512,Non-Dairy Milk,New Zealand,non dairy milk,cafe non-dairy milk,2,4,4,1,4,2,3,3,3,2,2,New Zealand
+513,Nutrition & Fitness Services,Australia,nutrition and fitness services,at-home fitness,1,1,0,4,0,1,0,0,4,4,3,Australia
+514,Nutrition & Fitness Services,Canada,nutrition and fitness services,at-home fitness,1,1,0,4,0,1,0,0,0,0,0,(always in training)
+515,Nutrition & Fitness Services,United Kingdom,nutrition and fitness services,at-home fitness,1,1,0,4,0,1,0,0,2,4,4,United Kingdom
+516,Nutrition & Fitness Services,United States,nutrition and fitness services,at-home fitness,1,1,0,4,0,1,0,0,1,3,4,United States
+517,Office & Stationery Supplies Retailer,Australia,office and stationery supplies retailer,office & stationery supplies retailer,2,1,2,0,3,2,0,2,0,2,4,Australia
+518,Online Alcohol Retailers,Australia,online alcohol retailers,online alcohol retailers,1,1,2,3,0,3,0,3,2,0,2,Australia
+519,Online Betting Services,Australia,online betting services,online betting services,0,3,0,2,4,1,1,1,1,1,3,Australia
+520,Online Betting Services,United Kingdom,online betting services,online betting services,0,3,0,2,4,1,1,1,2,2,1,United Kingdom
+521,Online Car Marketplace,Australia,online car marketplace,luxury marketplace,0,4,3,2,1,2,3,0,3,4,2,Australia
+522,Online Car Marketplace,Canada,online car marketplace,luxury marketplace,0,4,3,2,1,2,3,0,3,2,1,(always in training)
+523,Online Car Marketplace,United Kingdom,online car marketplace,luxury marketplace,0,4,3,2,1,2,3,0,0,0,4,United Kingdom
+524,Online Car Marketplace,United States,online car marketplace,luxury marketplace,0,4,3,2,1,2,3,0,0,1,4,United States
+525,Online Casinos,United States,online casinos,online casinos,4,4,3,3,3,1,0,3,4,0,2,United States
+526,Online Female Fashion,Australia,online female fashion,female fashion,3,0,3,2,1,3,1,3,0,1,1,Australia
+527,Online Food Delivery,Australia,online food delivery,meal delivery,0,1,1,4,0,2,4,2,3,0,1,Australia
+528,Online Food Delivery,United Kingdom,online food delivery,meal delivery,0,1,1,4,0,2,4,2,0,2,4,United Kingdom
+529,Online Food Delivery,United States,online food delivery,meal delivery,0,1,1,4,0,2,4,2,2,3,3,United States
+530,Online Gambling,Australia,online gambling,gambling,4,2,1,2,4,2,3,3,0,1,0,Australia
+531,Online Gambling,United States,online gambling,gambling,4,2,1,2,4,2,3,3,1,4,0,United States
+532,Online Grocery Delivery,Australia,online grocery delivery,meal delivery,4,1,3,3,1,2,4,2,0,1,0,Australia
+533,Online Grocery Delivery,New Zealand,online grocery delivery,meal delivery,4,1,3,3,1,2,4,2,1,1,4,New Zealand
+534,Online Health Services,United States,online health services,mental health services,4,0,4,1,3,0,3,2,0,1,4,United States
+535,Online Healthcare,Australia,online healthcare,online healthcare,1,4,0,3,1,3,1,1,3,0,3,Australia
+536,Online Learning Platforms,United States,online learning platforms,online learning platforms,4,2,1,1,0,3,4,4,3,3,2,United States
+537,Online Market Places,Australia,online market places,luxury marketplace,3,1,0,1,4,2,3,0,3,0,3,Australia
+538,Online Market Places,New Zealand,online market places,luxury marketplace,3,1,0,1,4,2,3,0,4,3,4,New Zealand
+539,Online Mental Health Services,United States,online mental health services,mental health services,1,4,4,4,1,0,3,2,2,1,4,United States
+540,Online Outlet Retailer,Australia,online outlet retailer,online alcohol retailers,0,0,1,4,4,3,0,3,3,1,1,Australia
+541,Online Packaged Holidays,Australia,online packaged holidays,online packaged holidays,3,0,1,1,4,3,2,1,1,1,4,Australia
+542,Online Physical Health Services (Female Only),Australia,online physical health services,mental health services,2,3,1,0,2,0,3,2,1,4,3,Australia
+543,Online Physical Health Services (Male Only),Australia,online physical health services,mental health services,3,2,1,4,3,0,3,2,4,4,3,Australia
+544,Online Retailer,Australia,online retailer,online alcohol retailers,4,3,0,2,2,3,0,3,0,4,1,Australia
+545,Online Retailer,United Kingdom,online retailer,online alcohol retailers,4,3,0,2,2,3,0,3,2,4,0,United Kingdom
+546,Online Retailer,United States,online retailer,online alcohol retailers,4,3,0,2,2,3,0,3,0,3,0,United States
+547,Online Travel Booking,United States,online travel booking,international travel bookings,2,3,0,4,4,0,2,4,4,1,4,United States
+548,Op-shops,Australia,op shops,op-shops,1,4,4,0,4,4,3,0,0,3,3,Australia
+549,Oral Health Care,Australia,oral health care,oral health care,4,0,3,0,1,1,1,2,1,4,2,Australia
+550,Oral Health Care,United Kingdom,oral health care,oral health care,4,0,3,0,1,1,1,2,3,4,1,United Kingdom
+551,Outdoor Apparel,Australia,outdoor apparel,outdoor apparel,1,4,2,0,4,4,2,3,1,2,0,Australia
+552,Outdoor Apparel,New Zealand,outdoor apparel,outdoor apparel,1,4,2,0,4,4,2,3,3,0,4,New Zealand
+553,Outdoor Pursuits Apparel,Australia,outdoor pursuits apparel,outdoor apparel,2,1,4,4,4,4,2,3,4,3,4,Australia
+554,Outdoor Pursuits Apparel,New Zealand,outdoor pursuits apparel,outdoor apparel,2,1,4,4,4,4,2,3,1,0,1,New Zealand
+555,Outdoor Pursuits Apparel,United States,outdoor pursuits apparel,outdoor apparel,2,1,4,4,4,4,2,3,2,2,3,United States
+556,Outdoor Pursuits Footwear,New Zealand,outdoor pursuits footwear,outdoor apparel,3,0,0,3,1,4,2,3,4,3,3,New Zealand
+557,Outdoor Pursuits Retailer,Australia,outdoor pursuits retailer,outdoor apparel,2,1,2,0,1,4,2,3,1,4,2,Australia
+558,Outdoor Pursuits Retailer,United States,outdoor pursuits retailer,outdoor apparel,2,1,2,0,1,4,2,3,2,2,2,United States
+559,Outerwear,United States,outerwear,outerwear,3,4,4,1,1,3,1,0,3,0,0,United States
+560,Packaged Baked Goods (Excl. Bread),Australia,packaged baked goods,packaged baked goods (excl. bread),3,3,4,0,1,4,2,3,1,2,3,Australia
+561,Packaged Noodles,New Zealand,packaged noodles,packaged noodles,0,1,1,4,2,3,4,2,2,2,2,New Zealand
+562,Packaged Nuts,United States,packaged nuts,packaged nuts,4,0,3,1,1,4,4,2,1,1,0,United States
+563,Packaged Rice,New Zealand,packaged rice,packaged nuts,2,2,3,1,0,4,4,2,4,1,3,New Zealand
+564,Packaged Snacks,Australia,packaged snacks,chilled packaged snacks,3,2,2,1,3,3,1,1,0,1,0,Australia
+565,Packaged Snacks,New Zealand,packaged snacks,chilled packaged snacks,3,2,2,1,3,3,1,1,4,1,1,New Zealand
+566,Pain Relief,Australia,pain relief,pain relief,2,2,0,1,1,4,0,2,2,4,0,Australia
+567,Pain Relief,United Kingdom,pain relief,pain relief,2,2,0,1,1,4,0,2,3,2,3,United Kingdom
+568,"Paint, Coatings, and Wood-Stains Retailers",New Zealand,paint coatings and wood stains retailers,"paint, coatings, and wood-stains",4,1,1,1,0,3,4,0,1,0,1,New Zealand
+569,"Paint, coatings, and wood-stains",New Zealand,paint coatings and wood stains,"paint, coatings, and wood-stains",3,3,3,0,1,3,4,0,1,3,0,New Zealand
+570,"Pasta, noodles and grains",United States,pasta noodles and grains,"pasta, noodles and grains",2,0,4,4,0,3,0,0,0,0,2,United States
+571,Payroll Software,New Zealand,payroll software,payroll software,2,3,4,3,4,2,2,0,3,2,2,New Zealand
+572,Peanut or Nut Butter,Australia,peanut or nut butter,peanut or nut butter,3,3,1,1,1,1,1,1,0,1,1,Australia
+573,Peanut or Nut Butter,Australia,peanut or nut butter,peanut or nut butter,3,3,1,1,1,1,1,1,3,4,1,Australia
+574,Peanut or Nut Butter,New Zealand,peanut or nut butter,peanut or nut butter,3,3,1,1,1,1,1,1,3,3,0,New Zealand
+575,Performing Arts,United Kingdom,performing arts,performing arts,3,2,4,0,2,2,3,2,1,3,2,United Kingdom
+576,Period Products,Australia,period products,period products,2,2,1,0,3,2,2,4,4,2,3,Australia
+577,Period Products,New Zealand,period products,period products,2,2,1,0,3,2,2,4,1,1,1,New Zealand
+578,Period Products,United Kingdom,period products,period products,2,2,1,0,3,2,2,4,4,3,2,United Kingdom
+579,Personal Banking,Australia,personal banking,personal banking,2,0,3,3,1,1,1,4,2,0,0,Australia
+580,Personal Banking,Australia,personal banking,personal banking,2,0,3,3,1,1,1,4,1,4,2,Australia
+581,Personal Banking,New Zealand,personal banking,personal banking,2,0,3,3,1,1,1,4,0,0,4,New Zealand
+582,Personal Banking,United Kingdom,personal banking,personal banking,2,0,3,3,1,1,1,4,0,0,0,United Kingdom
+583,Personal Banking,United States,personal banking,personal banking,2,0,3,3,1,1,1,4,1,4,0,United States
+584,Personal Banking,United States,personal banking,personal banking,2,0,3,3,1,1,1,4,1,2,1,United States
+585,Personal Banking,United States,personal banking,personal banking,2,0,3,3,1,1,1,4,1,1,3,United States
+586,Personal Care Products,Australia,personal care products,men's personal care products (male only),0,0,2,4,4,0,2,2,1,3,3,Australia
+587,Personal Care Products,United States,personal care products,men's personal care products (male only),0,0,2,4,4,0,2,2,0,3,3,United States
+588,Personal Computers,Australia,personal computers,personal computers,0,2,0,0,0,3,1,0,0,3,4,Australia
+589,Personal Loans Service,Australia,personal loans service,personal loans service,0,2,1,4,0,1,1,3,4,1,1,Australia
+590,Personal Loans Service,New Zealand,personal loans service,personal loans service,0,2,1,4,0,1,1,3,3,0,0,New Zealand
+591,Personal Loans Service,New Zealand,personal loans service,personal loans service,0,2,1,4,0,1,1,3,3,4,2,New Zealand
+592,Personal Loans Service,United States,personal loans service,personal loans service,0,2,1,4,0,1,1,3,0,4,0,United States
+593,Personalised Books,United Kingdom,personalised books,personalised books,1,3,2,2,3,1,2,0,1,0,4,United Kingdom
+594,Personalised Books,United States,personalised books,personalised books,1,3,2,2,3,1,2,0,0,2,2,United States
+595,Personalised Gifts,United Kingdom,personalised gifts,personalised books,4,4,4,3,0,1,2,0,1,4,0,United Kingdom
+596,Personalised Photo Books,Australia,personalised photo books,personalised books,3,0,0,3,0,1,2,0,4,1,4,Australia
+597,Personalized Gifts,United States,personalized gifts,personalised books,3,4,1,3,4,1,2,0,3,1,3,United States
+598,Pest Control Products,Australia,pest control products,pest control products,4,3,4,4,3,3,0,4,2,0,3,Australia
+599,Pest Control Products,New Zealand,pest control products,pest control products,4,3,4,4,3,3,0,4,0,4,4,New Zealand
+600,Pest Control Products,United States,pest control products,pest control products,4,3,4,4,3,3,0,4,4,4,3,United States
+601,Pet Care,Australia,pet care,oral health care,2,4,1,4,4,1,1,2,2,2,1,Australia
+602,Pet Care,New Zealand,pet care,oral health care,2,4,1,4,4,1,1,2,4,3,2,New Zealand
+603,Pet Care,United States,pet care,oral health care,2,4,1,4,4,1,1,2,4,2,4,United States
+604,Pet Care Retailer,Australia,pet care retailer,oral health care,2,1,3,0,3,1,1,2,1,0,2,Australia
+605,Pet Care Retailer,New Zealand,pet care retailer,oral health care,2,1,3,0,3,1,1,2,2,1,3,New Zealand
+606,Pet Care Services,Australia,pet care services,oral health care,4,2,0,4,0,1,1,2,2,1,2,Australia
+607,Pet Food,Australia,pet food,pet food,4,1,4,2,0,2,4,1,1,0,4,Australia
+608,Pet Food,New Zealand,pet food,pet food,4,1,4,2,0,2,4,1,3,3,3,New Zealand
+609,Pet Food,United States,pet food,pet food,4,1,4,2,0,2,4,1,4,0,2,United States
+610,Pet Food,United States,pet food,pet food,4,1,4,2,0,2,4,1,4,3,0,United States
+611,Pet Oral Care,United States,pet oral care,oral health care,1,1,4,1,0,1,1,2,3,3,1,United States
+612,Pharmacy/Chemist Retailers,Australia,pharmacy chemist retailers,pharmacy/chemist retailers,0,0,4,3,3,0,0,2,4,2,3,Australia
+613,Pharmacy/Chemist Retailers,New Zealand,pharmacy chemist retailers,pharmacy/chemist retailers,0,0,4,3,3,0,0,2,0,3,1,New Zealand
+614,Physiotherapists,New Zealand,physiotherapists,physiotherapists,0,2,0,4,0,4,0,2,3,0,4,New Zealand
+615,Picture & Art Framing Services,United States,picture and art framing services,picture & art framing services,2,3,1,2,1,4,2,4,3,3,3,United States
+616,Pop Music Artists,Australia,pop music artists,pop music artists,0,1,4,1,3,3,0,3,3,1,3,Australia
+617,Pop Music Artists,United Kingdom,pop music artists,pop music artists,0,1,4,1,3,3,0,3,0,1,2,United Kingdom
+618,Pop Music Artists,United States,pop music artists,pop music artists,0,1,4,1,3,3,0,3,0,0,4,United States
+619,Pre-made Meal Delivery Service,Australia,pre made meal delivery service,meal delivery,3,1,0,0,1,2,4,2,1,3,2,Australia
+620,Pre-made burgers/patties,New Zealand,pre made burgers patties,pre-made burgers/patties,2,0,3,2,4,3,2,3,2,4,2,New Zealand
+621,Pre-mixed alcoholic drinks/RTDs,Australia,pre mixed alcoholic drinks rtds,pre-mixed alcoholic drinks/rtds,0,1,1,3,2,0,4,0,2,0,4,Australia
+622,Pre-mixed alcoholic drinks/RTDs,New Zealand,pre mixed alcoholic drinks rtds,pre-mixed alcoholic drinks/rtds,0,1,1,3,2,0,4,0,0,1,1,New Zealand
+623,Pre-mixed alcoholic drinks/RTDs,New Zealand,pre mixed alcoholic drinks rtds,pre-mixed alcoholic drinks/rtds,0,1,1,3,2,0,4,0,1,2,0,New Zealand
+624,Pre-mixed cocktails,Australia,pre mixed cocktails,pre-mixed cocktails,1,1,3,1,3,2,3,2,2,0,4,Australia
+625,Premium Breakfast Cereals,Australia,premium breakfast cereals,premium breakfast cereals,4,2,2,3,0,2,3,3,4,4,1,Australia
+626,Premium Breakfast Cereals,New Zealand,premium breakfast cereals,premium breakfast cereals,4,2,2,3,0,2,3,3,3,3,3,New Zealand
+627,Premium Butter & Spreads,United States,premium butter and spreads,premium butter & spreads,2,4,3,1,0,3,2,4,3,0,3,United States
+628,Premium Cookware,Australia,premium cookware,premium cookware,0,3,0,2,1,0,2,4,4,3,4,Australia
+629,Premium Cookware,United Kingdom,premium cookware,premium cookware,0,3,0,2,1,0,2,4,0,3,1,United Kingdom
+630,Premium Cookware,United States,premium cookware,premium cookware,0,3,0,2,1,0,2,4,2,2,0,United States
+631,Premium Dog Food,Australia,premium dog food,dog food,3,0,0,2,2,4,0,1,4,4,2,Australia
+632,Premium Dog Food,United States,premium dog food,dog food,3,0,0,2,2,4,0,1,4,3,0,United States
+633,Premium Dog Food,United States,premium dog food,dog food,3,0,0,2,2,4,0,1,4,2,2,United States
+634,Premium Dog Food,United States,premium dog food,dog food,3,0,0,2,2,4,0,1,2,2,2,United States
+635,Premium Fast Food,United States,premium fast food,dog food,2,0,2,1,2,4,0,1,4,1,0,United States
+636,Premium Haircare,United States,premium haircare,haircare,4,3,3,1,2,0,1,4,0,3,0,United States
+637,Premium Hotels - Tasmania,Australia,premium hotels tasmania,hotels,3,2,0,1,0,2,0,2,0,2,4,Australia
+638,Premium Men's Activewear,United States,premium men s activewear,activewear,4,3,1,2,2,3,0,2,0,4,0,United States
+639,Premium Men's Clothing (Male Only),Australia,premium men s clothing,big and tall men's clothing,0,1,3,1,0,2,2,3,4,2,0,Australia
+640,Premium Men's Clothing (Male Only),New Zealand,premium men s clothing,big and tall men's clothing,0,1,3,1,0,2,2,3,1,2,3,New Zealand
+641,Premium Men's Underwear,Canada,premium men s underwear,premium men's underwear,3,1,2,3,0,3,0,1,4,3,3,(always in training)
+642,Premium Men's Underwear,United States,premium men s underwear,premium men's underwear,3,1,2,3,0,3,0,1,4,3,1,United States
+643,Premium Red Meat,United States,premium red meat,premium red meat,2,4,3,1,2,0,1,0,4,4,4,United States
+644,Premium Sparkling Water,United States,premium sparkling water,premium sparkling water,4,4,2,4,4,4,3,0,2,3,2,United States
+645,Premium Supplements (Both Genders),United States,premium supplements,health supplements,0,3,2,2,2,3,3,1,0,3,0,United States
+646,Premium Supplements (Female Only),Australia,premium supplements,health supplements,4,0,1,0,2,3,3,1,3,4,2,Australia
+647,Premium Toilet Paper,Australia,premium toilet paper,premium toilet paper,1,1,1,2,4,4,3,2,1,3,3,Australia
+648,Premium Wine,Australia,premium wine,premium wine,0,4,4,0,0,3,0,2,2,2,1,Australia
+649,Premium Wine,United States,premium wine,premium wine,0,4,4,0,0,3,0,2,0,2,1,United States
+650,Premium Women's Clothing,United States,premium women s clothing,big and tall men's clothing,4,3,1,0,4,2,2,3,3,2,4,United States
+651,Premium haircare (Female Only),Australia,premium haircare,haircare,4,1,1,1,4,0,1,4,1,1,1,Australia
+652,Premium haircare (Female Only),United States,premium haircare,haircare,4,1,1,1,4,0,1,4,4,3,2,United States
+653,Premium haircare (Female Only),United States,premium haircare,haircare,4,1,1,1,4,0,1,4,2,4,0,United States
+654,Prescription Eyewear,Australia,prescription eyewear,prescription eyewear,4,1,3,2,4,1,1,1,4,2,4,Australia
+655,Property Listing Websites,Australia,property listing websites,car listing websites,0,0,0,3,4,0,4,3,4,2,0,Australia
+656,Property Valuations & Estimates,New Zealand,property valuations and estimates,property valuations & estimates,3,0,3,0,4,1,2,2,3,4,0,New Zealand
+657,Protein Bars,Canada,protein bars,protein bars,3,1,3,2,0,2,0,0,1,2,4,(always in training)
+658,Protein Bars,United Kingdom,protein bars,protein bars,3,1,3,2,0,2,0,0,2,3,1,United Kingdom
+659,Protein Bars,United States,protein bars,protein bars,3,1,3,2,0,2,0,0,2,2,2,United States
+660,RV Rentals,Canada,rv rentals,rv rentals,1,2,1,0,4,0,3,3,1,3,3,(always in training)
+661,RV Rentals,United States,rv rentals,rv rentals,1,2,1,0,4,0,3,3,0,1,1,United States
+662,Ready-To-Drink Protein Shakes,United Kingdom,ready to drink protein shakes,ready-to-drink protein shakes,1,2,3,4,3,3,0,2,3,0,3,United Kingdom
+663,Ready-made Meals,United Kingdom,ready made meals,ready-made meals,0,3,2,2,3,2,2,2,2,3,2,United Kingdom
+664,Real Estate Agencies,New Zealand,real estate agencies,real estate agencies,1,4,3,4,4,1,2,1,4,1,1,New Zealand
+665,Real Estate Service,Australia,real estate service,luxury real estate service,3,3,3,4,4,2,3,0,1,2,0,Australia
+666,Real Estate Service,Australia,real estate service,luxury real estate service,3,3,3,4,4,2,3,0,4,2,3,Australia
+667,Real Estate Service,New Zealand,real estate service,luxury real estate service,3,3,3,4,4,2,3,0,2,2,4,New Zealand
+668,Real Estate Service,United States,real estate service,luxury real estate service,3,3,3,4,4,2,3,0,4,2,1,United States
+669,Recruitment,Australia,recruitment,recruitment,0,4,4,1,0,1,0,2,3,2,1,Australia
+670,Recruitment,New Zealand,recruitment,recruitment,0,4,4,1,0,1,0,2,2,2,4,New Zealand
+671,Red Meat,New Zealand,red meat,premium red meat,0,1,1,1,0,0,1,0,3,4,3,New Zealand
+672,Residential Construction,New Zealand,residential construction,additional residential construction,3,4,2,3,2,0,3,0,1,1,1,New Zealand
+673,Residential Renovations Services,New Zealand,residential renovations services,residential renovations services,2,4,1,1,2,2,4,2,0,4,0,New Zealand
+674,Retail Establishments,Australia,retail establishments,retail establishments,2,2,2,2,1,2,1,2,0,1,3,Australia
+675,Reusable Bottles,Australia,reusable bottles,reusable bottles,3,4,0,3,3,4,4,3,0,4,4,Australia
+676,Reusable Bottles,New Zealand,reusable bottles,reusable bottles,3,4,0,3,3,4,4,3,3,1,0,New Zealand
+677,Reusable Drinkware,Canada,reusable drinkware,reusable drinkware,3,4,1,2,0,2,2,0,3,4,3,(always in training)
+678,Reusable Drinkware,United States,reusable drinkware,reusable drinkware,3,4,1,2,0,2,2,0,0,1,3,United States
+679,Rice Crackers,New Zealand,rice crackers,rice crackers,1,2,4,4,2,2,1,0,0,3,4,New Zealand
+680,Ride-share service,Australia,ride share service,ride-share service,1,2,2,2,1,0,2,2,0,2,1,Australia
+681,Roadside Assistance Membership,United States,roadside assistance membership,roadside assistance membership,4,2,2,1,4,0,3,3,0,3,1,United States
+682,Roofing,New Zealand,roofing,roofing,2,3,4,4,3,2,4,3,4,3,4,New Zealand
+683,Rugs,Australia,rugs,rugs,0,3,1,2,2,4,1,0,2,3,1,Australia
+684,Rugs,United States,rugs,rugs,0,3,1,2,2,4,1,0,3,4,2,United States
+685,Running Gear,New Zealand,running gear,running gear,3,1,0,4,0,1,4,4,3,3,2,New Zealand
+686,Rural Services,New Zealand,rural services,rural services,0,4,1,4,4,2,1,4,0,4,4,New Zealand
+687,Salmon,New Zealand,salmon,salmon,2,0,3,0,2,0,0,4,4,2,4,New Zealand
+688,"Sandals, flip-flops & open-toed footwear",Australia,sandals flip flops and open toed footwear,"sandals, flip-flops & open-toed footwear",1,0,1,3,1,4,1,4,1,2,3,Australia
+689,"Sandals, flip-flops & open-toed footwear",United States,sandals flip flops and open toed footwear,"sandals, flip-flops & open-toed footwear",1,0,1,3,1,4,1,4,3,4,0,United States
+690,Savoury Packaged Snacks,Australia,savoury packaged snacks,chilled packaged snacks,0,1,0,0,2,3,1,1,3,2,0,Australia
+691,Savoury Spreads,Australia,savoury spreads,savoury spreads,0,0,4,0,4,2,2,3,0,3,1,Australia
+692,Self Tan (Female Only),Australia,self tan,self tan (female only),4,4,2,0,2,1,0,3,1,2,2,Australia
+693,Self Tan (Female Only),Australia,self tan,self tan (female only),4,4,2,0,2,1,0,3,3,2,0,Australia
+694,Self Tan (Female Only),United Kingdom,self tan,self tan (female only),4,4,2,0,2,1,0,3,3,0,0,United Kingdom
+695,Self Tan (Female Only),United States,self tan,self tan (female only),4,4,2,0,2,1,0,3,0,3,3,United States
+696,"Shares, brokers, and trading apps/website",Australia,shares brokers and trading apps website,"shares, brokers, and trading apps/website",0,4,0,3,4,4,3,0,1,1,1,Australia
+697,"Shares, funds, and term deposits",Australia,shares funds and term deposits,"shares, funds, and term deposits",3,2,3,2,0,2,4,2,3,1,1,Australia
+698,Ski fields and services,New Zealand,ski fields and services,ski fields and services,2,4,4,3,1,0,4,3,4,4,1,New Zealand
+699,Skincare,Australia,skincare,female skincare,2,1,1,2,2,3,1,2,2,3,4,Australia
+700,Skincare (Both Genders),United States,skincare,female skincare,2,1,2,3,1,3,1,2,1,0,4,United States
+701,Skincare (Both Genders),United States,skincare,female skincare,2,1,2,3,1,3,1,2,0,4,0,United States
+702,Skincare (Female Only),Australia,skincare,female skincare,1,2,3,0,1,3,1,2,4,4,4,Australia
+703,Skincare (Female Only),Australia,skincare,female skincare,1,2,3,0,1,3,1,2,1,1,1,Australia
+704,Skincare (Female Only),Australia,skincare,female skincare,1,2,3,0,1,3,1,2,2,2,2,Australia
+705,Skincare (Female Only),Australia,skincare,female skincare,1,2,3,0,1,3,1,2,2,0,3,Australia
+706,Skincare (Female Only),New Zealand,skincare,female skincare,1,2,3,0,1,3,1,2,2,2,4,New Zealand
+707,Skincare (Female Only),United Kingdom,skincare,female skincare,1,2,3,0,1,3,1,2,0,2,0,United Kingdom
+708,Skincare (Female Only),United States,skincare,female skincare,1,2,3,0,1,3,1,2,2,1,4,United States
+709,Smart watches and wearables,United States,smart watches and wearables,smart watches and wearables,0,2,4,2,2,1,0,3,1,0,3,United States
+710,Smoothies and Juices,United Kingdom,smoothies and juices,smoothies and juices,2,3,3,3,2,4,3,0,3,4,2,United Kingdom
+711,Snackbars and other packaged snacks,United States,snackbars and other packaged snacks,chilled packaged snacks,3,2,0,2,2,3,1,1,2,4,0,United States
+712,Social Media Platforms,Australia,social media platforms,social media platforms,4,0,3,3,0,4,1,1,2,0,0,Australia
+713,Social Media Platforms,United Kingdom,social media platforms,social media platforms,4,0,3,3,0,4,1,1,4,0,3,United Kingdom
+714,Social Media Platforms,United States,social media platforms,social media platforms,4,0,3,3,0,4,1,1,2,0,4,United States
+715,Socks,United Kingdom,socks,socks,4,4,3,2,2,4,1,4,4,2,1,United Kingdom
+716,Socks,United States,socks,socks,4,4,3,2,2,4,1,4,2,3,2,United States
+717,Soft drinks,Australia,soft drinks,soft drinks,3,4,3,2,2,2,4,0,4,0,0,Australia
+718,Soft drinks,United Kingdom,soft drinks,soft drinks,3,4,3,2,2,2,4,0,1,3,1,United Kingdom
+719,Soft drinks,United States,soft drinks,soft drinks,3,4,3,2,2,2,4,0,3,0,1,United States
+720,Solar Energy Services,New Zealand,solar energy services,solar energy services,1,4,1,0,4,0,4,3,2,3,1,New Zealand
+721,Solar Power,New Zealand,solar power,solar power,0,4,4,4,1,4,1,1,4,0,3,New Zealand
+722,Soups and broths,United States,soups and broths,soups and broths,4,1,0,3,2,1,4,1,1,2,3,United States
+723,Speciality Cheese,New Zealand,speciality cheese,speciality cheese,3,2,0,0,4,1,3,1,2,0,4,New Zealand
+724,Specialty Produce,United States,specialty produce,specialty fruit,0,0,0,2,0,3,2,4,2,1,1,United States
+725,Specialty Supermarkets,United States,specialty supermarkets,specialty supermarkets,0,2,2,4,3,1,3,3,4,1,0,United States
+726,Specialty fruit,United States,specialty fruit,specialty fruit,1,1,0,1,1,3,2,4,0,4,4,United States
+727,Sports Goods Retailer,Canada,sports goods retailer,sports goods retailer,0,4,0,2,0,1,2,1,3,3,4,(always in training)
+728,Sports Merchandise,Australia,sports merchandise,children's merchandise,4,0,1,3,3,3,3,4,2,2,2,Australia
+729,Sports Merchandise,United States,sports merchandise,children's merchandise,4,0,1,3,3,3,3,4,2,3,4,United States
+730,Sports Nutrition,Australia,sports nutrition,sports and nutrition products,4,0,4,0,0,3,3,2,2,2,1,Australia
+731,Sports Supplements,United States,sports supplements,health supplements,4,3,3,0,4,3,3,1,4,4,2,United States
+732,Sports and Nutrition Products,New Zealand,sports and nutrition products,sports and nutrition products,3,1,3,0,1,3,3,2,3,1,1,New Zealand
+733,Sports beverages and powders,Australia,sports beverages and powders,sports beverages and powders,1,2,0,2,3,1,2,3,4,1,1,Australia
+734,Sports beverages and powders,New Zealand,sports beverages and powders,sports beverages and powders,1,2,0,2,3,1,2,3,2,3,2,New Zealand
+735,Sports beverages and powders,United States,sports beverages and powders,sports beverages and powders,1,2,0,2,3,1,2,3,0,0,1,United States
+736,Sportswear,Australia,sportswear,sportswear,4,0,3,3,1,3,2,1,2,4,4,Australia
+737,Sportswear,New Zealand,sportswear,sportswear,4,0,3,3,1,3,2,1,4,4,3,New Zealand
+738,Sportswear,New Zealand,sportswear,sportswear,4,0,3,3,1,3,2,1,1,3,4,New Zealand
+739,Sportswear,United States,sportswear,sportswear,4,0,3,3,1,3,2,1,2,0,4,United States
+740,Storage Services,Australia,storage services,storage services,0,3,1,2,0,0,3,0,0,3,3,Australia
+741,Streaming Services,Australia,streaming services,streaming services,3,2,2,3,3,0,0,0,0,4,0,Australia
+742,Streaming Services,New Zealand,streaming services,streaming services,3,2,2,3,3,0,0,0,1,0,2,New Zealand
+743,Streaming Services,United Kingdom,streaming services,streaming services,3,2,2,3,3,0,0,0,2,1,0,United Kingdom
+744,Streaming Services,United States,streaming services,streaming services,3,2,2,3,3,0,0,0,4,0,1,United States
+745,Streetwear,Australia,streetwear,streetwear,1,0,4,0,4,3,1,1,4,3,1,Australia
+746,Streetwear,United States,streetwear,streetwear,1,0,4,0,4,3,1,1,4,0,3,United States
+747,Streetwear (Brands & Retailers),Australia,streetwear,streetwear,0,4,3,0,4,3,1,1,2,4,2,Australia
+748,Sugar confectionery,Australia,sugar confectionery,sugar confectionery,2,0,2,4,2,1,2,1,1,1,4,Australia
+749,Sugar confectionery,New Zealand,sugar confectionery,sugar confectionery,2,0,2,4,2,1,2,1,1,0,2,New Zealand
+750,Sugar confectionery,United States,sugar confectionery,sugar confectionery,2,0,2,4,2,1,2,1,0,1,0,United States
+751,Suncare,Australia,suncare,suncare,1,2,3,0,2,1,1,4,3,0,4,Australia
+752,Suncare,Australia,suncare,suncare,1,2,3,0,2,1,1,4,1,4,3,Australia
+753,Suncare,United Kingdom,suncare,suncare,1,2,3,0,2,1,1,4,2,4,2,United Kingdom
+754,Suncare,United States,suncare,suncare,1,2,3,0,2,1,1,4,4,3,0,United States
+755,Sunglasses,Australia,sunglasses,sunglasses,4,2,1,4,2,2,1,2,3,0,2,Australia
+756,Superannuation Funds,Australia,superannuation funds,superannuation funds,3,3,4,1,0,3,0,1,2,1,0,Australia
+757,Superannuation Funds,Australia,superannuation funds,superannuation funds,3,3,4,1,0,3,0,1,2,0,3,Australia
+758,Supermarkets,New Zealand,supermarkets,specialty supermarkets,2,0,1,1,0,1,3,3,4,4,3,New Zealand
+759,Supermarkets,United Kingdom,supermarkets,specialty supermarkets,2,0,1,1,0,1,3,3,2,2,4,United Kingdom
+760,Supermarkets,United States,supermarkets,specialty supermarkets,2,0,1,1,0,1,3,3,1,4,2,United States
+761,Sweet Baked Goods,Australia,sweet baked goods,packaged baked goods (excl. bread),4,3,2,2,1,4,2,3,3,0,3,Australia
+762,Sweet Baked Goods,Australia,sweet baked goods,packaged baked goods (excl. bread),4,3,2,2,1,4,2,3,3,1,3,Australia
+763,Swimming Pools,New Zealand,swimming pools,swimming pools,2,1,0,2,1,3,4,3,4,4,3,New Zealand
+764,Swimwear,Australia,swimwear,swimwear,1,2,2,1,2,1,2,4,3,2,4,Australia
+765,Takeaway Food Delivery,New Zealand,takeaway food delivery,takeaway food delivery,4,0,3,0,2,4,2,1,1,0,2,New Zealand
+766,Teeth Whitening,Australia,teeth whitening,teeth whitening,4,2,4,0,4,1,3,0,2,1,4,Australia
+767,Temporary Tattoos,Australia,temporary tattoos,temporary tattoos,2,3,4,3,3,2,4,0,2,4,1,Australia
+768,Theatre Ticket Platforms - London,United Kingdom,theatre ticket platforms london,theatre ticket platforms - london,3,4,4,4,4,3,3,1,1,0,2,United Kingdom
+769,Theatre Ticket Platforms - New York,United States,theatre ticket platforms new york,theatre ticket platforms - london,3,4,0,1,0,3,3,1,4,3,4,United States
+770,Therapy Services,United States,therapy services,therapy services,3,3,1,3,1,3,0,4,4,4,4,United States
+771,Tile Retailers,Australia,tile retailers,tile retailers,0,3,2,0,4,4,4,3,4,0,1,Australia
+772,"Timber, fencing or outdoor solutions",New Zealand,timber fencing or outdoor solutions,"timber, fencing or outdoor solutions",4,4,3,1,0,3,3,0,0,2,2,New Zealand
+773,Tortilla wraps,New Zealand,tortilla wraps,tortilla wraps,3,1,2,0,0,4,1,2,1,1,0,New Zealand
+774,Trade & Safety Footwear,Australia,trade and safety footwear,trade & safety footwear,4,0,1,4,3,1,3,0,1,0,1,Australia
+775,Travel Booking,United Kingdom,travel booking,international travel bookings,0,0,1,3,3,0,2,4,3,1,3,United Kingdom
+776,Travel Insurance,Australia,travel insurance,car insurance,0,4,0,4,4,1,3,4,2,3,1,Australia
+777,Tyre Services,New Zealand,tyre services,tyre services,3,4,4,0,3,1,2,0,3,1,1,New Zealand
+778,UK News,Australia,uk news,uk news,2,0,2,4,1,1,4,4,4,3,1,Australia
+779,Underwear & Lingerie,Australia,underwear and lingerie,underwear & lingerie,0,0,0,1,4,2,1,1,2,1,0,Australia
+780,"Underwear, socks, and basics",Australia,underwear socks and basics,"underwear, socks, and basics",4,3,2,4,2,1,2,4,4,4,1,Australia
+781,"Underwear, socks, and basics",United States,underwear socks and basics,"underwear, socks, and basics",4,3,2,4,2,1,2,4,4,3,0,United States
+782,Utilities,United Kingdom,utilities,utilities,4,2,2,0,1,3,2,4,1,1,3,United Kingdom
+783,Vaping,New Zealand,vaping,vaping,0,0,2,3,4,3,1,3,1,3,2,New Zealand
+784,Vegetarian & Vegan Products,New Zealand,vegetarian and vegan products,vegetarian & vegan products,2,1,1,1,3,3,3,3,1,1,4,New Zealand
+785,Virtual Assistants,Australia,virtual assistants,virtual assistants,2,1,3,3,3,3,3,4,3,3,0,Australia
+786,Virtual Assistants,United States,virtual assistants,virtual assistants,2,1,3,3,3,3,3,4,0,0,2,United States
+787,Virtual Reality Fitness,United States,virtual reality fitness,virtual reality fitness,4,0,1,3,1,1,3,3,2,0,4,United States
+788,Vision Support,New Zealand,vision support,vision support,3,2,3,4,4,2,1,0,0,2,2,New Zealand
+789,Vitamins and Dietary Supplements,Australia,vitamins and dietary supplements,vitamins and dietary supplements,4,1,4,2,2,1,0,0,2,3,0,Australia
+790,Vitamins and Dietary Supplements,Australia,vitamins and dietary supplements,vitamins and dietary supplements,4,1,4,2,2,1,0,0,3,2,4,Australia
+791,Vitamins and Dietary Supplements,Australia,vitamins and dietary supplements,vitamins and dietary supplements,4,1,4,2,2,1,0,0,1,2,1,Australia
+792,Vitamins and Dietary Supplements,New Zealand,vitamins and dietary supplements,vitamins and dietary supplements,4,1,4,2,2,1,0,0,1,1,2,New Zealand
+793,Vitamins and Dietary Supplements,New Zealand,vitamins and dietary supplements,vitamins and dietary supplements,4,1,4,2,2,1,0,0,0,4,3,New Zealand
+794,Vitamins and Dietary Supplements,United Kingdom,vitamins and dietary supplements,vitamins and dietary supplements,4,1,4,2,2,1,0,0,0,1,2,United Kingdom
+795,Vitamins and Dietary Supplements,United States,vitamins and dietary supplements,vitamins and dietary supplements,4,1,4,2,2,1,0,0,3,4,1,United States
+796,Vitamins and Dietary Supplements,United States,vitamins and dietary supplements,vitamins and dietary supplements,4,1,4,2,2,1,0,0,2,4,0,United States
+797,Vocational Training,Australia,vocational training,vocational training,0,0,3,0,1,2,4,2,0,4,1,Australia
+798,Vocational Training,Australia,vocational training,vocational training,0,0,3,0,1,2,4,2,3,0,1,Australia
+799,Vodka,United Kingdom,vodka,vodka,2,2,1,3,2,0,4,4,0,3,4,United Kingdom
+800,Water Sports Equipment & Accessories,United Kingdom,water sports equipment and accessories,water sports equipment & accessories,0,1,0,2,2,2,1,0,4,2,0,United Kingdom
+801,Water Toys,United States,water toys,water toys,1,1,4,3,2,4,3,2,0,1,2,United States
+802,Water Toys and Pools,United Kingdom,water toys and pools,water toys,3,0,2,1,3,4,3,2,1,4,4,United Kingdom
+803,Wealth Management,Australia,wealth management,wealth management,0,0,2,4,2,1,2,0,4,1,2,Australia
+804,Wealth Management,New Zealand,wealth management,wealth management,0,0,2,4,2,1,2,0,2,1,2,New Zealand
+805,Wealth Management Service,United States,wealth management service,wealth management,1,3,0,1,1,1,2,0,0,0,4,United States
+806,Weight-loss,Australia,weight loss,weight-loss,1,2,0,0,2,4,4,1,2,1,0,Australia
+807,Weight-loss,New Zealand,weight loss,weight-loss,1,2,0,0,2,4,4,1,4,2,3,New Zealand
+808,Weight-loss (Both Genders),Australia,weight loss,weight-loss,2,1,2,4,1,4,4,1,3,0,1,Australia
+809,Weight-loss (Both Genders),United Kingdom,weight loss,weight-loss,2,1,2,4,1,4,4,1,0,0,1,United Kingdom
+810,Weight-loss (Female Only),United Kingdom,weight loss,weight-loss,0,4,3,3,2,4,4,1,0,3,1,United Kingdom
+811,Weight-loss drugs,United States,weight loss drugs,weight-loss,0,4,1,2,3,4,4,1,2,3,2,United States
+812,Whisky/Bourbon,New Zealand,whisky bourbon,whisky/bourbon,2,2,1,4,4,0,4,4,4,0,2,New Zealand
+813,Whisky/Bourbon,New Zealand,whisky bourbon,whisky/bourbon,2,2,1,4,4,0,4,4,1,0,1,New Zealand
+814,Whisky/Bourbon,United Kingdom,whisky bourbon,whisky/bourbon,2,2,1,4,4,0,4,4,3,1,3,United Kingdom
+815,Whisky/Bourbon,United States,whisky bourbon,whisky/bourbon,2,2,1,4,4,0,4,4,4,4,1,United States
+816,Whisky/Bourbon,United States,whisky bourbon,whisky/bourbon,2,2,1,4,4,0,4,4,2,4,4,United States
+817,Wine,Australia,wine,premium wine,1,2,0,1,3,3,0,2,0,2,4,Australia
+818,Wine,New Zealand,wine,premium wine,1,2,0,1,3,3,0,2,4,3,3,New Zealand
+819,Wine,United Kingdom,wine,premium wine,1,2,0,1,3,3,0,2,4,2,0,United Kingdom
+820,Wine,United States,wine,premium wine,1,2,0,1,3,3,0,2,0,2,2,United States
+821,Wine,United States,wine,premium wine,1,2,0,1,3,3,0,2,4,1,2,United States
+822,Women's Activewear (Female Only),Australia,women s activewear,activewear,3,2,3,2,4,3,0,2,1,4,0,Australia
+823,Women's Shoes,United States,women s shoes,women's shoes,3,2,4,1,3,4,4,0,2,3,0,United States
+824,Womens Clothing,New Zealand,womens clothing,big and tall men's clothing,0,2,1,2,2,2,2,3,1,1,3,New Zealand
+825,Women’s Clothing (Female Only),United Kingdom,women s clothing,big and tall men's clothing,4,0,3,0,3,2,2,3,1,3,0,United Kingdom
+826,Women’s Major Sporting Events,New Zealand,women s major sporting events,men’s major sporting events,2,0,0,4,4,1,3,1,2,2,1,New Zealand
+827,Workplace Education,New Zealand,workplace education,workplace education,4,3,4,4,2,3,1,2,0,2,2,New Zealand
+828,Yoghurt,Australia,yoghurt,dairy-free yoghurt,4,0,0,0,2,4,1,1,3,0,0,Australia
+829,Yoghurt,New Zealand,yoghurt,dairy-free yoghurt,4,0,0,0,2,4,1,1,4,1,2,New Zealand
+830,Yoghurt,New Zealand,yoghurt,dairy-free yoghurt,4,0,0,0,2,4,1,1,0,4,1,New Zealand
+831,Yoghurt,United Kingdom,yoghurt,dairy-free yoghurt,4,0,0,0,2,4,1,1,3,4,4,United Kingdom
+832,Yoghurt,United States,yoghurt,dairy-free yoghurt,4,0,0,0,2,4,1,1,3,1,4,United States

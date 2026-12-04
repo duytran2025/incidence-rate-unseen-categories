@@ -1,0 +1,4 @@
+threshold,probability_incidence_above,threshold_inside_80_interval,note
+0.1,0.99998,False,normal approximation on the logit scale using the reported interval
+0.25,0.9103,False,normal approximation on the logit scale using the reported interval
+0.5,0.07659,False,normal approximation on the logit scale using the reported interval

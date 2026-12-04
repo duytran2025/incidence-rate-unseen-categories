@@ -1,0 +1,7 @@
+scope,rows,floor_mae_prob,floor_mae_logit
+all rows,833,0.0296,0.1452
+Australia,329,0.0308,
+Canada,12,0.0277,
+New Zealand,200,0.029,
+United Kingdom,88,0.0287,
+United States,204,0.0287,

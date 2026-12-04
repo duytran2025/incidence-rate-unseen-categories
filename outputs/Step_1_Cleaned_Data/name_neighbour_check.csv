@@ -1,0 +1,62 @@
+prediction_category,nearest_training_category,name_similarity,status
+Entertainment and Events (Attended Only),Entertainment and Events,1.0,same_after_removing_brackets
+Men's Clothing (Male Only),Men's Clothing,1.0,same_after_removing_brackets
+Premium Women's Clothing (Female only),Premium Women's Clothing,1.0,same_after_removing_brackets
+"Mattresses, beds, and pillows","Mattresses, beds, and pillows (Online Channel)",1.0,same_after_removing_brackets
+Premium Cat Food,Premium Fast Food,0.909,near_name
+Accommodation Services,Domestic Accommodation Services,0.83,no_close_name
+Premium Skincare (Female only),Premium haircare (Female Only),0.812,no_close_name
+Alcohol Free Drinks,Alcohol Free Beer,0.778,no_close_name
+Craft Cider,Craft Beer,0.762,no_close_name
+Alcohol Free Spirits,Alcohol Free Beer,0.757,no_close_name
+Footwear Retailer,Homeware Retailers,0.743,no_close_name
+Baby products,Baby and Child Products,0.722,no_close_name
+Luxury Lodges,Luxury Tours,0.72,no_close_name
+Motorbike Sports Apparel & Accessories,Water Sports Equipment & Accessories,0.718,no_close_name
+Craft Beer Online Retailers,Online Retailer,0.714,no_close_name
+Savoury Crackers,Savoury Spreads,0.71,no_close_name
+Vehicle Inspection Services,Medical Diagnostic Services,0.704,no_close_name
+Secondhand Car Retailers,Pet Care Retailer,0.683,no_close_name
+Household Cleaners (Indoor),Large Household Appliances,0.682,no_close_name
+Household Cleaners (Indoor & Outdoor),Large Household Appliances,0.682,no_close_name
+Ticket Platforms,Theatre Ticket Platforms - London,0.681,no_close_name
+Car Leasing & Finance Services,Nutrition & Fitness Services,0.677,no_close_name
+Personal Lubrication,Personal Banking,0.667,no_close_name
+Chips,Caps,0.667,no_close_name
+Fresh Coffee,Coffee,0.667,no_close_name
+Health and wellbeing drinks,Health & Wellness Retailer,0.655,no_close_name
+"Chips, Crisps, Crackers",Rice Crackers,0.647,no_close_name
+Nappies & wipes,Dating Apps & Services,0.634,no_close_name
+Premium Memberships,Premium Men's Clothing (Male Only),0.634,no_close_name
+Gaming PC’s,Gambling,0.632,no_close_name
+Televisions,Children's Television,0.625,no_close_name
+Managed Funds,Packaged Noodles,0.621,no_close_name
+"Massage, beauty and Wellness Services",Meal Kits & Meal Planning Services,0.611,no_close_name
+Secondhand Car Dealers,Car Dealership,0.611,no_close_name
+EV Charging Stations,In-store Charity Donations,0.609,no_close_name
+Power Banks,Protein Bars,0.609,no_close_name
+Deli / Pre-packaged meat,Online Packaged Holidays,0.609,no_close_name
+Property Finance & Analytics Website,Property Listing Websites,0.603,no_close_name
+Baby Feeding,Beddings,0.6,no_close_name
+‘Better for you’ soft drinks,Soft drinks,0.595,no_close_name
+Investment Apps/Websites,Event Listing Websites/Apps,0.588,no_close_name
+Short-term Loans,Sports Merchandise,0.588,no_close_name
+Utility Vehicle Accessories,Luxury Leather Bags/Accessories,0.586,no_close_name
+Online University Courses,Online Betting Services,0.583,no_close_name
+"Smoothie, Juice & Beverage Bars",Smoothies and Juices,0.577,no_close_name
+Leafy Greens & Herbs,Air Fresheners & Home Fragrances,0.571,no_close_name
+Costumes & novelty apparel,Baby and Child Apparel,0.56,no_close_name
+Syrups and Sweetners,Soups and broths,0.556,no_close_name
+White Spirits,Physiotherapists,0.552,no_close_name
+Dark Spirits,Car Subscriptions,0.552,no_close_name
+Frozen Fruit,Frozen Oven Chips,0.552,no_close_name
+Tea,Footwear,0.545,no_close_name
+Primary & STEM Industries,Picture & Art Framing Services,0.542,no_close_name
+Medicinal cannabis,Medical Research Organisations,0.542,no_close_name
+Retirement Villages,Entertainment and Events,0.512,no_close_name
+Household Cleaners & Personal Care,Digital Cameras & Accessories,0.507,no_close_name
+Bread,Breakfast Foods,0.5,no_close_name
+Advance Salary,Fragrances,0.5,no_close_name
+Cryptocurrency Trading,Currency Exchange Services,0.5,no_close_name
+Infant Formula/Toddler Milk,Flavoured Milk,0.488,no_close_name
+Umbrellas,Supermarkets,0.476,no_close_name

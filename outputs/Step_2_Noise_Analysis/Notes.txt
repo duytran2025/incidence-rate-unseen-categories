@@ -1,0 +1,17 @@
+[1] load and prepare
+    833 valid rows of 833, 524 categories
+[2] sampling noise
+    typical n: p10 892, median 1633, p90 3314
+[3] replicate noise
+    55 groups used (69 df): tau^2 = 0.0286 (tau = 0.169 logit, ~4.2 points at p=0.5), inflation factor = 11.78
+    tau^2 used downstream: 0.0286 (replicate estimate)
+[4] noise budget
+    at p = 0.5 and median n: sampling 1.24 pts, replicate 4.23 pts, floor MAE about 3.52 pts
+[5] row weights
+    weights range over a factor of 39.5 (plain inverse sampling variance would be 4326)
+[6] descriptive analysis
+    recall window parsed for 814 of 833 rows (check the 'unknown' ones by hand)
+    7 of 11 contrasts have a 95% interval that excludes zero (unadjusted)
+[7] charts
+[8] save
+    wrote outputs to G:\My Drive\5.Job\Applied Jobs\Tracksuit\Take Home Test\Step_2_Noise_Analysis

@@ -1,0 +1,15 @@
+metric,value,note
+groups_used,55.0,category-geography groups with identical wording and 2+ rows
+groups_excluded_wording_differs,0.0,see replicate_groups.csv
+total_degrees_of_freedom,69.0,number of independent replicate comparisons
+Q_total,813.0105,Cochran Q summed over groups
+variance_inflation_factor,11.7828,observed / expected variance; 1 means pure sampling noise
+heterogeneity_p_value,0.0,small = more spread than sampling alone explains
+tau2_logit,0.0286,replicate variance on the logit scale (does not shrink with n)
+tau_logit,0.1692,replicate SD on the logit scale
+tau_points_at_p50,4.2308,approx replicate SD in percentage points at p = 0.5
+tau2_ci80_low,0.0182,bootstrap over groups
+tau2_ci80_high,0.0403,bootstrap over groups
+tau2_ci95_low,0.0147,bootstrap over groups
+tau2_ci95_high,0.0464,bootstrap over groups
+tau2_used,0.0286,replicate estimate

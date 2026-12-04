@@ -1,0 +1,27 @@
+category_name,n_geographies,min_point,max_point,spread,highest_in,lowest_in,predictions,recall_window_differs,price_threshold_differs,flag
+Alcohol Free Drinks,3,0.2868,0.558,0.2712,New Zealand,United States,New Zealand 0.558; Australia 0.359; United States 0.287,False,False,check wording
+Umbrellas,3,0.4444,0.6348,0.1904,United Kingdom,New Zealand,United Kingdom 0.635; Australia 0.603; New Zealand 0.444,False,False,ok
+White Spirits,2,0.3739,0.5175,0.1436,United Kingdom,Australia,United Kingdom 0.518; Australia 0.374,False,False,ok
+Investment Apps/Websites,2,0.4558,0.5956,0.1398,United States,New Zealand,United States 0.596; New Zealand 0.456,False,False,ok
+Chips,3,0.7549,0.8854,0.1305,United Kingdom,Australia,United Kingdom 0.885; United States 0.852; Australia 0.755,False,False,ok
+Online University Courses,2,0.3672,0.4697,0.1025,United States,New Zealand,United States 0.470; New Zealand 0.367,False,False,ok
+Infant Formula/Toddler Milk,3,0.2544,0.3558,0.1014,New Zealand,Australia,New Zealand 0.356; United States 0.306; Australia 0.254,False,False,ok
+"Mattresses, beds, and pillows",3,0.6482,0.7419,0.0937,United States,New Zealand,United States 0.742; Australia 0.658; New Zealand 0.648,False,False,ok
+Bread,2,0.8319,0.9224,0.0905,United Kingdom,New Zealand,United Kingdom 0.922; New Zealand 0.832,False,False,ok
+Nappies & wipes,5,0.3736,0.4575,0.0839,United Kingdom,New Zealand,United Kingdom 0.458; United States 0.403; Canada 0.385; Australia 0.384; New Zealand 0.374,False,False,ok
+Secondhand Car Retailers,2,0.4056,0.4876,0.082,United Kingdom,New Zealand,United Kingdom 0.488; New Zealand 0.406,False,False,ok
+Baby Feeding,3,0.2092,0.2854,0.0761,Australia,United Kingdom,Australia 0.285; United States 0.268; United Kingdom 0.209,False,False,ok
+Premium Skincare (Female only),4,0.3874,0.4536,0.0662,United States,Canada,United States 0.454; Australia 0.414; United Kingdom 0.405; Canada 0.387,False,False,ok
+‘Better for you’ soft drinks,2,0.4927,0.5473,0.0545,Australia,United States,Australia 0.547; United States 0.493,False,False,ok
+Alcohol Free Spirits,2,0.3221,0.3764,0.0543,United Kingdom,United States,United Kingdom 0.376; United States 0.322,False,False,ok
+Fresh Coffee,3,0.5362,0.5806,0.0444,United Kingdom,New Zealand,United Kingdom 0.581; Australia 0.570; New Zealand 0.536,False,False,ok
+Ticket Platforms,2,0.6405,0.6713,0.0308,United Kingdom,Australia,United Kingdom 0.671; Australia 0.640,False,False,ok
+Medicinal cannabis,2,0.2991,0.3284,0.0293,New Zealand,Australia,New Zealand 0.328; Australia 0.299,False,False,ok
+Men's Clothing (Male Only),2,0.8283,0.8551,0.0268,Australia,New Zealand,Australia 0.855; New Zealand 0.828,False,False,ok
+Utility Vehicle Accessories,2,0.3569,0.3822,0.0253,New Zealand,Australia,New Zealand 0.382; Australia 0.357,False,False,ok
+Household Cleaners (Indoor),3,0.8365,0.8597,0.0232,United Kingdom,New Zealand,United Kingdom 0.860; Australia 0.842; New Zealand 0.837,False,False,ok
+Deli / Pre-packaged meat,2,0.7679,0.7879,0.0201,Australia,New Zealand,Australia 0.788; New Zealand 0.768,True,False,ok
+Premium Women's Clothing (Female only),2,0.6115,0.6286,0.017,Australia,United States,Australia 0.629; United States 0.612,False,False,ok
+Cryptocurrency Trading,2,0.3621,0.376,0.0139,United Kingdom,United States,United Kingdom 0.376; United States 0.362,False,False,ok
+Household Cleaners (Indoor & Outdoor),2,0.8182,0.8301,0.0118,New Zealand,United States,New Zealand 0.830; United States 0.818,False,False,ok
+Household Cleaners & Personal Care,2,0.9042,0.9079,0.0037,Australia,New Zealand,Australia 0.908; New Zealand 0.904,False,False,ok

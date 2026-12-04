@@ -1,0 +1,45 @@
+STEP 6 - UNCERTAINTY AND INTERVAL CALIBRATION: REPORT
+================================================================
+Generated 2026-12-03 17:50.  Point model: enet_all_nbr.
+
+1. WHAT THE INTERVAL REPRESENTS
+   It is an 80% prediction interval for the incidence a NEW real survey of this category-geography would
+   return, at a typical sample size. It combines three sources of uncertainty:
+     - sampling noise  (shrinks with more respondents; at typical n = 1,633),
+     - replicate / wording noise (tau^2 = 0.029 on the logit scale; does NOT shrink with more respondents),
+     - model uncertainty (how well wording predicts an unseen category; shrinks with more categories and better features).
+   It does NOT describe uncertainty about the long-run true population rate of the category.
+   Repeated category-geographies each carry the replicate noise, so their intervals are appropriately wide.
+
+2. HOW IT WAS CALIBRATED
+   Split conformal on out-of-fold residuals in logit space, scaled by a predicted-difficulty term, then
+   back-transformed so the bounds stay inside (0, 1). Coverage was measured with cross-conformal folds from
+   Step 4: the calibration never saw the categories it was scored on.
+
+3. RESULT (primary scheme)
+   Chosen method: C_full_decomposition
+   Coverage 0.797 (target 0.80); mean width 0.235; interval score 0.333.
+   Simplest alternative (one constant width): coverage 0.798, width 0.243, score 0.336.
+   H6 from Step 4 (coverage about 80%): SUPPORTED
+
+4. STRESS TESTS (calibration fitted on the primary residuals, applied to other schemes)
+   family_cluster     coverage 0.783   width 0.232   (833 rows)
+   geography_holdout  coverage 0.764   width 0.230   (821 rows)
+
+5. WHERE COVERAGE IS OFF (subgroups with 30+ rows and coverage more than about 2 standard errors from 80%)
+   model_disagreement = high: coverage 0.762 on 524 rows  (under-covers)
+   Sample size is a known weak spot: a new test's n is unknown, so the interval uses a typical n.
+
+6. WHAT MORE DATA WOULD CHANGE (mean interval width)
+   Today: typical n, current model                                        0.231  (+0%)
+   Twice as many respondents per test                                     0.230  (-0%)
+   Ten times as many respondents per test                                 0.229  (-1%)
+   Unlimited respondents (no sampling noise)                              0.229  (-1%)
+   Model uncertainty halved (more categories / better features)           0.177  (-23%)
+   Model uncertainty quartered                                            0.143  (-38%)
+   Unlimited respondents AND no model uncertainty (replicate-noise floor) 0.091  (-61%)
+
+7. NEXT STEP
+   Step 7 refits the chosen model on all rows, computes each prediction row's model disagreement and calls
+   predict_interval() from interval_function.py (constants embedded) to get lower_80 and upper_80.
+   Reliability, coverage-vs-width and subgroup charts are saved as PNG files.

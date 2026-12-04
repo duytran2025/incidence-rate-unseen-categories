@@ -1,0 +1,4 @@
+pair,rows,spearman
+log(recall months) vs logit incidence,814,-0.318
+log(n) vs logit incidence,833,-0.727
+number of qualifying options vs logit incidence,833,-0.178

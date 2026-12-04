@@ -1,0 +1,53 @@
+STEP 9 REPORT - AIR CONDITIONERS, UNITED STATES
+========================================================================
+
+THE ANSWER
+  Estimated US incidence: 36.2%   (80% interval 26.6% to 50.0%, width 23 points)
+  Australian observation it starts from: 34.6%  (n about 1,966)
+
+HOW IT WAS BUILT
+  1. Anchor: the Australian value, 34.6%, taken as the starting point on the logit scale (logit -0.64).
+  2. Shift: 75 categories were measured in both countries with the same wording window. Their incidence moved on average by +0.18 logit points (SD 0.33) from Australia to the US.
+     Four ways to predict a category's shift were compared on held-out categories; the rule (simplest within 1 standard error of the best)
+     chose S2_by_AU_level: shift depends on how common the category already is in Australia. Its shift for Air Conditioners: +0.02 logit.
+  3. Blend: the data supported giving 90% weight to the anchor and 10% to the wording-only model estimate.
+  4. Interval: the spread of held-out errors gives a half-width of 0.37 logit points; the interval is then widened so it spans the
+     predictions of all four shift models (they differ from one another by 5 points).
+
+HOW TO READ THE INTERVAL
+  It is the range in which a new, real US survey with this question would return its result about 80% of the time, if Air Conditioners
+  behaves like the comparable categories. It is NOT an interval for the long-run share of US households. It includes the Australian
+  survey's own noise and a new US survey's noise as well as uncertainty about the shift.
+  Check on the method: on the 75 comparable categories, the same recipe applied to each in turn would have covered the truth 80% of the time.
+  Compared with Step 7: the median Step 7 interval is 23 points wide; this one is 23 points wide.
+
+WHERE THE UNCERTAINTY COMES FROM
+    3%  Sampling noise on the Australian anchor
+   32%  Replicate noise on the anchor (same wording surveyed again differs)
+    2%  Sampling noise in a new US survey
+   32%  Replicate noise in a new US survey
+   31%  Category-specific shift and shift-model error (what the 75 pairs cannot explain)
+  Survey noise (the replicate and sampling lines) will not go away with more data. Only the last line can be reduced.
+
+TRUST STATEMENT
+  Reasonable. The anchor and the wording-only model broadly agree, and the anchor method was validated on comparable categories.
+  The interval is calibrated on typical comparable categories. The factors listed below cannot be tested with those pairs, so for this
+  product the true uncertainty is probably somewhat larger than the interval shows; read it as a floor, not a ceiling.
+  It is narrower than the model-only interval (28 points) because a measured value in a neighbouring market tells us more than wording alone.
+
+WHAT THE ESTIMATE DOES NOT SEE
+  * Climate and housing stock: a large share of US homes already have air conditioning, so purchases are mostly replacements, which
+    could move the incidence away from the average category's shift in either direction.
+  * Owner versus renter mix and who buys the unit (a landlord, a tenant, a builder) differ between the countries.
+  * Price points and product mix (window units, portable, central systems) differ, and the question says 'for your home' over 2 years.
+  * The pairs: only 7 are home durables, so a home-durable-specific shift rests on very few categories.
+  * One survey wave and one question wording: nothing here describes change over time.
+  * The US LLM prior is assumed equal to the Australian one.
+
+RECOMMENDATION
+  The sales threshold(s) 25%, 50% lie inside or within 3 points of the interval. If the real cut-off is among them, run a real US incidence test:
+  it would replace the largest remaining uncertainty (the category-specific shift) with a measurement, leaving only survey noise.
+
+FILES
+  aircon_us_prediction.csv, methods_comparison.csv, shift_model_validation.csv, combination_weights.csv, uncertainty_breakdown.csv,
+  sensitivity_scenarios.csv, probability_above_threshold.csv, paired_categories.csv, category_type_map.csv, two pictures.

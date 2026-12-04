@@ -1,0 +1,13 @@
+scheme,repeat,categories_in_both_train_and_test,clusters_in_both_train_and_test,category_geographies_in_both,test_rows_with_a_seen_category
+primary_category,1,0,70,0,0
+primary_category,2,0,66,0,0
+primary_category,3,0,64,0,0
+primary_category,4,0,66,0,0
+primary_category,5,0,70,0,0
+family_cluster,1,0,0,0,0
+family_cluster,2,0,0,0,0
+family_cluster,3,0,0,0,0
+random_row_LEAKY,1,158,154,45,443
+random_row_LEAKY,2,147,151,44,418
+random_row_LEAKY,3,159,156,43,447
+geography_holdout,1,168,159,0,455

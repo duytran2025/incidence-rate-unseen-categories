@@ -1,0 +1,8 @@
+scenario,assumed_logit_shift,us_incidence
+No shift (US behaves like Australia),0.0,0.34631
+Average AU->US shift of all comparable categories,0.17627,0.38721
+Average shift of home durables only,0.29837,0.41655
+Chosen shift model,0.01807,0.35041
+Largest shift seen in any comparable pair,1.17626,0.63203
+Smallest shift seen in any comparable pair,-0.69572,0.20899
+Model-only estimate (ignores the Australian value),0.52742,0.47306

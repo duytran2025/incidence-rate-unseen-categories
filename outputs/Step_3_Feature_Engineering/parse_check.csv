@@ -1,0 +1,123 @@
+check_type,table,row_id,category_name,geography_name,parsed_value,question_text
+recall_window_not_found,train,0,Accounting Services (Sole Traders),Australia,,"Are you a sole trader? (Note: by sole trader we mean someone who uses a personal business to earn all or part of their income, whether that be as a freelancer, contractor, consultant, or a self-employed worker.)"
+recall_window_not_found,train,1,Accounting Services (Sole Traders),New Zealand,,"Are you a sole trader? (Note: by sole trader we mean someone who uses a personal business to earn all or part of their income, whether that be as a freelancer, contractor, consultant, or a self-employed worker.)"
+recall_window_not_found,train,29,At home COVID-19 treatment,New Zealand,,Would you consider taking a tablet at home to treat COVID-19 if you tested positive?
+recall_window_not_found,train,69,Blinds & Window Furnishings,Australia,,Do you own a house or rental property?
+recall_window_not_found,train,76,Booking Software,United States,,Do you currently work at a business that provides appointment-based services? (Note: by this we mean customers can schedule an appointment in advance to receive the service)
+recall_window_not_found,train,77,Brand Health Trackers,Australia,,Do you work in any of the following positions or professions?
+recall_window_not_found,train,206,Disability Services,Australia,,Do you have a disability or care for someone with a disability? (Note: by disability we mean a condition or impairment of the body or mind that makes it difficult to perform day to day tasks)
+recall_window_not_found,train,237,Erectile Disfunction,New Zealand,,"It is estimated one in two kiwi men over the age of 40 experience erection problems, have you ever experienced any?"
+recall_window_not_found,train,349,Heating Systems,New Zealand,,Do you own a house or rental property?
+recall_window_not_found,train,571,Payroll Software,New Zealand,,Do you work in or own a business with employees and are you...?
+recall_window_not_found,train,686,Rural Services,New Zealand,,"Thinking about farming, agriculture or horticulture businesses, do any of the following apply?"
+recall_window_not_found,train,697,"Shares, funds, and term deposits",Australia,,Do you have any money currently invested in any of the following?
+recall_window_not_found,train,721,Solar Power,New Zealand,,Have you installed solar panels on your home?
+recall_window_not_found,train,742,Streaming Services,New Zealand,,Which of the following statements apply to your consumption of entertainment?
+recall_window_not_found,train,788,Vision Support,New Zealand,,"In New Zealand the total number of people with severe to moderate functional vision loss is estimated to be 180,000. Do you..."
+recall_window_not_found,train,803,Wealth Management,Australia,,Do you have any money currently invested in any of the following?
+recall_window_not_found,train,804,Wealth Management,New Zealand,,Do you have any money currently invested in any of the following?
+recall_window_not_found,train,827,Workplace Education,New Zealand,,Have you ever....
+recall_window_sample,train,43,Baby and Child Products,Australia,24.0,Please select which of the following statements applies to you:
+recall_window_sample,train,282,Flooring Retailers,New Zealand,24.0,"In the past 2 years have you purchased flooring? (Note: by flooring we mean vinyl, carpet, laminate, timber, tiles, etc.)"
+recall_window_sample,train,348,Heating & Cooling Systems,New Zealand,24.0,In the past 2 years have you purchased a home heating or cooling system?
+recall_window_sample,train,106,Car Listing Websites,United Kingdom,12.0,In the past 12 months have you visited a car listings website?
+recall_window_sample,train,226,Drink Mixers,New Zealand,3.0,"Have you bought premium drink mixers and sodas e.g. tonics, ginger ale, soda waters etc. in the last 3 months?"
+recall_window_sample,train,122,Casual Footwear/Sneakers,United States,12.0,In the past 12 months have you purchased casual footwear or sneakers?
+recall_window_sample,train,369,Honey,Australia,3.0,In the past 3 months have you purchased honey?
+recall_window_sample,train,340,Health-Enhancing Supplements,New Zealand,3.0,"In the past 3 months have you purchased health-enhancing supplements? (Note: this could include collagen, mental performance supplements, probiotics, stress, sleep or fitness support)"
+recall_window_sample,train,479,Money Transfer Services,New Zealand,3.0,Have you transferred money to friends or family in the last 3 months?
+recall_window_sample,train,473,Mid Priced Wine,United Kingdom,3.0,What price ranges of wine have you bought in the last three months?
+recall_window_sample,train,786,Virtual Assistants,United States,12.0,In the past 12 months have you used a virtual/AI assistant? (Note: by this we mean automated programs that can help with tasks and answer questions using spoken or typed commands etc)
+recall_window_sample,train,832,Yoghurt,United States,3.0,In the past 3 months have you purchased yogurt? (Note: this includes dairy and non-dairy alternatives)
+recall_window_sample,train,159,Clothing (Both Genders),United States,12.0,"In the past 12 months have you bought clothing? (Note: This includes clothing for men, women and children)"
+recall_window_sample,train,590,Personal Loans Service,New Zealand,36.0,In the past 3 years have you used a personal loan service?
+recall_window_sample,pred,P070,Online University Courses,New Zealand,36.0,"In the past 3 years, have you enrolled or completed an online university course?"
+recall_window_sample,pred,P041,Household Cleaners (Indoor & Outdoor),United States,3.0,"In the past 3 months have you purchased household or outdoor cleaning products? (Note: this includes cleaning products for your kitchen, bathroom, house exterior, etc.)"
+recall_window_sample,train,392,International Cruises,United States,24.0,In the past 2 years have you been on an international cruise?
+recall_window_sample,train,326,Haircare,United States,3.0,"In the past 3 months have you purchased haircare products? (Note: This includes shampoo, conditioner, treatments, etc.)"
+recall_window_sample,pred,P097,Televisions,New Zealand,12.0,In the past 12 months have you purchased a television (TV)?
+recall_window_sample,train,244,Extra-Curricular Organizations,United States,12.0,In the past 12 months has your child participated in extra-curricular activities? (Note: By this we mean any organized activities outside of regular school curriculum)
+recall_window_sample,train,596,Personalised Photo Books,Australia,12.0,In the past 12 months have you purchased a personalised photo book or album? (Note: by personalised photo book we mean a book that has been customised with personal photographs and text)
+recall_window_sample,train,96,Canned Soup,United Kingdom,3.0,In the past 3 months have you purchased canned soup?
+recall_window_sample,train,487,Mouthwash,Australia,3.0,In the past 3 months have you purchased mouthwash?
+recall_window_sample,pred,P029,EV Charging Stations,New Zealand,12.0,In the past 12 months have you used an EV charging station? (Note: by EV we mean an electric vehicle)
+recall_window_sample,train,238,Essential Oils,Australia,3.0,In the past 3 months have you purchased essential oils?
+price_found,train,437,Luxury Cruises,United States,5000.0,"In the past 3 years have you been on a luxury cruise (more than USD$5000 per person, per week)?"
+price_found,train,438,Luxury Fine Jewellery (Excl. Watches),Australia,1340.0,"In the past 3 years, have you purchased luxury fine jewellery (excluding watches)? (Note: by luxury fine jewellery we mean designer jewellery made with precious metals such as platinum, gold, silver etc. and/or gemstones such as diamonds, sapphires, rubies etc., typically AUD$2,000+ per item)"
+price_found,train,439,Luxury Hotels,Australia,268.0,In the past 3 years have you booked a night at a luxury hotel within Australia (more than AUD$400 a night)?
+price_found,train,440,Luxury Hotels - Tasmania,Australia,268.0,In the past 3 years have you booked a night at a luxury hotel within Tasmania (more than AUD$400 a night)?
+price_found,train,443,Luxury Leather Bags/Accessories,United Kingdom,131.0,"In the past 2 years have you purchased a luxury leather bag or accessory? (Note: by luxury we mean bags or accessories that are made from high quality materials and expertly crafted, with the smaller items starting at £100)"
+price_found,train,444,Luxury Leather Bags/Accessories,United States,100.0,"In the past 2 years have you purchased a luxury leather bag or accessory? (Note: by luxury we mean bags or accessories that are made from high quality materials and expertly crafted, with the smaller items starting at USD$100)"
+price_found,train,447,Luxury Tours,United States,2500.0,"In the past 2 years have you paid for a luxury tour? (Note by luxury tour we mean a multi-day holiday organised by a provider, often with luxurious accomodation, dining, and unique or personalised excursions/experiences. At a price per person of USD$2,500+)"
+price_found,train,472,Mid Priced Wine,New Zealand,8.06,What price ranges of wine have you purchased in the last three months?
+price_found,train,473,Mid Priced Wine,United Kingdom,17.0,What price ranges of wine have you bought in the last three months?
+price_found,train,631,Premium Dog Food,Australia,6.7,In the past 3 months have you purchased premium dog food? (Note: by premium we mean dog food with higher quality ingredients and whole meats typically sold at specialist pet food stores and approximately priced at AU$10+ per kg)
+price_found,train,632,Premium Dog Food,United States,10.0,In the past 3 months have you purchased premium dog food? (Note: by premium we mean dog food with higher quality ingredients and whole meats typically sold at specialist pet food stores and approximately priced at USD$10+ per lb)
+price_found,train,636,Premium Haircare,United States,25.0,"In the past 3 months have you purchased premium haircare products? (Note: This includes shampoo, conditioner, treatments, dye, stylers, hairspray and dry shampoo, these products are typically $25USD+ and not found at a supermarket)"
+price_found,train,637,Premium Hotels - Tasmania,Australia,268.0,In the past 12 months have you booked a night at a premium hotel within Tasmania (less than AUD$400 a night)?
+price_found,train,638,Premium Men's Activewear,United States,50.0,"In the past 12 months have you purchased premium men's activewear? (Note: by premium we mean items priced at $50USD or more, typical made from higher quality materials)"
+price_found,train,639,Premium Men's Clothing (Male Only),Australia,80.4,"In the past 2 years, have you purchased premium men’s clothing? (Note: by premium we mean men’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually AUD$120+ per item)"
+price_found,train,641,Premium Men's Underwear,Canada,14.8,In the past 12 months have you purchased premium men's underwear? (Note: by premium underwear we mean underwear priced $20 CAD or above for a single pair)
+price_found,train,642,Premium Men's Underwear,United States,15.0,In the past 12 months have you purchased premium men's underwear? (Note: by premium underwear we mean underwear priced $15 USD or above for a single pair)
+price_found,train,648,Premium Wine,Australia,13.4,In the past 3 months have you purchased premium wine? (Note: by premium we mean wine of higher quality that is usually AUD$20+ per bottle)
+price_found,train,649,Premium Wine,United States,15.0,In the past 3 months have you purchased premium wine? (Note: by premium we mean wine of higher quality that is usually USD$15+ per bottle)
+price_found,train,651,Premium haircare (Female Only),Australia,26.8,"In the past 3 months have you purchased premium haircare products? (Note: this includes shampoo, conditioner, treatments, dye, stylers, hairspray and dry shampoo, these products are typically $40AUD+ and not found at a supermarket)"
+price_found,train,652,Premium haircare (Female Only),United States,25.0,"In the past 3 months have you purchased premium haircare products? (Note: This includes shampoo, conditioner, treatments, dye, stylers, hairspray and dry shampoo, these products are typically $25USD+ and not found at a grocery store)"
+price_found,train,737,Sportswear,New Zealand,62.0,Please let us know if you have purchased any of the following in the past 12 months:
+price_found,pred,P053,Luxury Lodges,Australia,536.0,In the past 3 years have you booked a night at a Luxury Lodge in Australia? (Note: by luxury lodge we mean a lodge charging more than AUD$800 per night)
+price_found,pred,P074,Premium Cat Food,United States,10.0,In the past 3 months have you purchased premium cat food? (Note: by premium we mean cat food with higher quality ingredients and whole meats typically sold at specialist pet food stores and approximately priced at USD$10+ per lb)
+price_found,pred,P077,Premium Skincare (Female only),Australia,33.5,"In the past 12 months have you purchased premium skincare? (Note: by premium skincare we mean products (excluding makeup) that are typical sold at a department store, boutique, or skincare specialist store, usually AUD$50+ per item)"
+price_found,pred,P078,Premium Skincare (Female only),Canada,37.0,"In the past 12 months, have you purchased premium skincare? (Note: by premium skincare we mean products (excluding makeup) that are typically sold at a department store, boutique, or skincare specialist store, usually CAD$50+ per item)"
+price_found,pred,P079,Premium Skincare (Female only),United Kingdom,39.300000000000004,"In the past 12 months have you purchased premium skincare? (Note: by premium skincare we mean products (excluding makeup) that are typical sold at a department store, boutique, or skincare specialist store, usually £30+ per item)"
+price_found,pred,P080,Premium Skincare (Female only),United States,50.0,"In the past 12 months have you purchased premium skincare? (Note: by premium skincare we mean products (excluding makeup) that are typical sold at a department store, boutique, or skincare specialist store, usually USD$50+ per item)"
+price_found,pred,P081,Premium Women's Clothing (Female only),Australia,80.4,"In the past 2 years, have you purchased premium women’s clothing? (Note: by premium we mean women’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually AUD$120+ per item)"
+price_found,pred,P085,Premium Women's Clothing (Female only),United States,120.0,"In the past 2 years, have you purchased premium women’s clothing? (Note: by premium we mean women’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually USD$120+ per item)"
+location_specific_flag,train,5,Adventure Holidays,United Kingdom,1.0,"In the past 12 months have you booked an adventure holiday? (Note: by adventure holiday we mean an organised, packaged trip which includes adventure sport like climbing, white-water rafting, hiking, cycling, this could be domestic or international travel)"
+location_specific_flag,train,6,Adventure Holidays,United States,1.0,"In the past 12 months have you booked an adventure holiday? (Note: by adventure holiday we mean an organised, packaged trip which includes adventure sport like climbing, white-water rafting, hiking, cycling, this could be domestic or international travel)"
+location_specific_flag,train,32,Attractions,Australia,1.0,"In the past 12 months have you visited a major attraction within Australia? (Note: by major attraction we mean an iconic building, heritage site, national museum/art gallery, tourist experience, etc.)"
+location_specific_flag,train,36,Australian News & Media Sources,Australia,1.0,"In the past 12 months have you read, listened to or watched any Australian news or journalism content?"
+location_specific_flag,train,217,Domestic Accommodation Services,United States,1.0,"In the past 12 months have you booked accommodation within the United States? (Note: this includes hotels, vacation rentals, or outdoor lodging)"
+location_specific_flag,train,218,Domestic Airlines,United States,1.0,In the past 12 months have you booked an domestic flight?
+location_specific_flag,train,219,Domestic Holiday Destinations,New Zealand,1.0,"In the past 2 years have you gone on a domestic holiday? (Note: by domestic holiday we mean one or more nights away from your home for leisure, pleasure or recreation within New Zealand)"
+location_specific_flag,train,220,Domestic Tourism - All NZ,New Zealand,1.0,Have you participated in a paid tourism activity in the past 12 months? These might be in your hometown or on holiday.
+location_specific_flag,train,221,Domestic Tourism - North Island,New Zealand,1.0,Have you participated in a paid tourism activity in the past 12 months? These might be in your hometown or on holiday.
+location_specific_flag,train,223,Domestic Tourism - South Island,New Zealand,1.0,Have you participated in a paid tourism activity in the past 12 months? These might be in your hometown or on holiday.
+location_specific_flag,train,224,Domestic Transport,New Zealand,1.0,"In the past 12 months have you travelled domestically within New Zealand, over 100km from your home?"
+location_specific_flag,train,237,Erectile Disfunction,New Zealand,1.0,"It is estimated one in two kiwi men over the age of 40 experience erection problems, have you ever experienced any?"
+location_specific_flag,train,239,Event Listing Websites/Apps,Australia,1.0,"In the past 12 months, have you used an event listing website or app? (Note: by this we mean a platform to find or browse events like concerts, festivals, or local activities.)"
+location_specific_flag,train,317,Guided Holidays,Australia,1.0,"In the past 12 months have you paid for a guided holiday? (Note: this is usually a multi-day domestic or international group tour with predefined destinations/routes, lead by a guide and could be on a coach, train, boat, etc.)"
+location_specific_flag,train,363,Holiday Destinations,Australia,1.0,"In the past 2 years have you gone on a holiday? (Note: by holiday we mean one or more nights away from your home for leisure, pleasure or recreation within Australia or overseas)"
+location_specific_flag,train,375,Hotels,New Zealand,1.0,In the past 3 years have you booked a night at a hotel within New Zealand?
+location_specific_flag,train,409,KiwiSaver,New Zealand,1.0,Do you have a KiwiSaver account?
+location_specific_flag,train,432,Lotteries,United Kingdom,1.0,"In the past 12 months have you purchased a lottery ticket? (Note: by lottery ticket this could be for national, regional or private lotteries)"
+location_specific_flag,train,439,Luxury Hotels,Australia,1.0,In the past 3 years have you booked a night at a luxury hotel within Australia (more than AUD$400 a night)?
+location_specific_flag,train,440,Luxury Hotels - Tasmania,Australia,1.0,In the past 3 years have you booked a night at a luxury hotel within Tasmania (more than AUD$400 a night)?
+location_specific_flag,train,489,Mānuka Honey,United States,1.0,In the past 12 months have you purchased mānuka honey? (Note: Mānuka honey is a type of honey native to New Zealand with many scientifically proven health benefits)
+location_specific_flag,train,579,Personal Banking,Australia,1.0,"In the past 12 months have you held or contributed to a personal bank account with a bank in Australia? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)"
+location_specific_flag,train,581,Personal Banking,New Zealand,1.0,"In the past 12 months have you held or contributed to a personal bank account with a bank in the New Zealand? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)"
+location_specific_flag,train,583,Personal Banking,United States,1.0,"In the past 12 months have you held or contributed to a personal bank account with a bank in the United States? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)"
+location_specific_flag,train,637,Premium Hotels - Tasmania,Australia,1.0,In the past 12 months have you booked a night at a premium hotel within Tasmania (less than AUD$400 a night)?
+location_specific_flag,train,698,Ski fields and services,New Zealand,1.0,In the past 2 years have you visited a ski field in New Zealand?
+location_specific_flag,train,778,UK News,Australia,1.0,"In the past 12 months have you read, listened to or watched any UK news or journalism content?"
+location_specific_flag,train,788,Vision Support,New Zealand,1.0,"In New Zealand the total number of people with severe to moderate functional vision loss is estimated to be 180,000. Do you..."
+location_specific_flag,pred,P053,Luxury Lodges,Australia,1.0,In the past 3 years have you booked a night at a Luxury Lodge in Australia? (Note: by luxury lodge we mean a lodge charging more than AUD$800 per night)
+which_apply_flag,train,261,Female Fashion,Australia,1.0,Which of the following best describes you?
+which_apply_flag,train,294,Fresh Tomatoes,New Zealand,1.0,Which of the following best describes you?
+which_apply_flag,train,687,Salmon,New Zealand,1.0,Which best describes you?
+which_apply_flag,train,682,Roofing,New Zealand,1.0,Please select which of the following apply? I own a home or rental property AND ...
+which_apply_flag,train,99,Car & Motorhome Rentals,Australia,1.0,Which best describes you?
+which_apply_flag,train,574,Peanut or Nut Butter,New Zealand,1.0,Which best describes you?
+which_apply_flag,train,441,Luxury Leather Bags/Accessories,Australia,1.0,Which best describes you?
+which_apply_flag,train,142,Chicken Products,New Zealand,1.0,Which of the following apply?
+which_apply_flag,pred,P019,"Chips, Crisps, Crackers",Australia,1.0,Which best describes you?
+which_apply_flag,train,100,Car & Motorhome Rentals,New Zealand,1.0,Which best describes you?
+which_apply_flag,train,25,Apples,New Zealand,1.0,Which of the following apply?
+which_apply_flag,train,60,Beddings,Australia,1.0,Which of the following apply?
+which_apply_flag,train,262,Female Fashion,New Zealand,1.0,Which of the following best describes you?
+which_apply_flag,train,263,Female Skincare,Australia,1.0,Which best describes you?
+which_apply_flag,train,61,Beddings,New Zealand,1.0,Which of the following apply?
+which_apply_flag,train,257,Female Clothing (Black Pepper),Australia,1.0,Which of the following best describes you?
+which_apply_flag,train,113,Car Rental,New Zealand,1.0,Which best describes you?
+which_apply_flag,train,43,Baby and Child Products,Australia,1.0,Please select which of the following statements applies to you:
+which_apply_flag,train,44,Baby and Child Products,New Zealand,1.0,Please select which of the following statements applies to you:
+which_apply_flag,train,784,Vegetarian & Vegan Products,New Zealand,1.0,Which of the following apply?

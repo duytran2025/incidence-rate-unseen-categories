@@ -1,0 +1,5 @@
+shift_model,description,n_pairs,loo_rmse_logit,loo_mae_logit,q80_abs_error,cross_conformal_coverage,mse_gap_vs_best,mse_gap_se,within_1se_of_best,chosen,shift_for_air_conditioners
+S0_constant,same logit shift for every category (the average AU->US move),75,0.33195,0.24941,0.38812,0.8,0.01596,0.00939,False,False,0.17627
+S1_by_type,"shift depends on category type (home durables, food and care, finance, digital, apparel), shrunk toward the average",75,0.33063,0.24574,0.422,0.8,0.01508,0.01017,False,False,0.21297
+S2_by_AU_level,shift depends on how common the category already is in Australia,75,0.30973,0.23579,0.39928,0.8,0.0017,0.00211,True,True,0.01807
+S3_level_plus_home,shift depends on the AU level and on whether the category is a home durable,75,0.30697,0.23101,0.34924,0.8,0.0,0.0,True,False,0.16857

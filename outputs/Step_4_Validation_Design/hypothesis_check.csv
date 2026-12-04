@@ -1,0 +1,7 @@
+hypothesis,pre_registered_statement,observed,status
+H1,Final-model grouped-CV MAE between 0.08 and 0.1,all_features_ridge (reference ridge) MAE = 0.0752,PENDING STEP 5 - reference is BELOW the range (better than expected; confirm no leakage)
+H2,Naive (global mean) MAE about 0.17 (+/- 0.02),global_mean MAE = 0.1698,SUPPORTED
+H3,Error is larger for categories with no close name-neighbour,"all_features_ridge MAE by neighbour similarity: low 0.0717, mid 0.0738, high 0.0802",NOT SUPPORTED
+H4,A random row split gives a lower error than the grouped split (leakage),all_features_ridge MAE: random 0.0700 vs grouped 0.0752,SUPPORTED
+H5,No honest model beats the noise floor,best grouped MAE = 0.0752; noise floor = 0.0296,SUPPORTED
+H6,80% intervals cover about 80% of held-out rows,baseline coverage range 0.795 to 0.822,SUPPORTED

@@ -1,0 +1,2 @@
+category_name,geography_name,point_estimate,lower_80,upper_80,width,au_anchor_incidence,chosen_shift_model,shift_logit,weight_on_anchor,model_only_estimate,heldout_coverage_check,pairs_used
+Air Conditioners,United States,0.36209,0.26571,0.49992,0.23421,0.34631,S2_by_AU_level,0.01807,0.9,0.47306,0.8,75

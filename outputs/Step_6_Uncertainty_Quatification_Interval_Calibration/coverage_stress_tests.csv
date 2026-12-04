@@ -1,0 +1,7 @@
+scheme,method,n_rows,coverage,mean_width,interval_score,chosen
+family_cluster,A_constant_width,833,0.7959,0.242,0.343,False
+geography_holdout,A_constant_width,821,0.7771,0.2399,0.3501,False
+family_cluster,B_noise_scaled,833,0.7971,0.2417,0.3425,False
+geography_holdout,B_noise_scaled,821,0.7783,0.2398,0.3494,False
+family_cluster,C_full_decomposition,833,0.7827,0.2316,0.3374,True
+geography_holdout,C_full_decomposition,821,0.7637,0.2303,0.345,True

@@ -1,0 +1,8 @@
+estimate,incidence,lower_80,upper_80,loo_rmse_logit,role
+Australia observed,0.34631,,,,anchor
+anchor + S0_constant,0.38721,0.30003,0.48228,0.33195,alternative
+anchor + S1_by_type,0.39596,0.30062,0.49992,0.33063,alternative
+anchor + S2_by_AU_level,0.35041,0.26571,0.44573,0.30973,chosen
+anchor + S3_level_plus_home,0.38539,0.30662,0.47066,0.30697,alternative
+model-only (no AU value),0.47306,0.33981,0.62393,0.50006,cross-check
+REPORTED,0.36209,0.26571,0.49992,0.30476,final

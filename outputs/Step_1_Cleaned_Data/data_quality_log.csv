@@ -1,0 +1,150 @@
+step,severity,table,row_id,category_name,geography_name,issue,detail
+3_target,warning,train,77,Brand Health Trackers,Australia,percentage_3 differs from weight_3/base_weight_3 by more than rounding,-0.0004659831427286862
+3_target,info,train,,,,rounding summary,299 rows carry percentage_3 rounded to 2dp; max |diff| = 0.00498
+4_options,warning,train,105,Car Listing Websites,Canada,repeated options removed,"No, but I am open or likely to in the near future | No, but I am open or likely to in the near future | No, but I am open or likely to in the near future | Yes | Yes | Yes"
+4_options,warning,train,137,Charities,United States,placeholder token in options (e.g. [remove]) removed,[remove] | No
+4_options,warning,train,138,Charities,United States,placeholder token in options (e.g. [remove]) removed,[remove] | No
+4_options,info,train,,,,open-or-likely flag summary,452 of 833 rows flagged; review open_likely_matches by hand
+4_options,info,pred,,,,open-or-likely flag summary,59 of 110 rows flagged; review open_likely_matches by hand
+5_oddities,warning,train,329,Hay Fever,New Zealand,qualifier text mentions a topic unrelated to the category name,Taken non-prescription hay fever medicines from a pharmacy | Been prescribed by a doctor or had an in-store consultation at a pharmacy for erection problems
+5_oddities,warning,train,20,Amusements,New Zealand,currency tag does not match geography,CAD
+5_oddities,warning,train,21,Amusements,United Kingdom,currency tag does not match geography,CAD
+5_oddities,warning,train,35,Audio Content,United States,currency tag does not match geography,AUD
+5_oddities,warning,train,53,Bathroom Fixtures & Furniture,New Zealand,currency tag does not match geography,CAD
+5_oddities,warning,train,55,Bathroom Retailers,United Kingdom,currency tag does not match geography,CAD
+5_oddities,warning,train,232,Electronics Retailers,New Zealand,currency tag does not match geography,AUD
+5_oddities,warning,train,330,"Headphones, speakers and other audio electronics",United States,currency tag does not match geography,AUD
+5_oddities,warning,train,473,Mid Priced Wine,United Kingdom,currency tag does not match geography,$ in UK row
+5_oddities,info,train,304,Gambling,New Zealand,broad screener (6+ qualifying options),9
+5_oddities,info,train,384,Indoor & Outdoor Cleaners,Australia,broad screener (6+ qualifying options),6
+5_oddities,info,train,469,Mental Performance Supplements,Australia,broad screener (6+ qualifying options),8
+5_oddities,info,train,470,Mental Performance Supplements,New Zealand,broad screener (6+ qualifying options),8
+5_oddities,info,train,473,Mid Priced Wine,United Kingdom,broad screener (6+ qualifying options),11
+5_oddities,info,train,481,Mortgage & Investing,New Zealand,broad screener (6+ qualifying options),8
+5_oddities,info,train,538,Online Market Places,New Zealand,broad screener (6+ qualifying options),10
+5_oddities,info,train,571,Payroll Software,New Zealand,broad screener (6+ qualifying options),6
+5_oddities,info,train,608,Pet Food,New Zealand,broad screener (6+ qualifying options),6
+5_oddities,info,train,665,Real Estate Service,Australia,broad screener (6+ qualifying options),8
+5_oddities,info,train,666,Real Estate Service,Australia,broad screener (6+ qualifying options),8
+5_oddities,info,pred,P038,Household Cleaners & Personal Care,Australia,broad screener (6+ qualifying options),6
+5_oddities,info,pred,P039,Household Cleaners & Personal Care,New Zealand,broad screener (6+ qualifying options),6
+5_oddities,info,pred,P090,Secondhand Car Dealers,New Zealand,broad screener (6+ qualifying options),11
+6_wording,warning,train,13,Alcohol Free Beer,Australia,wording differs substantively from the same category in other rows,In the past 3 months have you been in a situation where beer is normally consumed and...
+6_wording,warning,train,45,Baby and Child Products,United States,wording differs substantively from the same category in other rows,"In the past 12 months have you purchased baby products? (Note: This includes car seats, strollers, cots, and other baby and child equipment and furniture)"
+6_wording,warning,train,46,Baby and Child Products,United States,wording differs substantively from the same category in other rows,"In the past 12 months have you purchased baby products? (Note: This includes car seats, strollers, cots, and other baby and child equipment and furniture)"
+6_wording,warning,train,62,Beddings,United States,wording differs substantively from the same category in other rows,"In the past 3 years have you purchased bedding? (Note: This includes sheets, pillow cases, covers, duvets)"
+6_wording,warning,train,72,Bonding and Sealing,Australia,wording differs substantively from the same category in other rows,"In the past 12 months have you purchased sealants, adhesives, gap fillers or foams for construction or building purposes?"
+6_wording,warning,train,92,Cafes,New Zealand,wording differs substantively from the same category in other rows,"Thinking about a typical month, would you normally visit a cafe?"
+6_wording,warning,train,93,Cafes,New Zealand,wording differs substantively from the same category in other rows,"Thinking about a typical month, would you normally visit a cafe?"
+6_wording,warning,train,109,Car Modifications,United Kingdom,wording differs substantively from the same category in other rows,"In the past 5 years have you purchased a modification for your car? (Note: by a significant modification we mean major mechanical or cosmetic changes, but not changes such as battery replacement and touching up scratches)"
+6_wording,warning,train,130,Charities,New Zealand,wording differs substantively from the same category in other rows,In the past 12 months have you donated to a charity?
+6_wording,warning,train,131,Charities,New Zealand,wording differs substantively from the same category in other rows,In the past 12 months have you donated to a charity?
+6_wording,warning,train,132,Charities,New Zealand,wording differs substantively from the same category in other rows,In the past 12 months have you donated to a charity?
+6_wording,warning,train,133,Charities,New Zealand,wording differs substantively from the same category in other rows,In the past 12 months have you donated to a charity?
+6_wording,warning,train,134,Charities,New Zealand,wording differs substantively from the same category in other rows,In the past 12 months have you donated to a charity?
+6_wording,warning,train,137,Charities,United States,wording differs substantively from the same category in other rows,In the past 12 months have you donated to a charity?
+6_wording,warning,train,138,Charities,United States,wording differs substantively from the same category in other rows,In the past 12 months have you donated to a charity?
+6_wording,warning,train,232,Electronics Retailers,New Zealand,wording differs substantively from the same category in other rows,"In the past year have you bought electronics? (Note: this could include televisions, speakers, computing, audio, gaming and small appliances etc.)"
+6_wording,warning,train,262,Female Fashion,New Zealand,wording differs substantively from the same category in other rows,Which of the following best describes you?
+6_wording,warning,train,314,Gin,United Kingdom,wording differs substantively from the same category in other rows,In the past 3 months have you purchased gin?
+6_wording,warning,train,385,Indoor & Outdoor Cleaners,New Zealand,wording differs substantively from the same category in other rows,In the past 12 months have you purchased products for cleaning any of the following outdoor surfaces?
+6_wording,warning,train,443,Luxury Leather Bags/Accessories,United Kingdom,wording differs substantively from the same category in other rows,"In the past 2 years have you purchased a luxury leather bag or accessory? (Note: by luxury we mean bags or accessories that are made from high quality materials and expertly crafted, with the smaller items starting at £100)"
+6_wording,warning,train,444,Luxury Leather Bags/Accessories,United States,wording differs substantively from the same category in other rows,"In the past 2 years have you purchased a luxury leather bag or accessory? (Note: by luxury we mean bags or accessories that are made from high quality materials and expertly crafted, with the smaller items starting at USD$100)"
+6_wording,warning,train,473,Mid Priced Wine,United Kingdom,wording differs substantively from the same category in other rows,What price ranges of wine have you bought in the last three months?
+6_wording,warning,train,480,Money Transfer Services,United States,wording differs substantively from the same category in other rows,In the past 12 months have you used a money transfer service? (Note: by money transfer services we mean sending money electronically from another account or person)
+6_wording,warning,train,486,Mortgages & Home Loans,United States,wording differs substantively from the same category in other rows,In the past 12 months have you obtained a home loan/mortgage or made a payment toward one?
+6_wording,warning,train,509,News or Media Sources,New Zealand,wording differs substantively from the same category in other rows,Have you done any of the following in the past month?
+6_wording,warning,train,538,Online Market Places,New Zealand,wording differs substantively from the same category in other rows,Have you used an online store or online market place to purchase any of the following in the past 6 months?
+6_wording,warning,train,574,Peanut or Nut Butter,New Zealand,wording differs substantively from the same category in other rows,Which best describes you?
+6_wording,warning,train,579,Personal Banking,Australia,wording differs substantively from the same category in other rows,"In the past 12 months have you held or contributed to a personal bank account with a bank in Australia? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)"
+6_wording,warning,train,580,Personal Banking,Australia,wording differs substantively from the same category in other rows,"In the past 12 months have you held or contributed to a personal bank account with a bank in Australia? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)"
+6_wording,warning,train,581,Personal Banking,New Zealand,wording differs substantively from the same category in other rows,"In the past 12 months have you held or contributed to a personal bank account with a bank in the New Zealand? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)"
+6_wording,warning,train,608,Pet Food,New Zealand,wording differs substantively from the same category in other rows,Have you purchased any of the following in the past month?
+6_wording,warning,train,667,Real Estate Service,New Zealand,wording differs substantively from the same category in other rows,"In the past 2 years have you bought, sold, rented a property, or visited a property listing website?"
+6_wording,warning,train,668,Real Estate Service,United States,wording differs substantively from the same category in other rows,"In the past 2 years have you bought, sold, rented a property, or visited a property listing website?"
+6_wording,warning,train,719,Soft drinks,United States,wording differs substantively from the same category in other rows,"In the past 3 months, have you purchased soda?"
+6_wording,warning,train,737,Sportswear,New Zealand,wording differs substantively from the same category in other rows,Please let us know if you have purchased any of the following in the past 12 months:
+6_wording,warning,train,738,Sportswear,New Zealand,wording differs substantively from the same category in other rows,Please let us know if you have purchased any of the following in the past 12 months:
+6_wording,warning,train,742,Streaming Services,New Zealand,wording differs substantively from the same category in other rows,Which of the following statements apply to your consumption of entertainment?
+6_wording,warning,train,760,Supermarkets,United States,wording differs substantively from the same category in other rows,In the past 3 months have you made a purchase from a grocery store?
+6_wording,warning,train,804,Wealth Management,New Zealand,wording differs substantively from the same category in other rows,Do you have any money currently invested in any of the following?
+6_wording,warning,train,812,Whisky/Bourbon,New Zealand,wording differs substantively from the same category in other rows,In the past 3 months have you consumed any of the following spirits?
+6_wording,warning,train,813,Whisky/Bourbon,New Zealand,wording differs substantively from the same category in other rows,In the past 3 months have you consumed any of the following spirits?
+6_wording,warning,pred,P004,Alcohol Free Drinks,New Zealand,wording differs substantively from the same category in other rows,"Thinking about situations where alcohol is normally consumed, have you done any of the following in the last three months?"
+6_wording,warning,pred,P005,Alcohol Free Drinks,United States,wording differs substantively from the same category in other rows,In the past 3 months have you purchased a non-alcoholic spirit or pre-mixed drink? (Note: by non-alcoholic spirit we mean a beverage simulating the taste of an alcoholic spirit or pre-mixed cocktail containing a simulated spirit but with no alcoholic content)
+6_wording,warning,pred,P017,Chips,United Kingdom,wording differs substantively from the same category in other rows,In the past 3 months have you purchased a bag of crisps?
+6_wording,warning,pred,P026,Deli / Pre-packaged meat,Australia,wording differs substantively from the same category in other rows,"In the past 3 months have you purchased any deli or pre-packaged meat products? (Note: this includes sliced meats, bacon, sausages, etc.)"
+6_wording,warning,pred,P048,Infant Formula/Toddler Milk,New Zealand,wording differs substantively from the same category in other rows,Please select which of the following statements applies to you ...
+6_wording,warning,pred,P066,Nappies & wipes,Canada,wording differs substantively from the same category in other rows,In the past 3 months have you purchased diapers/training pants/baby wipes?
+6_wording,warning,pred,P069,Nappies & wipes,United States,wording differs substantively from the same category in other rows,In the past 3 months have you purchased diapers/training pants/baby wipes?
+6_wording,warning,pred,P071,Online University Courses,United States,wording differs substantively from the same category in other rows,"In the past 3 years, have you enrolled or completed an online college course?"
+6_wording,warning,pred,P108,White Spirits,United Kingdom,wording differs substantively from the same category in other rows,"In the past 3 months have you purchased white spirits? (Note: this includes tequila, gin, vodka, etc)"
+7_duplicates,info,train,,Allergy Relief,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Baby and Child Products,United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Cafes,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Cafes,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Car Rental,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,"Caravan, Campervan & Motorhome Rentals",Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Charities,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Charities,New Zealand,repeated category-geography,5 rows
+7_duplicates,info,train,,Charities,United Kingdom,repeated category-geography,2 rows
+7_duplicates,info,train,,Charities,United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Charity Lotteries or Art Union,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Clothing (Both Genders),United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Coffee,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Coffee,United Kingdom,repeated category-geography,2 rows
+7_duplicates,info,train,,Deodorants & Body Sprays,United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Disability Services,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Dog Food,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Domestic Tourism - North Island,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Fast Food,Australia,repeated category-geography,3 rows
+7_duplicates,info,train,,Fast Food,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Furniture & Homeware,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Gin,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Higher Education Institutions,Australia,repeated category-geography,4 rows
+7_duplicates,info,train,,Higher Education Institutions,New Zealand,repeated category-geography,4 rows
+7_duplicates,info,train,,International Money Transfer Services,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,International Money Transfer Services,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,KiwiSaver,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Large Household Appliances,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Mobile Phone Services,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Mortgages & Home Loans,Australia,repeated category-geography,3 rows
+7_duplicates,info,train,,New Cars,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Peanut or Nut Butter,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Personal Banking,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Personal Banking,United States,repeated category-geography,3 rows
+7_duplicates,info,train,,Personal Loans Service,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Pet Food,United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Pre-mixed alcoholic drinks/RTDs,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Premium Dog Food,United States,repeated category-geography,3 rows
+7_duplicates,info,train,,Premium haircare (Female Only),United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Real Estate Service,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Self Tan (Female Only),Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Skincare (Both Genders),United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Skincare (Female Only),Australia,repeated category-geography,4 rows
+7_duplicates,info,train,,Sportswear,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Suncare,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Superannuation Funds,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Sweet Baked Goods,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Vitamins and Dietary Supplements,Australia,repeated category-geography,3 rows
+7_duplicates,info,train,,Vitamins and Dietary Supplements,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Vitamins and Dietary Supplements,United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Vocational Training,Australia,repeated category-geography,2 rows
+7_duplicates,info,train,,Whisky/Bourbon,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,train,,Whisky/Bourbon,United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Wine,United States,repeated category-geography,2 rows
+7_duplicates,info,train,,Yoghurt,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,pred,,Car Leasing & Finance Services,Australia,repeated category-geography,2 rows
+7_duplicates,info,pred,,Deli / Pre-packaged meat,New Zealand,repeated category-geography,2 rows
+7_duplicates,info,pred,,Household Cleaners (Indoor),Australia,repeated category-geography,3 rows
+7_duplicates,info,pred,,"Mattresses, beds, and pillows",Australia,repeated category-geography,2 rows
+7_duplicates,info,pred,,Premium Cat Food,United States,repeated category-geography,2 rows
+7_duplicates,info,pred,,Premium Women's Clothing (Female only),Australia,repeated category-geography,4 rows
+7_duplicates,info,pred,,Ticket Platforms,United Kingdom,repeated category-geography,2 rows
+8_overlap,warning,pred,,Entertainment and Events (Attended Only),,category matches a training category once brackets are removed,'Entertainment and Events (Attended Only)' vs 'Entertainment and Events'
+8_overlap,warning,pred,,"Mattresses, beds, and pillows",,category matches a training category once brackets are removed,"'Mattresses, beds, and pillows' vs 'Mattresses, beds, and pillows (Online Channel)'"
+8_overlap,warning,pred,,Men's Clothing (Male Only),,category matches a training category once brackets are removed,'Men's Clothing (Male Only)' vs 'Men's Clothing'
+8_overlap,info,pred,,Premium Cat Food,,very similar training category name,'Premium Cat Food' vs 'Premium Fast Food' (0.91)
+8_overlap,warning,pred,,Premium Women's Clothing (Female only),,category matches a training category once brackets are removed,'Premium Women's Clothing (Female only)' vs 'Premium Women's Clothing'
+9_counts,info,train,,,,summary,"833 rows, 524 categories, n range 224 to 16257"
+9_counts,info,pred,,,,summary,"110 rows, 61 categories"

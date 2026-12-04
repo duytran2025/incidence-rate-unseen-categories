@@ -1,0 +1,58 @@
+STEP 4 - VALIDATION DESIGN: REPORT
+============================================================
+Generated 2026-12-03 17:17.  833 training rows, 524 categories.
+
+1. WHAT WE ARE TRYING TO ESTIMATE
+   The prediction set contains only categories that never appear in training. The validation must
+   therefore hide WHOLE categories from the model, otherwise the error estimate is too optimistic.
+
+2. THE DESIGN
+   Primary    : 5 x 5-fold, grouped by category. Mirrors the real task.
+   Stress     : 3 x 5-fold, grouped by family cluster (name-similar categories kept together).
+   Geography  : leave one country out (Australia, United States, New Zealand, United Kingdom).
+   Leaky demo : 3 x 5-fold random rows, shown only to quantify the optimism of a naive split.
+   Folds are built once (fold_assignments.csv) and every model is scored on the same folds.
+
+3. LEAKAGE CHECK
+   The primary and family schemes share no category / cluster between train and test (asserted in code).
+
+4. WHAT WAS EXPECTED BEFORE SCORING (pre_registration.csv)
+   Final model MAE 0.08 to 0.10; naive baseline about 0.17;
+   noise floor about 0.030 (sampling + replicate noise from Step 2).
+
+5. WHAT THE BASELINES SHOW (primary scheme, probability scale)
+   all_features_ridge   MAE 0.0752   RMSE 0.0992   coverage 0.822   width 0.259
+   wording_ridge        MAE 0.1529   RMSE 0.1847   coverage 0.805   width 0.493
+   geography_mean       MAE 0.1690   RMSE 0.1996   coverage 0.800   width 0.535
+   global_mean          MAE 0.1698   RMSE 0.2004   coverage 0.795   width 0.536
+
+6. HYPOTHESIS CHECK
+   H1: PENDING STEP 5 - reference is BELOW the range (better than expected; confirm no leakage)
+       expected: Final-model grouped-CV MAE between 0.08 and 0.1
+       observed: all_features_ridge (reference ridge) MAE = 0.0752
+   H2: SUPPORTED
+       expected: Naive (global mean) MAE about 0.17 (+/- 0.02)
+       observed: global_mean MAE = 0.1698
+   H3: NOT SUPPORTED
+       expected: Error is larger for categories with no close name-neighbour
+       observed: all_features_ridge MAE by neighbour similarity: low 0.0717, mid 0.0738, high 0.0802
+   H4: SUPPORTED
+       expected: A random row split gives a lower error than the grouped split (leakage)
+       observed: all_features_ridge MAE: random 0.0700 vs grouped 0.0752
+   H5: SUPPORTED
+       expected: No honest model beats the noise floor
+       observed: best grouped MAE = 0.0752; noise floor = 0.0296
+   H6: SUPPORTED
+       expected: 80% intervals cover about 80% of held-out rows
+       observed: baseline coverage range 0.795 to 0.822
+
+   Representativeness: share of rows with a close name-neighbour is 45.0% in training vs 35.5% in the prediction set (see representativeness_check.csv).
+
+7. HOW TO READ THIS AND WHAT COMES NEXT
+   - Every later model must be scored on fold_assignments.csv, using the primary scheme as the headline.
+   - The ridge models are references, not the final model. Step 5 builds and compares stronger models.
+   - The baseline intervals here are simple residual quantiles. Step 6 replaces them with calibrated
+     conformal intervals and re-checks coverage by subgroup.
+   - Limits of this design: a category's true incidence is only observed with noise, so scores are
+     compared against the noise floor; the geography scheme is not an unseen-category test; Canada
+     (12 rows) is too small to hold out; the real sales threshold is not known, so three are reported.

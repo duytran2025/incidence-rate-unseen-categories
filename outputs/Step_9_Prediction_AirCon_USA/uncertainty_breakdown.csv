@@ -1,0 +1,7 @@
+source,variance_logit,share,sd_logit,behaviour_with_more_data
+Sampling noise on the Australian anchor,0.00225,0.02519,0.0474,shrinks with more AU respondents (fixed here: the AU survey is done)
+Replicate noise on the anchor (same wording surveyed again differs),0.02864,0.32116,0.16923,does not shrink with more respondents (Step 2)
+Sampling noise in a new US survey,0.00207,0.02319,0.04548,shrinks with more US respondents (typical US n)
+Replicate noise in a new US survey,0.02864,0.32116,0.16923,does not shrink with more respondents (Step 2)
+Category-specific shift and shift-model error (what the 75 pairs cannot explain),0.02758,0.3093,0.16608,"shrinks with more AU/US pairs, better category descriptors, or one real US measurement of this category"
+"TOTAL (variances add; model-based, close to the held-out error)",0.08918,1.0,0.29863,held-out MSE on pairs is 0.093

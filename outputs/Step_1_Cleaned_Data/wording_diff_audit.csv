@@ -1,0 +1,539 @@
+row_id,category_name,geography_name,wording_diff_level,wording_similarity,n_q,includes_open_likely,question_text,table
+0,Accounting Services (Sole Traders),Australia,identical,1.0,4,False,"Are you a sole trader? (Note: by sole trader we mean someone who uses a personal business to earn all or part of their income, whether that be as a freelancer, contractor, consultant, or a self-employed worker.)",train
+1,Accounting Services (Sole Traders),New Zealand,identical,1.0,4,False,"Are you a sole trader? (Note: by sole trader we mean someone who uses a personal business to earn all or part of their income, whether that be as a freelancer, contractor, consultant, or a self-employed worker.)",train
+5,Adventure Holidays,United Kingdom,identical,1.0,2,True,"In the past 12 months have you booked an adventure holiday? (Note: by adventure holiday we mean an organised, packaged trip which includes adventure sport like climbing, white-water rafting, hiking, cycling, this could be domestic or international travel)",train
+6,Adventure Holidays,United States,identical,1.0,2,True,"In the past 12 months have you booked an adventure holiday? (Note: by adventure holiday we mean an organised, packaged trip which includes adventure sport like climbing, white-water rafting, hiking, cycling, this could be domestic or international travel)",train
+9,Air Fresheners & Home Fragrances,Australia,identical,1.0,1,False,In the past 3 months have you purchased air fresheners or home fragrance products?,train
+10,Air Fresheners & Home Fragrances,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased air fresheners or home fragrance products?,train
+11,Air Fresheners & Home Fragrances,United States,identical,1.0,1,False,In the past 3 months have you purchased air fresheners or home fragrance products?,train
+13,Alcohol Free Beer,Australia,substantive,0.573,2,False,In the past 3 months have you been in a situation where beer is normally consumed and...,train
+14,Alcohol Free Beer,United Kingdom,identical,1.0,2,True,In the past 3 months have you purchased non-alcoholic beer?,train
+15,Alcohol Free Beer,United States,identical,1.0,2,True,In the past 3 months have you purchased non-alcoholic beer?,train
+16,Allergy Relief,Australia,identical,1.0,1,False,"In the past 12 months, have you purchased allergy relief products?",train
+17,Allergy Relief,Australia,identical,1.0,1,False,"In the past 12 months, have you purchased allergy relief products?",train
+18,Allergy Relief,New Zealand,identical,1.0,1,False,"In the past 12 months, have you purchased allergy relief products?",train
+19,Allergy Relief,United Kingdom,identical,1.0,1,False,In the past 12 months have you purchased allergy relief products?,train
+20,Amusements,New Zealand,identical,1.0,2,True,"In the past 12 months have you paid for amusement activities? (Note: this could include amusement parks, mini golf, bowling, carnivals, the cinema, arcade centres, etc.)",train
+21,Amusements,United Kingdom,identical,1.0,2,True,"In the past 12 months have you paid for amusement activities? (Note: this could include amusement parks, mini golf, bowling, carnivals, the cinema, arcade centres, etc.)",train
+23,Appearance Services,Australia,identical,1.0,2,True,"In the past 2 years have you paid for appearance services? (Note: by appearance services we mean skincare, skin treatments, acne treatment, laser hair removal, injectables)",train
+24,Appearance Services,New Zealand,identical,1.0,2,True,"In the past 2 years have you paid for appearance services? (Note: by appearance services we mean skincare, skin treatments, acne treatment, laser hair removal, injectables)",train
+27,Asian Foods & Condiments,Australia,identical,1.0,1,False,"In the past 3 months have you purchased packaged or pre-made asian foods or condiments? (Note: this includes sauces, pastes, frozen foods, snacks, and also includes imported products)",train
+28,Asian Foods & Condiments,United States,identical,1.0,1,False,"In the past 3 months have you purchased packaged or pre-made asian foods or condiments? (Note: this includes sauces, pastes, frozen foods, snacks, and also includes imported products)",train
+34,Audio Content,Australia,identical,1.0,2,True,"In the past 12 months have you streamed or downloaded audio content? (Note: by audio content we mean, music, radio, audiobooks, podcasts)",train
+35,Audio Content,United States,identical,1.0,2,True,"In the past 12 months have you streamed or downloaded audio content? (Note: by audio content we mean, music, radio, audiobooks, podcasts)",train
+39,Baby & Child Products Retailer,Australia,identical,1.0,2,True,"In the past 12 months have you purchased from a baby or child products retailer? (Note: by baby or child products retailer we mean retailers that sell clothing, toys, gear, furniture, etc., designed for babies or children)",train
+40,Baby & Child Products Retailer,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased from a baby or child products retailer? (Note: by baby or child products retailer we mean retailers that sell clothing, toys, gear, furniture, etc., designed for babies or children)",train
+43,Baby and Child Products,Australia,identical,1.0,4,False,Please select which of the following statements applies to you:,train
+44,Baby and Child Products,New Zealand,identical,1.0,4,False,Please select which of the following statements applies to you:,train
+45,Baby and Child Products,United States,substantive,0.328,2,True,"In the past 12 months have you purchased baby products? (Note: This includes car seats, strollers, cots, and other baby and child equipment and furniture)",train
+46,Baby and Child Products,United States,substantive,0.328,2,True,"In the past 12 months have you purchased baby products? (Note: This includes car seats, strollers, cots, and other baby and child equipment and furniture)",train
+50,Baking Ingredients,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased baking ingredients? (Note: This includes flour, sugar, baking soda and powder, etc.)",train
+51,Baking Ingredients,United States,identical,1.0,1,False,In the past 3 months have you purchased baking ingredients?,train
+57,Beauty From Within Vitamins & Supplements,Australia,identical,1.0,1,False,"In the past 3 months have you purchased ‘Beauty From Within’ vitamins or supplements? (Note: by this we mean vitamins or supplements that are designed to improve hair, skin, nails, etc.)",train
+58,Beauty From Within Vitamins & Supplements,United States,identical,1.0,1,False,"In the past 3 months have you purchased ‘Beauty From Within’ vitamins or supplements? (Note: by this we mean vitamins or supplements that are designed to improve hair, skin, nails, etc.)",train
+60,Beddings,Australia,identical,1.0,2,False,Which of the following apply?,train
+61,Beddings,New Zealand,identical,1.0,2,False,Which of the following apply?,train
+62,Beddings,United States,substantive,0.27,2,True,"In the past 3 years have you purchased bedding? (Note: This includes sheets, pillow cases, covers, duvets)",train
+64,Beer,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased beer?,train
+65,Beer,United States,identical,1.0,1,False,In the past 3 months have you purchased beer?,train
+66,Big and Tall Men's Clothing,Australia,identical,1.0,2,True,In the past 6 months have you bought mens big or tall clothing? (Note: by big and tall clothing we mean clothes made for larger or taller than average men that typical clothing does not fit),train
+67,Big and Tall Men's Clothing,United States,identical,1.0,2,True,In the past 6 months have you bought mens big or tall clothing? (Note: by big and tall clothing we mean clothes made for larger or taller than average men that typical clothing does not fit),train
+70,Body Care,Australia,identical,1.0,1,False,"In the past 3 months have you purchased body wash, lotion or soap products?",train
+71,Body Care,United States,identical,1.0,1,False,"In the past 3 months have you purchased body wash, lotion or soap products?",train
+72,Bonding and Sealing,Australia,substantive,0.883,2,True,"In the past 12 months have you purchased sealants, adhesives, gap fillers or foams for construction or building purposes?",train
+73,Bonding and Sealing,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased sealants, adhesives, gap fillers or foams for DIY or building construction purposes?",train
+74,Bonding and Sealing,United States,identical,1.0,2,True,"In the past 12 months have you purchased sealants, adhesives, gap fillers or foams for DIY or building construction purposes?",train
+78,Breakfast Foods,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased breakfast foods? (Note: by breakfast foods we mean porridge, granola and cereal)",train
+79,Breakfast Foods,United Kingdom,identical,1.0,1,False,"In the past 3 months have you purchased breakfast foods? (Note: by breakfast foods we mean porridge, granola and cereal)",train
+80,Breakfast Foods,United States,identical,1.0,1,False,"In the past 3 months have you purchased breakfast foods? (Note: by breakfast foods we mean porridge, granola and cereal)",train
+81,Breakfast or Health Foods,Australia,identical,1.0,5,False,Have you purchased and eaten any of the following breakfast cereals in the past month?,train
+82,Breakfast or Health Foods,New Zealand,identical,1.0,5,False,Have you purchased and eaten any of the following breakfast cereals in the past month?,train
+86,Buy Now Pay Later Service,Australia,identical,1.0,2,True,"In the past 12 months have you used a Buy Now, Pay Later (BNPL) service? (Note: by Buy Now Pay Later services we mean payment options that allow you to purchase goods/services immediately, but payment is broken down into smaller installments over time)",train
+87,Buy Now Pay Later Service,United States,identical,1.0,2,True,"In the past 12 months have you used a Buy Now, Pay Later (BNPL) service? (Note: by Buy Now Pay Later services we mean payment options that allow you to purchase goods/services immediately, but payment is broken down into smaller installments over time)",train
+88,Cafe Non-dairy Milk,Australia,identical,1.0,1,False,In the past 3 months have you purchased a hot drink in a cafe with non-dairy milk?,train
+89,Cafe Non-dairy Milk,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased a hot drink in a cafe with non-dairy milk?,train
+90,Cafes,Australia,identical,1.0,2,True,In the past 12 months have you visited a café?,train
+91,Cafes,Australia,identical,1.0,2,True,In the past 12 months have you visited a café?,train
+92,Cafes,New Zealand,substantive,0.561,1,False,"Thinking about a typical month, would you normally visit a cafe?",train
+93,Cafes,New Zealand,substantive,0.561,1,False,"Thinking about a typical month, would you normally visit a cafe?",train
+94,Camping Equipments,Australia,identical,1.0,4,False,Which of the following apply?,train
+95,Camping Equipments,New Zealand,identical,1.0,4,False,Which of the following apply?,train
+99,Car & Motorhome Rentals,Australia,identical,1.0,4,False,Which best describes you?,train
+100,Car & Motorhome Rentals,New Zealand,identical,1.0,4,False,Which best describes you?,train
+103,Car Insurance,Australia,identical,1.0,2,True,In the past 12 months have you purchased or paid into a car insurance policy?,train
+104,Car Insurance,United States,identical,1.0,2,True,In the past 12 months have you purchased or paid into a car insurance policy?,train
+105,Car Listing Websites,Canada,identical,1.0,2,True,In the past 12 months have you visited a car listings website?,train
+106,Car Listing Websites,United Kingdom,identical,1.0,2,True,In the past 12 months have you visited a car listings website?,train
+107,Car Listing Websites,United States,identical,1.0,2,True,In the past 12 months have you visited a car listings website?,train
+108,Car Modifications,Australia,identical,1.0,2,True,"In the past 5 years, have you purchased or made a significant modification to your car? (Note: by a significant modification we mean major mechanical or cosmetic changes, but not changes such as battery replacement and touching up scratches)",train
+109,Car Modifications,United Kingdom,substantive,0.848,2,True,"In the past 5 years have you purchased a modification for your car? (Note: by a significant modification we mean major mechanical or cosmetic changes, but not changes such as battery replacement and touching up scratches)",train
+110,Car Modifications,United States,identical,1.0,2,True,"In the past 5 years have you purchased or made a significant modification to your car? (Note: by a significant modification we mean major mechanical or cosmetic changes, but not changes such as battery replacement and touching up scratches)",train
+111,Car Rental,Australia,identical,1.0,2,False,Which best describes you?,train
+112,Car Rental,Australia,identical,1.0,2,False,Which best describes you?,train
+113,Car Rental,New Zealand,identical,1.0,2,False,Which best describes you?,train
+118,Carpets,Australia,identical,1.0,2,True,In the past 5 years have you purchased carpet?,train
+119,Carpets,New Zealand,identical,1.0,2,True,In the past 5 years have you purchased carpet?,train
+121,Casual Footwear/Sneakers,Canada,identical,1.0,2,True,In the past 12 months have you purchased casual footwear or sneakers?,train
+122,Casual Footwear/Sneakers,United States,identical,1.0,2,True,In the past 12 months have you purchased casual footwear or sneakers?,train
+123,Cat Food,Australia,identical,1.0,1,False,"In the past 3 months have you purchased cat food? (Note: This includes both dry, wet cat food and treats)",train
+124,Cat Food,United States,identical,1.0,1,False,"In the past 3 months have you purchased cat food? (Note: This includes both dry, wet cat food and treats)",train
+125,Cat Treats,Australia,identical,1.0,1,False,In the past 3 months have you purchased cat treats?,train
+126,Cat Treats,United States,identical,1.0,1,False,In the past 3 months have you purchased cat treats?,train
+127,Charities,Australia,identical,1.0,2,True,In the past 12 months have you donated to a charity?,train
+128,Charities,Australia,identical,1.0,2,True,In the past 12 months have you donated to a charity?,train
+129,Charities,Canada,identical,1.0,2,True,In the past 12 months have you donated to a charity?,train
+130,Charities,New Zealand,substantive,1.0,2,False,In the past 12 months have you donated to a charity?,train
+131,Charities,New Zealand,substantive,1.0,2,False,In the past 12 months have you donated to a charity?,train
+132,Charities,New Zealand,substantive,1.0,2,False,In the past 12 months have you donated to a charity?,train
+133,Charities,New Zealand,substantive,1.0,2,False,In the past 12 months have you donated to a charity?,train
+134,Charities,New Zealand,substantive,1.0,2,False,In the past 12 months have you donated to a charity?,train
+135,Charities,United Kingdom,identical,1.0,2,True,In the past 12 months have you donated to a charity?,train
+136,Charities,United Kingdom,identical,1.0,2,True,In the past 12 months have you donated to a charity?,train
+137,Charities,United States,substantive,1.0,1,False,In the past 12 months have you donated to a charity?,train
+138,Charities,United States,substantive,1.0,1,False,In the past 12 months have you donated to a charity?,train
+146,Children's Toys and Puzzles,Australia,identical,1.0,2,True,In the past 12 months have you bought childrens toys or puzzles?,train
+147,Children's Toys and Puzzles,United States,identical,1.0,2,True,In the past 12 months have you bought childrens toys or puzzles?,train
+152,Chocolate,Australia,identical,1.0,3,False,In the past three months have you purchased...,train
+153,Chocolate,New Zealand,identical,1.0,3,False,In the past three months have you purchased...,train
+154,Chocolate Biscuits,Australia,identical,1.0,1,False,In the past 3 months have you purchased chocolate biscuits?,train
+155,Chocolate Biscuits,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased chocolate biscuits?,train
+156,Chocolate bars and blocks,Australia,identical,1.0,1,False,In the past 3 months have you purchased a block of chocolate?,train
+157,Chocolate bars and blocks,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased a block of chocolate?,train
+158,Chocolate bars and blocks,United States,cosmetic,0.949,1,False,In the past 3 months have you purchased a bar of chocolate?,train
+161,Coffee,Australia,identical,1.0,1,False,"In the past 3 months have you bought coffee products, or purchased a coffee in a café or restaurant?",train
+162,Coffee,Australia,identical,1.0,1,False,"In the past 3 months have you bought coffee products, or purchased a coffee in a café or restaurant?",train
+163,Coffee,New Zealand,identical,1.0,1,False,"In the past 3 months have you bought coffee products, or purchased a coffee in a café or restaurant?",train
+164,Coffee,United Kingdom,identical,1.0,1,False,"In the past 3 months have you bought coffee products, or purchased a coffee in a café or restaurant?",train
+165,Coffee,United Kingdom,identical,1.0,1,False,"In the past 3 months have you bought coffee products, or purchased a coffee in a café or restaurant?",train
+166,Coffee,United States,identical,1.0,1,False,"In the past 3 months have you bought coffee products, or purchased a coffee in a café or restaurant?",train
+174,Craft Beer,Australia,identical,1.0,1,False,In the past 3 months have you purchased craft beer?,train
+175,Craft Beer,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased craft beer?,train
+176,Craft Beer,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased craft beer?,train
+177,Cream Cheese,Australia,identical,1.0,1,False,In the past 3 months have you purchased cream cheese?,train
+178,Cream Cheese,United States,identical,1.0,1,False,In the past 3 months have you purchased cream cheese?,train
+179,Creative tools,Australia,identical,1.0,2,True,"In the past 12 months, have you used a creative software platform? (Note: by this we mean software to edit photos, create designs, documents, illustrations, videos, animations and 3D designs etc.)",train
+180,Creative tools,United States,identical,1.0,2,True,"In the past 12 months, have you used a creative software platform? (Note: by this we mean software to edit photos, create designs, documents, illustrations, videos, animations and 3D designs etc.)",train
+182,Credit Cards,New Zealand,identical,1.0,2,True,In the past 12 months have you used a credit card?,train
+183,Credit Cards,United States,identical,1.0,2,True,In the past 12 months have you used a credit card?,train
+185,"Crumbs, Coatings and Sauces",Australia,identical,1.0,1,False,"In the past 3 months have you purchased crumbs, coatings or sauces? (Note: this can include batters, crumbs, seasonings, spice blends, recipe bases, simmer or cooking sauces, etc. used in food preparation and cooking)",train
+186,"Crumbs, Coatings and Sauces",New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased crumbs, coatings or sauces? (Note: this can include batters, crumbs, seasonings, spice blends, recipe bases, simmer or cooking sauces, etc. used in food preparation and cooking)",train
+187,Currency Exchange Services,Australia,identical,1.0,2,True,In the past 12 months have you used a currency exchange service?,train
+188,Currency Exchange Services,New Zealand,identical,1.0,2,True,In the past 12 months have you used a currency exchange service?,train
+189,Custom Printed Products,United Kingdom,identical,1.0,2,True,"In the past 12 months have you purchased personalised/custom printed products? (Note: this includes personalised holiday cards, home decor, t-shirts, wall calendars etc.)",train
+190,Custom Printed Products,United States,identical,1.0,2,True,"In the past 12 months have you purchased personalized/custom printed products? (Note: this includes personalized holiday cards, home decor, t-shirts, wall calendars etc.)",train
+194,Dating Apps & Services,Australia,identical,1.0,2,True,In the past 12 months have you used a dating app or site?,train
+195,Dating Apps & Services,United States,identical,1.0,2,True,In the past 12 months have you used a dating app or site?,train
+208,Dishwasher Products,Australia,identical,1.0,1,False,"In the past 3 months have you purchased dishwasher products? (Note: by dishwasher products, we mean tablets, powders and rinse aids etc.)",train
+209,Dishwasher Products,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased dishwasher products? (Note: By dishwasher products, we mean tablets, powders and rinse aids etc.)",train
+210,Dog Food,Australia,identical,1.0,1,False,"In the past 3 months have you purchased dog food? (Note: This includes both dry, wet dog food and treats)",train
+211,Dog Food,Australia,identical,1.0,1,False,"In the past 3 months have you purchased dog food? (Note: This includes both dry, wet dog food and treats)",train
+212,Dog Food,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased dog food? (Note: This includes both dry, wet dog food and treats)",train
+213,Dog Food,United Kingdom,identical,1.0,1,False,"In the past 3 months have you purchased dog food? (Note: This includes both dry, wet dog food and treats)",train
+214,Dog Food,United States,identical,1.0,1,False,"In the past 3 months have you purchased dog food? (Note: This includes both dry, wet dog food and treats)",train
+215,Dog Treats,Australia,identical,1.0,1,False,In the past 3 months have you purchased dog treats?,train
+216,Dog Treats,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased dog treats?,train
+231,Electronics Retailers,Australia,identical,1.0,2,True,In the past 12 months have you purchased from an electronics retailer? (Note: this includes both online and in-store),train
+232,Electronics Retailers,New Zealand,substantive,0.619,2,True,"In the past year have you bought electronics? (Note: this could include televisions, speakers, computing, audio, gaming and small appliances etc.)",train
+233,Energy Drinks,Australia,identical,1.0,1,False,In the past 3 months have you purchased energy drinks?,train
+234,Energy Drinks,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased energy drinks?,train
+240,Everyday Cheese,New Zealand,identical,1.0,1,False,"In the past 3 months have you bought everyday cheese? (Note: this can include blocks, grated or slices)",train
+241,Everyday Cheese,United States,identical,1.0,1,False,"In the past 3 months have you bought everyday cheese? (Note: this can include blocks, grated or slices)",train
+245,Eye Care,United Kingdom,identical,1.0,1,False,"In the past 12 months have you purchased eye care products? (Note: by eye care we mean products dedicated to eye health like eye drops, masks and solutions)",train
+246,Eye Care,United States,identical,1.0,1,False,"In the past 12 months have you purchased eye care products? (Note: by eye care we mean products dedicated to eye health like eye drops, masks and solutions)",train
+251,Fast Food,Australia,identical,1.0,1,False,"In the past 3 months have you purchased fast-food? (Note: this includes quick and convenient options such as sandwiches/wraps, pizza, burritos, salads, and burgers, etc)",train
+252,Fast Food,Australia,identical,1.0,1,False,"In the past 3 months have you purchased fast-food? (Note: this includes quick and convenient options such as sandwiches/wraps, pizza, burritos, salads, and burgers, etc)",train
+253,Fast Food,Australia,identical,1.0,1,False,"In the past 3 months have you purchased fast-food? (Note: this includes quick and convenient options such as sandwiches/wraps, pizza, burritos, salads, and burgers, etc)",train
+254,Fast Food,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased fast-food? (Note: this includes quick and convenient options such as sandwiches/wraps, pizza, burritos, salads, and burgers etc)",train
+255,Fast Food,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased fast-food? (Note: this includes quick and convenient options such as sandwiches/wraps, pizza, burritos, salads, and burgers etc)",train
+256,Fast Food,United States,identical,1.0,1,False,"In the past 3 months have you purchased fast-food? (Note: this includes quick and convenient options such as sandwiches/wraps, pizza, burritos, salads, and burgers, etc)",train
+257,Female Clothing (Black Pepper),Australia,identical,1.0,1,False,Which of the following best describes you?,train
+258,Female Clothing (Black Pepper),New Zealand,identical,1.0,1,False,Which of the following best describes you?,train
+261,Female Fashion,Australia,identical,1.0,1,False,Which of the following best describes you?,train
+262,Female Fashion,New Zealand,substantive,1.0,1,False,Which of the following best describes you?,train
+263,Female Skincare,Australia,identical,1.0,1,False,Which best describes you?,train
+264,Female Skincare,New Zealand,identical,1.0,1,False,Which best describes you?,train
+266,Fertility and Pregnancy Vitamins/Supplements,Australia,identical,1.0,2,True,"In the past 12 months have you purchased fertility or pregnancy vitamins or supplements? (Note: this includes for conception, pre, during and postnatal)",train
+267,Fertility and Pregnancy Vitamins/Supplements,United Kingdom,identical,1.0,2,True,"In the past 12 months have you purchased fertility or pregnancy vitamins or supplements? (Note: this includes for conception, pre, during and postnatal)",train
+274,Flavoured Milk,Australia,identical,1.0,1,False,"In the past 3 months have you purchased flavoured milk? (Note: these are ready-to-drink flavoured milks normally purchased in the supermarket and can include flavours such as chocolate, strawberry, coffee, etc.)",train
+275,Flavoured Milk,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased flavoured milk? (Note: these are ready-to-drink flavoured milks normally purchased in the supermarket and can include flavours such as chocolate, strawberry, coffee, etc.)",train
+277,Flooring,Australia,identical,1.0,2,True,"In the past 2 years have you purchased flooring? (Note: by flooring we mean vinyl, carpet, laminate, wood, tiles, etc.)",train
+278,Flooring,New Zealand,identical,1.0,2,True,"In the past 2 years have you purchased flooring? (Note: by flooring we mean vinyl, carpet, laminate, wood, tiles, etc.)",train
+279,Flooring,United Kingdom,identical,1.0,2,True,"In the past 2 years have you purchased flooring? (Note: by flooring we mean vinyl, carpet, laminate, wood, tiles, etc.)",train
+280,Flooring,United States,identical,1.0,2,True,"In the past 2 years have you purchased flooring? (Note: by flooring we mean vinyl, carpet, laminate, wood, tiles, etc.)",train
+281,Flooring Retailers,Australia,identical,1.0,2,True,"In the past 2 years have you purchased flooring? (Note: by flooring we mean vinyl, carpet, laminate, timber, tiles, etc.)",train
+282,Flooring Retailers,New Zealand,identical,1.0,2,True,"In the past 2 years have you purchased flooring? (Note: by flooring we mean vinyl, carpet, laminate, timber, tiles, etc.)",train
+288,Free-from Baked Goods,Australia,identical,1.0,2,True,"In the past 3 months have you purchased free-from baked goods? (Note: by this we mean bread and other baked goods that have typically had allergens removed like gluten, soy, or dairy)",train
+289,Free-from Baked Goods,New Zealand,identical,1.0,2,True,"In the past 3 months have you purchased free-from baked goods? (Note: by this we mean bread and other baked goods that have typically had allergens removed like gluten, soy, or dairy)",train
+291,Fresh Milk (Dairy),Australia,identical,1.0,1,False,In the past 3 months have you purchased fresh milk (dairy)?,train
+292,Fresh Milk (Dairy),New Zealand,identical,1.0,1,False,In the past 3 months have you purchased fresh milk (dairy)?,train
+300,Furniture,Australia,identical,1.0,2,True,"In the past 12 months have you purchased furniture? (Note: this could include household, home office or outdoor furniture)",train
+301,Furniture,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased furniture? (Note: this could include household, home office or outdoor furniture)",train
+308,General Insurance,Australia,identical,1.0,2,True,"In the past 12 months have you purchased or paid into an insurance policy? (Note: this could be any type of personal insurance i.e. Contents, Life, Car, Pet, etc.)",train
+309,General Insurance,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased or paid into an insurance policy? (Note: this could be any type of personal insurance i.e. Contents, Life, Car, Pet, etc.)",train
+310,General Insurance,United States,identical,1.0,2,True,"In the past 12 months have you purchased or paid into an insurance policy? (Note: this could be any type of personal insurance i.e. Contents, Life, Car, Pet, etc.)",train
+312,Gin,New Zealand,identical,1.0,1,False,In the past 3 months have you consumed any of the following spirits?,train
+313,Gin,New Zealand,identical,1.0,1,False,In the past 3 months have you consumed any of the following spirits?,train
+314,Gin,United Kingdom,substantive,0.655,1,False,In the past 3 months have you purchased gin?,train
+315,Group Fitness,Australia,identical,1.0,2,True,"In the past 12 months have you paid for a group fitness class? (Note: this refers to gym facilities or companies that only provide group fitness training/classes, not a gym for self-directed training)",train
+316,Group Fitness,United States,identical,1.0,2,True,"In the past 12 months have you paid for a group fitness class? (Note: this refers to gym facilities or companies that only provide group fitness training/classes, not a gym for self-directed training)",train
+318,Gyms,Australia,identical,1.0,2,True,"In the past 12 months have you visited a gym? (Note: this could be for self-directed training, personal training, etc.)",train
+319,Gyms,New Zealand,identical,1.0,2,True,"In the past 12 months have you visited a gym? (Note: this could be for self-directed training, personal training, etc.)",train
+324,Haircare,Australia,identical,1.0,1,False,"In the past 3 months have you purchased haircare products? (Note: This includes shampoo, conditioner, treatments, etc.)",train
+325,Haircare,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased haircare products?,train
+326,Haircare,United States,identical,1.0,1,False,"In the past 3 months have you purchased haircare products? (Note: This includes shampoo, conditioner, treatments, etc.)",train
+327,Hats,Australia,identical,1.0,2,True,"In the past 12 months, have you purchased a hat? (Note: by this we mean brimmed hats, beanies, caps, fedoras etc.)",train
+328,Hats,United States,identical,1.0,2,True,"In the past 12 months, have you purchased a hat? (Note: by this we mean brimmed hats, beanies, caps, fedoras etc.)",train
+333,Health Drinks,Australia,identical,1.0,1,False,In the past 3 months have you purchased a health drink?,train
+334,Health Drinks,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased a health drink?,train
+337,Health Insurance Providers,Australia,identical,1.0,2,True,"In the past 12 months have you purchased or paid into a health insurance policy? (Note: this could be for yourself, for another, or paid for by your employer)",train
+338,Health Insurance Providers,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased or paid into a health insurance policy? (Note: this could be for yourself, for another, or paid for by your employer)",train
+340,Health-Enhancing Supplements,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased health-enhancing supplements? (Note: this could include collagen, mental performance supplements, probiotics, stress, sleep or fitness support)",train
+341,Health-Enhancing Supplements,United Kingdom,identical,1.0,1,False,"In the past 3 months have you purchased health-enhancing supplements? (Note: this could include collagen, mental performance supplements, probiotics, stress, sleep or fitness support)",train
+344,Healthy Snacks,Australia,identical,1.0,1,False,"In the past 3 months have you purchased packaged healthy snacks? (Note: By packaged healthy snacks we mean convenient, wrapped or bagged sweet or savoury snack foods, that are made from healthier alternatives e.g. muesli bars, bliss balls, protein bars, nuts, dried fruit, etc)",train
+345,Healthy Snacks,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased packaged healthy snacks? (Note: by packaged healthy snacks we mean sweet or savoury snacks with health benefits e.g. muesli bars, rice crackers, bliss balls, seaweed snacks, protein bars, nuts, dried fruit etc)",train
+346,Healthy Snacks,United States,identical,1.0,1,False,"In the past 3 months have you purchased packaged healthy snacks? (Note: by packaged healthy snacks we mean sweet or savoury snacks with health benefits e.g. muesli bars, rice crackers, bliss balls, seaweed snacks, protein bars, nuts, dried fruit etc)",train
+347,Heating & Cooling Systems,Australia,identical,1.0,2,True,In the past 2 years have you purchased a home heating or cooling system?,train
+348,Heating & Cooling Systems,New Zealand,identical,1.0,2,True,In the past 2 years have you purchased a home heating or cooling system?,train
+350,"Herbs, spices and seasonings",Australia,identical,1.0,1,False,"In the past 3 months have you bought herbs, spices, or seasonings?",train
+351,"Herbs, spices and seasonings",United States,identical,1.0,1,False,"In the past 3 months have you bought herbs, spices, or seasonings?",train
+352,Higher Education Institutions,Australia,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and technical institutions providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+353,Higher Education Institutions,Australia,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and technical institutions providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+354,Higher Education Institutions,Australia,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and technical institutions providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+355,Higher Education Institutions,Australia,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and technical institutions providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+356,Higher Education Institutions,Canada,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and polytechnics providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+357,Higher Education Institutions,New Zealand,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and polytechnics providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+358,Higher Education Institutions,New Zealand,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and polytechnics providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+359,Higher Education Institutions,New Zealand,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and polytechnics providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+360,Higher Education Institutions,New Zealand,identical,1.0,2,True,"In the past 3 years have you or your child enrolled or completed higher education? (Note: by higher education we mean universities, colleges and polytechnics providing undergraduate, postgraduate degrees or vocational qualifications of a similar level)",train
+364,Home Improvement Retailer,Australia,identical,1.0,2,True,"In the past 12 months have you made a purchase from a DIY or home improvement retailer? (Note: this includes hardware, tools, paint, plumbing, electrical, gardening, outdoor, and homeware product etc.)",train
+365,Home Improvement Retailer,New Zealand,identical,1.0,2,True,"In the past 12 months have you made a purchase from a DIY or home improvement retailer? (Note: this includes hardware, tools, paint, plumbing, electrical, gardening, outdoor, and homeware product etc.)",train
+366,Homeware,Australia,identical,1.0,2,True,"In the past 12 months have you purchased homeware products? (Note: This includes bedding, throws, candles, furniture, home decor products etc.)",train
+367,Homeware,United States,identical,1.0,2,True,"In the past 12 months have you purchased homeware products? (Note: This includes bedding, throws, candles, furniture, home decor products etc.)",train
+384,Indoor & Outdoor Cleaners,Australia,identical,1.0,6,False,"In the past 12 months, have you purchased cleaning products from a hardware store for any of the following applications:",train
+385,Indoor & Outdoor Cleaners,New Zealand,substantive,0.716,5,False,In the past 12 months have you purchased products for cleaning any of the following outdoor surfaces?,train
+388,International Airlines,Australia,identical,1.0,2,True,In the past 12 months have you booked an international flight?,train
+389,International Airlines,United Kingdom,identical,1.0,2,True,In the past 12 months have you booked an international flight?,train
+390,International Airlines,United States,identical,1.0,2,True,In the past 12 months have you booked an international flight?,train
+391,International Cruises,Australia,identical,1.0,2,True,In the past 2 years have you been on an international cruise?,train
+392,International Cruises,United States,identical,1.0,2,True,In the past 2 years have you been on an international cruise?,train
+393,International Money Transfer Services,Australia,identical,1.0,2,True,In the past 2 years have you made an international money transfer to an individual?,train
+394,International Money Transfer Services,Australia,identical,1.0,2,True,In the past 2 years have you made an international money transfer to an individual?,train
+395,International Money Transfer Services,New Zealand,identical,1.0,2,True,In the past 2 years have you made an international money transfer to an individual?,train
+396,International Money Transfer Services,New Zealand,identical,1.0,2,True,In the past 2 years have you made an international money transfer to an individual?,train
+397,International Money Transfer Services,United States,identical,1.0,2,True,In the past 2 years have you made an international money transfer to an individual?,train
+399,Internet Provider,Australia,identical,1.0,2,True,"In the past 12 months have you purchased or paid into an internet plan? (Note: by internet plan we typically mean a broadband, fibre service)",train
+400,Internet Provider,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased or paid into an internet plan? (Note: by internet plan we typically mean a broadband, fibre service)",train
+413,Large Household Appliances,Australia,identical,1.0,2,True,"In the past 2 years have you purchased a large household appliance? (Note: this could include fridges, washing machines, dryers, ovens, etc.)",train
+414,Large Household Appliances,Australia,identical,1.0,2,True,"In the past 2 years have you purchased a large household appliance? (Note: this could include fridges, washing machines, dryers, ovens, etc.)",train
+415,Large Household Appliances,New Zealand,identical,1.0,2,True,"In the past 2 years have you purchased a large household appliance? (Note: this could include fridges, washing machines, dryers, ovens, etc.)",train
+416,Large Household Appliances,United States,identical,1.0,2,True,"In the past 2 years have you purchased a large household appliance? (Note: this could include fridges, washing machines, dryers, ovens, dishwashers, etc.)",train
+417,Laundry Care,Australia,identical,1.0,1,False,"In the past 3 months have you bought laundry detergent or care products? (Note: this could include detergent in liquid, capsule or powder form and other laundry care products)",train
+418,Laundry Care,United Kingdom,identical,1.0,1,False,"In the past 3 months have you bought laundry detergent or care products? (Note: this could include detergent in liquid, capsule or powder form and other laundry care products)",train
+419,Laundry Care,United States,identical,1.0,1,False,"In the past 3 months have you bought laundry detergent or care products? (Note: this could include detergent in liquid, capsule or powder form and other laundry care products)",train
+420,Laundry Stain Removers,Australia,identical,1.0,1,False,In the past 3 months have you purchased a laundry stain remover?,train
+421,Laundry Stain Removers,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased a laundry stain remover?,train
+423,Life Insurance Providers,Australia,identical,1.0,2,True,"In the past 12 months have you purchased or paid into a life insurance policy? (Note: this could be any type of life insurance, including life cover, trauma cover, income protection, etc.)",train
+424,Life Insurance Providers,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased or paid into a life insurance policy? (Note: this could be any type of life insurance, including life cover, trauma cover, income protection, etc.)",train
+427,Liquor Retailer,Australia,identical,1.0,1,False,In the past 3 months have you made a purchase at a liquor store or off-licence?,train
+428,Liquor Retailer,New Zealand,identical,1.0,1,False,In the past 3 months have you made a purchase at a liquor store or off-licence?,train
+431,Lotteries,Australia,identical,1.0,2,True,"In the past 12 months have you purchased a lottery ticket? (Note: by lottery ticket this could be for national, state or private lotteries)",train
+432,Lotteries,United Kingdom,identical,1.0,2,True,"In the past 12 months have you purchased a lottery ticket? (Note: by lottery ticket this could be for national, regional or private lotteries)",train
+441,Luxury Leather Bags/Accessories,Australia,identical,1.0,2,False,Which best describes you?,train
+442,Luxury Leather Bags/Accessories,New Zealand,identical,1.0,2,False,Which best describes you?,train
+443,Luxury Leather Bags/Accessories,United Kingdom,substantive,0.271,2,True,"In the past 2 years have you purchased a luxury leather bag or accessory? (Note: by luxury we mean bags or accessories that are made from high quality materials and expertly crafted, with the smaller items starting at £100)",train
+444,Luxury Leather Bags/Accessories,United States,substantive,0.271,2,True,"In the past 2 years have you purchased a luxury leather bag or accessory? (Note: by luxury we mean bags or accessories that are made from high quality materials and expertly crafted, with the smaller items starting at USD$100)",train
+448,Makeup & Cosmetics,Australia,identical,1.0,1,False,In the past 3 months have you purchased makeup/cosmetics?,train
+449,Makeup & Cosmetics,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased makeup/cosmetics?,train
+450,Makeup & Cosmetics,United States,identical,1.0,1,False,In the past 3 months have you purchased makeup/cosmetics?,train
+469,Mental Performance Supplements,Australia,identical,1.0,8,False,"In the past 3 months, have you used any of the following to help you function or perform better mentally?",train
+470,Mental Performance Supplements,New Zealand,identical,1.0,8,False,"In the past 3 months, have you used any of the following to help you function or perform better mentally?",train
+472,Mid Priced Wine,New Zealand,identical,1.0,3,False,What price ranges of wine have you purchased in the last three months?,train
+473,Mid Priced Wine,United Kingdom,substantive,0.919,11,False,What price ranges of wine have you bought in the last three months?,train
+475,Mobile Phone Services,Australia,identical,1.0,2,True,"In the past 12 months have you purchased or paid into a mobile phone plan? (Note: this includes annual, month-to-month or pay-as-you go plans)",train
+476,Mobile Phone Services,Australia,identical,1.0,2,True,"In the past 12 months have you purchased or paid into a mobile phone plan? (Note: this includes annual, month-to-month or pay-as-you go plans)",train
+477,Mobile Phone Services,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased or paid into a mobile phone plan? (Note: this includes annual, month-to-month or pay-as-you go plans)",train
+478,Mobile Phone Services,United States,identical,1.0,2,True,"In the past 12 months have you purchased or paid into a cellular phone plan? (Note: this includes annual, month-to-month or pay-as-you go plans)",train
+479,Money Transfer Services,New Zealand,identical,1.0,1,False,Have you transferred money to friends or family in the last 3 months?,train
+480,Money Transfer Services,United States,substantive,0.406,2,True,In the past 12 months have you used a money transfer service? (Note: by money transfer services we mean sending money electronically from another account or person),train
+482,Mortgages & Home Loans,Australia,identical,1.0,2,True,In the past 12 months have you paid into a home loan/mortgage?,train
+483,Mortgages & Home Loans,Australia,identical,1.0,2,True,In the past 12 months have you paid into a home loan/mortgage?,train
+484,Mortgages & Home Loans,Australia,identical,1.0,2,True,In the past 12 months have you paid into a home loan/mortgage?,train
+485,Mortgages & Home Loans,New Zealand,identical,1.0,2,True,In the past 12 months have you paid into a home loan/mortgage?,train
+486,Mortgages & Home Loans,United States,substantive,0.733,2,True,In the past 12 months have you obtained a home loan/mortgage or made a payment toward one?,train
+495,Natural Deodorant,Australia,identical,1.0,1,False,In the past 3 months have you bought a natural deodorant? (Note: by natural deodorant we mean made with all natural ingredients),train
+496,Natural Deodorant,United Kingdom,identical,1.0,1,False,In the past 3 months have you bought a natural deodorant? (Note: by natural deodorant we mean made with all natural ingredients),train
+497,Natural Health Supplements,Australia,identical,1.0,1,False,In the past 3 months have you purchased natural health supplements? (Note: by natural health supplements we mean supplements derived from nature rather than pharmaceuticals),train
+498,Natural Health Supplements,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased natural health supplements? (Note: by natural health supplements we mean supplements derived from nature rather than pharmaceuticals),train
+500,New Cars,Australia,identical,1.0,2,True,"In the past 3 years have you bought a brand new car? (Note: by brand new, we mean you are the first owner of that car)",train
+501,New Cars,Australia,identical,1.0,2,True,"In the past 3 years have you bought a brand new car? (Note: by brand new, we mean you are the first owner of that car)",train
+502,New Cars,New Zealand,identical,1.0,2,True,"In the past 3 years have you bought a brand new car? (Note: by brand new, we mean you are the first owner of that car)",train
+503,New Cars,United States,identical,1.0,2,True,"In the past 3 years have you bought a brand new car? (Note: by brand new, we mean you are the first owner of that car)",train
+505,New Utes/SUVs,Australia,identical,1.0,2,True,In the past 3 years have you purchased a brand new Ute or SUV? (Note: by brand new we mean you are the first owner of that car),train
+506,New Utes/SUVs,New Zealand,identical,1.0,2,True,In the past 3 years have you purchased a brand new Ute or SUV? (Note: by brand new we mean you are the first owner of that car),train
+508,News or Media Sources,Australia,identical,1.0,2,True,"In the past 12 months have you read, listened to or watched any media or news content? (Note: this could include podcasts, radio shows, online and print news articles, etc.)",train
+509,News or Media Sources,New Zealand,substantive,0.25,4,False,Have you done any of the following in the past month?,train
+511,Non-Dairy Milk,Australia,identical,1.0,1,False,"In the past 3 months have you purchased non-dairy milk? (Note: by non-dairy we mean plant-based milk, not from animals e.g. rice, oat, almond, etc.)",train
+512,Non-Dairy Milk,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased non-dairy milk? (Note: by non-dairy we mean plant-based milk, not from animals e.g. rice, oat, almond, etc.)",train
+513,Nutrition & Fitness Services,Australia,identical,1.0,2,True,"In the past 12 months have you used a nutrition and fitness app or service? (Note: by nutrition and fitness services, we typically mean apps and websites that track exercise or what you eat)",train
+514,Nutrition & Fitness Services,Canada,identical,1.0,2,True,"In the past 12 months have you used a nutrition and fitness app or service? (Note: by nutrition and fitness services, we typically mean apps and websites that track exercise or what you eat)",train
+515,Nutrition & Fitness Services,United Kingdom,identical,1.0,2,True,"In the past 12 months have you used a nutrition and fitness app or service? (Note: by nutrition and fitness services, we typically mean apps and websites that track exercise or what you eat)",train
+516,Nutrition & Fitness Services,United States,identical,1.0,2,True,"In the past 12 months have you used a nutrition and fitness app or service? (Note: by nutrition and fitness services, we typically mean apps and websites that track exercise or what you eat)",train
+519,Online Betting Services,Australia,identical,1.0,2,True,In the past 12 months have you used an online bookies/betting service? (Note: by bookie/betting service we mean a service that allows you to place bets on sports or racing either via a website or mobile app events),train
+520,Online Betting Services,United Kingdom,identical,1.0,2,True,In the past 12 months have you used an online bookies/betting service? (Note: by bookie/betting service we mean a service that allows you to place bets on sports or racing either via a website or mobile app),train
+521,Online Car Marketplace,Australia,identical,1.0,2,True,In the past 3 years have you bought or sold a car through an online marketplace?,train
+522,Online Car Marketplace,Canada,identical,1.0,2,True,In the past 3 years have you bought or sold a car through an online marketplace?,train
+523,Online Car Marketplace,United Kingdom,identical,1.0,2,True,In the past 3 years have you bought or sold a car through an online marketplace?,train
+524,Online Car Marketplace,United States,identical,1.0,2,True,In the past 3 years have you bought or sold a car through an online marketplace?,train
+527,Online Food Delivery,Australia,identical,1.0,2,True,"In the past 12 months, have you used an online food delivery app or service?",train
+528,Online Food Delivery,United Kingdom,identical,1.0,2,True,"In the past 12 months, have you used an online food delivery app or service?",train
+529,Online Food Delivery,United States,identical,1.0,2,True,"In the past 12 months, have you used an online food delivery app or service?",train
+530,Online Gambling,Australia,identical,1.0,2,True,"In the past 12 months have you gambled online? (Note: this can include sports betting, bingo, poker, etc. that can be played online)",train
+531,Online Gambling,United States,identical,1.0,2,True,"In the past 12 months have you gambled online? (Note: this can include sports betting, bingo, poker, etc. that can be played online)",train
+532,Online Grocery Delivery,Australia,identical,1.0,2,True,In the past 12 months have you paid for an online grocery delivery service? (Note: by this we mean groceries delivered to your home through an app or online platform),train
+533,Online Grocery Delivery,New Zealand,identical,1.0,2,True,In the past 12 months have you paid for an online grocery delivery service? (Note: by this we mean groceries delivered to your home through an app or online platform),train
+537,Online Market Places,Australia,identical,1.0,2,True,"In the past 12 months have you used an online store or online marketplace? (Note: This could be to purchase products, vouchers for activities or experiences, etc.)",train
+538,Online Market Places,New Zealand,substantive,0.57,10,False,Have you used an online store or online market place to purchase any of the following in the past 6 months?,train
+544,Online Retailer,Australia,identical,1.0,2,True,In the past 12 months have you purchased from an online retailer? (Note: by this we mean an online retailer that offers a wide variety of products from different brands across various categories),train
+545,Online Retailer,United Kingdom,identical,1.0,2,True,In the past 12 months have you purchased from an online retailer? (Note: by this we mean an online retailer that offers a wide variety of products from different brands across various categories),train
+546,Online Retailer,United States,identical,1.0,2,True,In the past 12 months have you purchased from an online retailer? (Note: by this we mean an online retailer that offers a wide variety of products from different brands across various categories),train
+549,Oral Health Care,Australia,identical,1.0,1,False,"In the past 3 months, have you purchased oral health products? (Note: by this we mean toothbrushes, toothpaste, floss etc.)",train
+550,Oral Health Care,United Kingdom,identical,1.0,1,False,"In the past 3 months, have you purchased oral health products? (Note: by this we mean toothbrushes, toothpaste, floss etc.)",train
+551,Outdoor Apparel,Australia,identical,1.0,2,True,"In the past 12 months have you purchased outdoor apparel? (Note: by outdoor apparel we mean clothing, accessories, and footwear made for the outdoors)",train
+552,Outdoor Apparel,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased outdoor apparel? (Note: by outdoor apparel we mean clothing, accessories, and footwear made for the outdoors)",train
+553,Outdoor Pursuits Apparel,Australia,identical,1.0,2,True,"In the past 12 months have you purchased outdoor pursuits apparel? (Note: by outdoor pursuits apparel we mean clothing, accessories, and footwear made for the outdoor activities such as hiking, climbing, and snow and water sports)",train
+554,Outdoor Pursuits Apparel,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased outdoor pursuits apparel? (Note: by this we mean apparel for outdoor activities such as hiking, climbing, etc.))",train
+555,Outdoor Pursuits Apparel,United States,identical,1.0,2,True,"In the past 12 months have you purchased outdoor pursuits apparel? (Note: by outdoor pursuits apparel we mean clothing, accessories, and footwear made for the outdoor activities such as hiking, climbing, and snow and water sports)",train
+557,Outdoor Pursuits Retailer,Australia,identical,1.0,2,True,"In the past 12 months have you purchased from an outdoor pursuits retailer? (Note: by outdoor pursuits retailer we mean a retailer that sells equipment and/or apparel for activities such as camping, hiking, snow sports, cycling, fishing, boating, etc.)",train
+558,Outdoor Pursuits Retailer,United States,identical,1.0,2,True,"In the past 12 months have you purchased from an outdoor pursuits retailer? (Note: by outdoor pursuits retailer we mean a retailer that sells equipment and/or apparel for activities such as camping, hiking, snow sports, cycling, fishing, boating, etc.)",train
+564,Packaged Snacks,Australia,identical,1.0,1,False,"In the past 3 months have you purchased sweet or savoury packaged snacks? (Note: this can include chips, crackers, biscuits, chocolate, etc.)",train
+565,Packaged Snacks,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased sweet or savoury packaged snacks? (Note: this can include chips, crackers, biscuits, chocolate, etc.)",train
+566,Pain Relief,Australia,identical,1.0,1,False,In the past 3 months have you purchased pain relief products?,train
+567,Pain Relief,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased pain relief products?,train
+572,Peanut or Nut Butter,Australia,identical,1.0,1,False,Which of the following best describes you?,train
+573,Peanut or Nut Butter,Australia,identical,1.0,1,False,Which of the following best describes you?,train
+574,Peanut or Nut Butter,New Zealand,substantive,0.738,1,False,Which best describes you?,train
+576,Period Products,Australia,identical,1.0,1,False,"In the past 3 months have you purchased period products? (Note: by period products we mean sanitary pads, tampons, menstrual cups/discs, period underwear, etc.)",train
+577,Period Products,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased period products? (Note: by period products we mean sanitary pads, tampons, menstrual cups/discs, period underwear, etc.)",train
+578,Period Products,United Kingdom,identical,1.0,1,False,"In the past 3 months have you purchased period products? (Note: by period products we mean sanitary towels, tampons, menstrual cups/discs, period underwear, etc.)",train
+579,Personal Banking,Australia,substantive,0.915,2,True,"In the past 12 months have you held or contributed to a personal bank account with a bank in Australia? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)",train
+580,Personal Banking,Australia,substantive,0.915,2,True,"In the past 12 months have you held or contributed to a personal bank account with a bank in Australia? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)",train
+581,Personal Banking,New Zealand,substantive,0.927,2,True,"In the past 12 months have you held or contributed to a personal bank account with a bank in the New Zealand? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)",train
+582,Personal Banking,United Kingdom,cosmetic,0.941,2,True,"In the past 12 months have you held or contributed to a personal bank account with a bank in the United Kingdom? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)",train
+583,Personal Banking,United States,identical,1.0,2,True,"In the past 12 months have you held or contributed to a personal bank account with a bank in the United States? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)",train
+584,Personal Banking,United States,identical,1.0,2,True,"In the past 12 months have you held or contributed to a personal bank account with a bank in the United States? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)",train
+585,Personal Banking,United States,identical,1.0,2,True,"In the past 12 months have you held or contributed to a personal bank account with a bank in the United States? (Note: this only includes bank accounts for personal use, and does not include accounts used for business purposes)",train
+586,Personal Care Products,Australia,identical,1.0,1,False,"In past 3 months have you purchased personal care products? (Note: this includes skincare, haircare, soap/body wash, deodorant etc.)",train
+587,Personal Care Products,United States,identical,1.0,1,False,"In past 3 months have you purchased personal care products? (Note: this includes skincare, haircare, soap/body wash, deodorant etc.)",train
+589,Personal Loans Service,Australia,identical,1.0,2,True,In the past 3 years have you used a personal loan service?,train
+590,Personal Loans Service,New Zealand,identical,1.0,2,True,In the past 3 years have you used a personal loan service?,train
+591,Personal Loans Service,New Zealand,identical,1.0,2,True,In the past 3 years have you used a personal loan service?,train
+592,Personal Loans Service,United States,identical,1.0,2,True,In the past 3 years have you used a personal loan service?,train
+593,Personalised Books,United Kingdom,identical,1.0,2,True,"In the past 12 months have you purchased a personalised book? (Note: by personalised book we mean a book that has been customised to have specific names, characteristics or other features included in the storyline for both kids and adults)",train
+594,Personalised Books,United States,identical,1.0,2,True,"In the past 12 months have you purchased a personalized book? (Note: by personalized book we mean a book that has been customized to have specific names, characteristics or other features included in the storyline for both kids and adults)",train
+598,Pest Control Products,Australia,identical,1.0,1,False,"In the past 3 months have you purchased pest control products? (Note: this includes sprays, traps, bombs, etc.)",train
+599,Pest Control Products,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased pest control products? (Note: this includes sprays, traps, bombs, etc.)",train
+600,Pest Control Products,United States,identical,1.0,1,False,"In the past 3 months have you purchased pest control products? (Note: this includes sprays, traps, bombs, etc.)",train
+601,Pet Care,Australia,identical,1.0,1,False,"In the past 12 months have you purchased pet care products (incl. parasite treatments, supplements, grooming, accessories, etc. for a cat or dog)?",train
+602,Pet Care,New Zealand,identical,1.0,1,False,"In the past 12 months have you purchased pet care products (incl. parasite treatments, supplements, grooming, accessories, etc. for a cat or dog)?",train
+603,Pet Care,United States,identical,1.0,1,False,"In the past 12 months have you purchased pet care products (incl. parasite treatments, supplements, grooming, accessories, etc. for a cat or dog)?",train
+604,Pet Care Retailer,Australia,identical,1.0,2,True,"In the past 12 months have you purchased from a pet product retailer? (Note: by pet product retailer we mean retailers that sell items such as pet food, pet care products, etc.)",train
+605,Pet Care Retailer,New Zealand,identical,1.0,2,True,"In the past 12 months have you purchased from a pet product retailer? (Note: by pet product retailer we mean retailers that sell items such as pet food, pet care products, etc.)",train
+607,Pet Food,Australia,identical,1.0,1,False,"In the past 3 months have you purchased pet food? (Note: This includes both dry, wet pet food and treats, for both cats and dogs)",train
+608,Pet Food,New Zealand,substantive,0.457,6,False,Have you purchased any of the following in the past month?,train
+609,Pet Food,United States,identical,1.0,1,False,"In the past 3 months have you purchased pet food? (Note: This includes both dry, wet pet food and treats, for both cats and dogs)",train
+610,Pet Food,United States,identical,1.0,1,False,"In the past 3 months have you purchased pet food? (Note: This includes both dry, wet pet food and treats, for both cats and dogs)",train
+612,Pharmacy/Chemist Retailers,Australia,identical,1.0,1,False,"In the past 12 months have you purchased from a pharmacy/chemist retailer? (Note: this can include over-the-counter medication, personal care items, etc.)",train
+613,Pharmacy/Chemist Retailers,New Zealand,identical,1.0,1,False,"In the past 12 months have you purchased from a pharmacy/chemist retailer? (Note: this can include over-the-counter medication, personal care items, etc.)",train
+616,Pop Music Artists,Australia,identical,1.0,1,False,"In the past 12 months have you bought or streamed pop music? (Note: this could be CD's, vinyls, digital downloads or online streaming and by pop music we mean large scale solo artists or bands)",train
+617,Pop Music Artists,United Kingdom,identical,1.0,1,False,"In the past 12 months have you bought or streamed pop music? (Note: this could be CD's, vinyls, digital downloads or online streaming and by pop music we mean large scale solo artists or bands)",train
+618,Pop Music Artists,United States,identical,1.0,1,False,"In the past 12 months have you bought or streamed pop music? (Note: this could be CD's, vinyls, digital downloads or online streaming and by pop music we mean large scale solo artists or bands)",train
+621,Pre-mixed alcoholic drinks/RTDs,Australia,identical,1.0,1,False,In the past 3 months have you purchased pre-mixed alcoholic drinks/RTDs?,train
+622,Pre-mixed alcoholic drinks/RTDs,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased pre-mixed alcoholic drinks/RTDs?,train
+623,Pre-mixed alcoholic drinks/RTDs,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased pre-mixed alcoholic drinks/RTDs?,train
+625,Premium Breakfast Cereals,Australia,identical,1.0,1,False,"In the past 3 months have you purchased a premium breakfast cereal? (Note: by premium breakfast cereal we mean high-quality, artisanal or gourmet cereal products that may have a health-conscious focus)",train
+626,Premium Breakfast Cereals,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased a premium breakfast cereal? (Note: by premium breakfast cereal we mean high-quality, artisanal or gourmet cereal products that may have a health-conscious focus)",train
+628,Premium Cookware,Australia,identical,1.0,2,True,"In the past 3 years have you purchased premium cookware? (Note: by premium cookware we mean superior quality, design, performance, and longevity, made from premium materials such as copper or cast iron etc.)",train
+629,Premium Cookware,United Kingdom,identical,1.0,2,True,"In the past 3 years have you purchased premium cookware? (Note: by premium cookware we mean superior quality, design, performance, and longevity, made from premium materials such as copper or cast iron etc.)",train
+630,Premium Cookware,United States,identical,1.0,2,True,"In the past 3 years have you purchased premium cookware? (Note: by premium cookware we mean superior quality, design, performance, and longevity, made from premium materials such as copper or cast iron etc.)",train
+631,Premium Dog Food,Australia,identical,1.0,1,False,In the past 3 months have you purchased premium dog food? (Note: by premium we mean dog food with higher quality ingredients and whole meats typically sold at specialist pet food stores and approximately priced at AU$10+ per kg),train
+632,Premium Dog Food,United States,identical,1.0,1,False,In the past 3 months have you purchased premium dog food? (Note: by premium we mean dog food with higher quality ingredients and whole meats typically sold at specialist pet food stores and approximately priced at USD$10+ per lb),train
+633,Premium Dog Food,United States,identical,1.0,1,False,In the past 3 months have you purchased premium dog food? (Note: by premium we mean dog food with higher quality ingredients and whole meats typically sold at specialist pet food stores and approximately priced at USD$10+ per lb),train
+634,Premium Dog Food,United States,identical,1.0,1,False,In the past 3 months have you purchased premium dog food? (Note: by premium we mean dog food with higher quality ingredients and whole meats typically sold at specialist pet food stores and approximately priced at USD$10+ per lb),train
+639,Premium Men's Clothing (Male Only),Australia,identical,1.0,2,True,"In the past 2 years, have you purchased premium men’s clothing? (Note: by premium we mean men’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually AUD$120+ per item)",train
+640,Premium Men's Clothing (Male Only),New Zealand,identical,1.0,2,True,"In the past 2 years have you purchased premium men’s clothing? (Note: by premium we mean high quality fabrics, this does not include mass production brands)",train
+641,Premium Men's Underwear,Canada,identical,1.0,2,True,In the past 12 months have you purchased premium men's underwear? (Note: by premium underwear we mean underwear priced $20 CAD or above for a single pair),train
+642,Premium Men's Underwear,United States,identical,1.0,2,True,In the past 12 months have you purchased premium men's underwear? (Note: by premium underwear we mean underwear priced $15 USD or above for a single pair),train
+648,Premium Wine,Australia,identical,1.0,1,False,In the past 3 months have you purchased premium wine? (Note: by premium we mean wine of higher quality that is usually AUD$20+ per bottle),train
+649,Premium Wine,United States,identical,1.0,1,False,In the past 3 months have you purchased premium wine? (Note: by premium we mean wine of higher quality that is usually USD$15+ per bottle),train
+651,Premium haircare (Female Only),Australia,identical,1.0,1,False,"In the past 3 months have you purchased premium haircare products? (Note: this includes shampoo, conditioner, treatments, dye, stylers, hairspray and dry shampoo, these products are typically $40AUD+ and not found at a supermarket)",train
+652,Premium haircare (Female Only),United States,identical,1.0,1,False,"In the past 3 months have you purchased premium haircare products? (Note: This includes shampoo, conditioner, treatments, dye, stylers, hairspray and dry shampoo, these products are typically $25USD+ and not found at a grocery store)",train
+653,Premium haircare (Female Only),United States,identical,1.0,1,False,"In the past 3 months have you purchased premium haircare products? (Note: This includes shampoo, conditioner, treatments, dye, stylers, hairspray and dry shampoo, these products are typically $25USD+ and not found at a grocery store)",train
+657,Protein Bars,Canada,identical,1.0,1,False,In the past 3 months have you purchased a protein bar?,train
+658,Protein Bars,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased a protein bar?,train
+659,Protein Bars,United States,identical,1.0,1,False,In the past 3 months have you purchased a protein bar?,train
+660,RV Rentals,Canada,identical,1.0,2,True,In the past 12 months have you rented an RV? (Note: by this we mean recreational motor vehicles or trailers that include living spaces designed for accommodation),train
+661,RV Rentals,United States,identical,1.0,2,True,In the past 12 months have you rented an RV? (Note: by this we mean recreational motor vehicles or trailers that include living spaces designed for accommodation),train
+665,Real Estate Service,Australia,identical,1.0,8,False,Please select any of the following that apply,train
+666,Real Estate Service,Australia,identical,1.0,8,False,Please select any of the following that apply,train
+667,Real Estate Service,New Zealand,substantive,0.199,2,True,"In the past 2 years have you bought, sold, rented a property, or visited a property listing website?",train
+668,Real Estate Service,United States,substantive,0.199,2,True,"In the past 2 years have you bought, sold, rented a property, or visited a property listing website?",train
+669,Recruitment,Australia,identical,1.0,2,True,In the past 3 years have you applied for or posted a job with a recruitment company?,train
+670,Recruitment,New Zealand,identical,1.0,2,True,In the past 3 years have you applied for or posted a job with a recruitment company?,train
+675,Reusable Bottles,Australia,identical,1.0,2,True,In the past 12 months have you purchased a reusable bottle?,train
+676,Reusable Bottles,New Zealand,identical,1.0,2,True,In the past 12 months have you purchased a reusable bottle?,train
+677,Reusable Drinkware,Canada,identical,1.0,2,True,"In the past 12 months have you purchased reusable drinkware? (Note: this includes bottles, mugs, cups, etc.)",train
+678,Reusable Drinkware,United States,identical,1.0,2,True,"In the past 12 months have you purchased reusable drinkware? (Note: this includes bottles, mugs, cups, etc.)",train
+683,Rugs,Australia,identical,1.0,2,True,In the past 2 years have you purchased a rug?,train
+684,Rugs,United States,identical,1.0,2,True,In the past 2 years have you purchased a rug?,train
+688,"Sandals, flip-flops & open-toed footwear",Australia,identical,1.0,2,True,"In the past 12 months have you purchased sandals, flip-flops or other open-toed footwear?",train
+689,"Sandals, flip-flops & open-toed footwear",United States,identical,1.0,2,True,"In the past 12 months have you purchased sandals, flip-flops or other open-toed footwear?",train
+692,Self Tan (Female Only),Australia,identical,1.0,2,True,In the past 12 months have you purchased self-tanning products? (Note: this also includes tinted moisturisers or similar),train
+693,Self Tan (Female Only),Australia,identical,1.0,2,True,In the past 12 months have you purchased self-tanning products? (Note: this also includes tinted moisturisers or similar),train
+694,Self Tan (Female Only),United Kingdom,identical,1.0,2,True,In the past 12 months have you purchased self-tanning products? (Note: this also includes tinted moisturisers or similar),train
+695,Self Tan (Female Only),United States,identical,1.0,2,True,In the past 12 months have you purchased self-tanning products? (Note: this also includes tinted moisturisers or similar),train
+702,Skincare (Female Only),Australia,identical,1.0,1,False,"In the past 3 months have you purchased skincare? (Note: by skincare we mean moisturisers, exfoliants, cleansers, anti-aging etc.)",train
+703,Skincare (Female Only),Australia,identical,1.0,1,False,"In the past 3 months have you purchased skincare? (Note: by skincare we mean moisturisers, exfoliants, cleansers, anti-aging etc.)",train
+704,Skincare (Female Only),Australia,identical,1.0,1,False,"In the past 3 months have you purchased skincare? (Note: by skincare we mean moisturisers, exfoliants, cleansers, anti-aging etc.)",train
+705,Skincare (Female Only),Australia,identical,1.0,1,False,"In the past 3 months have you purchased skincare? (Note: by skincare we mean moisturisers, exfoliants, cleansers, anti-aging etc.)",train
+706,Skincare (Female Only),New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased skincare? (Note: by skincare we mean moisturisers, exfoliants, cleansers, anti-aging, serums etc.)",train
+707,Skincare (Female Only),United Kingdom,identical,1.0,1,False,"In the past 3 months have you purchased skincare? (Note: by skincare we mean moisturisers, exfoliants, cleansers, anti-aging etc.)",train
+708,Skincare (Female Only),United States,identical,1.0,1,False,"In the past 3 months have you purchased skincare? (Note: by skincare we mean moisturisers, exfoliants, cleansers, anti-aging etc.)",train
+712,Social Media Platforms,Australia,identical,1.0,1,False,In the past 12 months have you used a social media platform?,train
+713,Social Media Platforms,United Kingdom,identical,1.0,1,False,In the past 12 months have you used a social media platform?,train
+714,Social Media Platforms,United States,identical,1.0,1,False,In the past 12 months have you used a social media platform?,train
+715,Socks,United Kingdom,identical,1.0,2,True,In the past 12 months have you purchased socks?,train
+716,Socks,United States,identical,1.0,2,True,In the past 12 months have you purchased socks?,train
+717,Soft drinks,Australia,identical,1.0,1,False,"In the past 3 months, have you purchased a soft drink?",train
+718,Soft drinks,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased a soft drink?,train
+719,Soft drinks,United States,substantive,0.896,1,False,"In the past 3 months, have you purchased soda?",train
+728,Sports Merchandise,Australia,identical,1.0,2,True,"In the past 12 months have you purchased any sports merchandise? (Note: this includes sports tops, sweatshirts, accessories, caps, beanies, etc.)",train
+729,Sports Merchandise,United States,identical,1.0,2,True,"In the past 12 months have you purchased any sports merchandise? (Note: this includes sports tops, sweatshirts, accessories, caps, beanies, etc.)",train
+733,Sports beverages and powders,Australia,identical,1.0,1,False,In the past 3 months have you purchased sports beverages and powders? (Note: this includes electrolytes and other recovery products),train
+734,Sports beverages and powders,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased sports beverages and powders? (Note: this includes electrolytes and other recovery products),train
+735,Sports beverages and powders,United States,identical,1.0,1,False,In the past 3 months have you purchased sports beverages and powders? (Note: this includes electrolytes and other recovery products),train
+736,Sportswear,Australia,identical,1.0,2,True,"In the past 12 months have you purchased sportswear? (Note: by sportswear we mean clothing designed for sport or physical activities such as running, training, basketball, football, etc.)",train
+737,Sportswear,New Zealand,substantive,0.313,4,False,Please let us know if you have purchased any of the following in the past 12 months:,train
+738,Sportswear,New Zealand,substantive,0.313,4,False,Please let us know if you have purchased any of the following in the past 12 months:,train
+739,Sportswear,United States,identical,1.0,2,True,"In the past 12 months have you purchased sportswear? (Note: by sportswear we mean clothing designed for sport or physical activities such as running, training, basketball, football, etc.)",train
+741,Streaming Services,Australia,identical,1.0,2,True,In the past 12 months have you subscribed to or paid for an online streaming service? (Note: by this we mean an online streaming service you purchase for watching entertainment),train
+742,Streaming Services,New Zealand,substantive,0.225,3,False,Which of the following statements apply to your consumption of entertainment?,train
+743,Streaming Services,United Kingdom,identical,1.0,2,True,In the past 12 months have you subscribed to or paid for an online streaming service? (Note: by this we mean an online streaming service you purchase for watching entertainment),train
+744,Streaming Services,United States,identical,1.0,2,True,In the past 12 months have you subscribed to or paid for an online streaming service? (Note: by this we mean an online streaming service you purchase for watching entertainment),train
+745,Streetwear,Australia,identical,1.0,2,True,"In the past 12 months have you purchased streetwear? (Note: this includes footwear, apparel and accessories)",train
+746,Streetwear,United States,identical,1.0,2,True,"In the past 12 months have you purchased streetwear? (Note: this includes footwear, apparel and accessories)",train
+748,Sugar confectionery,Australia,identical,1.0,1,False,"In the past 3 months have you purchased sugar confectionary/lollies? (Note: By this we typically mean a bag of single piece sugar based products, hard candy, gummy lollies, pastilles and liquorice)",train
+749,Sugar confectionery,New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased sugar confectionary/lollies? (Note: By this we typically mean a bag of single piece sugar based products, hard candy, gummy lollies, pastilles and liquorice)",train
+750,Sugar confectionery,United States,identical,1.0,1,False,"In the past 3 months have you purchased sugar confectionary/candy? (Note: By this we typically mean a bag of single piece sugar based products, hard candy, gummy candy, pastilles and liquorice)",train
+751,Suncare,Australia,identical,1.0,1,False,"In the past 12 months have you purchased suncare products? (Note: by suncare we mean sunscreen, sun-tan lotion, and other sun protection products, including aftersun)",train
+752,Suncare,Australia,identical,1.0,1,False,"In the past 12 months have you purchased suncare products? (Note: by suncare we mean sunscreen, sun-tan lotion, and other sun protection products, including aftersun)",train
+753,Suncare,United Kingdom,identical,1.0,1,False,"In the past 12 months have you purchased suncare products? (Note: by suncare we mean sunscreen, sun-tan lotion, and other sun protection products, including aftersun)",train
+754,Suncare,United States,identical,1.0,1,False,"In the past 12 months have you purchased suncare products? (Note: by suncare we mean sunscreen, sun-tan lotion, and other sun protection products, including aftersun or skincare products with SPF)",train
+758,Supermarkets,New Zealand,identical,1.0,1,False,In the past 3 months have you made a purchase from a supermarket?,train
+759,Supermarkets,United Kingdom,identical,1.0,1,False,In the past 3 months have you made a purchase from a supermarket?,train
+760,Supermarkets,United States,substantive,0.862,1,False,In the past 3 months have you made a purchase from a grocery store?,train
+780,"Underwear, socks, and basics",Australia,identical,1.0,2,True,"In the past 12 months have you purchased socks, underwear or other clothing basics? (Note: by other clothing basics we mean t-shirts, vests, and similar items)",train
+781,"Underwear, socks, and basics",United States,parameter,0.981,2,True,"In the past 6 months have you purchased socks, underwear or other clothing basics? (Note: by other clothing basics we mean t-shirts, vests, and similar items)",train
+785,Virtual Assistants,Australia,identical,1.0,2,True,In the past 12 months have you used a virtual/AI assistant? (Note: by this we mean automated programs that can help with tasks and answer questions using spoken or typed commands etc),train
+786,Virtual Assistants,United States,identical,1.0,2,True,In the past 12 months have you used a virtual/AI assistant? (Note: by this we mean automated programs that can help with tasks and answer questions using spoken or typed commands etc),train
+789,Vitamins and Dietary Supplements,Australia,identical,1.0,1,False,In the past 3 months have you purchased vitamins or supplements?,train
+790,Vitamins and Dietary Supplements,Australia,identical,1.0,1,False,In the past 3 months have you purchased vitamins or supplements?,train
+791,Vitamins and Dietary Supplements,Australia,identical,1.0,1,False,In the past 3 months have you purchased vitamins or supplements?,train
+792,Vitamins and Dietary Supplements,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased vitamins or supplements?,train
+793,Vitamins and Dietary Supplements,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased vitamins or supplements?,train
+794,Vitamins and Dietary Supplements,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased vitamins or supplements?,train
+795,Vitamins and Dietary Supplements,United States,identical,1.0,1,False,In the past 3 months have you purchased vitamins or supplements?,train
+796,Vitamins and Dietary Supplements,United States,identical,1.0,1,False,In the past 3 months have you purchased vitamins or supplements?,train
+803,Wealth Management,Australia,identical,1.0,5,False,Do you have any money currently invested in any of the following?,train
+804,Wealth Management,New Zealand,substantive,1.0,5,False,Do you have any money currently invested in any of the following?,train
+806,Weight-loss,Australia,identical,1.0,2,True,In the past 12 months have you purchased weight-management products or services? (Note: by weight management we mean products and services to help you typically lose unwanted body weight),train
+807,Weight-loss,New Zealand,identical,1.0,2,True,In the past 12 months have you purchased weight-management products or services? (Note: by weight management we mean products and services to help you typically lose unwanted body weight),train
+808,Weight-loss (Both Genders),Australia,identical,1.0,2,True,In the past 12 months have you purchased weight-management products or services? (Note: by weight management we mean products and services to help you typically lose unwanted body weight),train
+809,Weight-loss (Both Genders),United Kingdom,identical,1.0,2,True,In the past 12 months have you purchased weight-management products or services? (Note: by weight management we mean products and services to help you typically lose unwanted body weight),train
+812,Whisky/Bourbon,New Zealand,substantive,0.677,1,False,In the past 3 months have you consumed any of the following spirits?,train
+813,Whisky/Bourbon,New Zealand,substantive,0.677,1,False,In the past 3 months have you consumed any of the following spirits?,train
+814,Whisky/Bourbon,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased whisky or bourbon?,train
+815,Whisky/Bourbon,United States,identical,1.0,1,False,In the past 3 months have you purchased whisky or bourbon?,train
+816,Whisky/Bourbon,United States,identical,1.0,1,False,In the past 3 months have you purchased whisky or bourbon?,train
+817,Wine,Australia,identical,1.0,1,False,In the past 3 months have you purchased wine?,train
+818,Wine,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased wine?,train
+819,Wine,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased wine?,train
+820,Wine,United States,identical,1.0,1,False,In the past 3 months have you purchased wine?,train
+821,Wine,United States,identical,1.0,1,False,In the past 3 months have you purchased wine?,train
+828,Yoghurt,Australia,identical,1.0,1,False,In the past 3 months have you purchased yoghurt? (Note: this includes dairy and non-dairy alternatives),train
+829,Yoghurt,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased yoghurt? (Note: this includes dairy and non-dairy alternatives),train
+830,Yoghurt,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased yoghurt? (Note: this includes dairy and non-dairy alternatives),train
+831,Yoghurt,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased yoghurt? (Note: this includes dairy and non-dairy alternatives),train
+832,Yoghurt,United States,identical,1.0,1,False,In the past 3 months have you purchased yogurt? (Note: this includes dairy and non-dairy alternatives),train
+P003,Alcohol Free Drinks,Australia,identical,1.0,2,True,In the past 3 months have you purchased a non-alcoholic spirit or pre-mixed drink? (Note: by non-alcoholic spirit we mean a beverage simulating the taste of an alcoholic spirit or pre-mixed cocktail containing a simulated spirit but with no alcoholic content),pred
+P004,Alcohol Free Drinks,New Zealand,substantive,0.318,2,False,"Thinking about situations where alcohol is normally consumed, have you done any of the following in the last three months?",pred
+P005,Alcohol Free Drinks,United States,substantive,1.0,1,False,In the past 3 months have you purchased a non-alcoholic spirit or pre-mixed drink? (Note: by non-alcoholic spirit we mean a beverage simulating the taste of an alcoholic spirit or pre-mixed cocktail containing a simulated spirit but with no alcoholic content),pred
+P006,Alcohol Free Spirits,United Kingdom,identical,1.0,2,True,In the past 3 months have you purchased non-alcoholic spirits?,pred
+P007,Alcohol Free Spirits,United States,identical,1.0,2,True,In the past 3 months have you purchased non-alcoholic spirits?,pred
+P008,Baby Feeding,Australia,identical,1.0,2,True,"In the past 3 years have you purchased baby feeding products or accessories? (Note: by baby feeding products we typically mean baby feeding bottles, teats and other baby feeding accessories)",pred
+P009,Baby Feeding,United Kingdom,identical,1.0,2,True,"In the past 3 years have you purchased baby feeding products or accessories? (Note: by baby feeding products we typically mean baby feeding bottles, teats and other baby feeding accessories)",pred
+P010,Baby Feeding,United States,identical,1.0,2,True,"In the past 3 years have you purchased baby feeding products or accessories? (Note: by baby feeding products we typically mean baby feeding bottles, teats and other baby feeding accessories)",pred
+P012,Bread,New Zealand,identical,1.0,1,False,"In the past 3 months, have you purchased a loaf of bread?",pred
+P013,Bread,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased a loaf of bread?,pred
+P016,Chips,Australia,identical,1.0,1,False,In the past 3 months have you purchased chips?,pred
+P017,Chips,United Kingdom,substantive,0.911,1,False,In the past 3 months have you purchased a bag of crisps?,pred
+P018,Chips,United States,identical,1.0,1,False,In the past 3 months have you purchased chips?,pred
+P023,Cryptocurrency Trading,United Kingdom,identical,1.0,2,True,"In the past 12 months have you purchased, traded, or do you currently own cryptocurrency?",pred
+P024,Cryptocurrency Trading,United States,identical,1.0,2,True,"In the past 12 months have you purchased, traded, or do you currently own cryptocurrency?",pred
+P026,Deli / Pre-packaged meat,Australia,substantive,0.152,1,False,"In the past 3 months have you purchased any deli or pre-packaged meat products? (Note: this includes sliced meats, bacon, sausages, etc.)",pred
+P027,Deli / Pre-packaged meat,New Zealand,identical,1.0,4,False,Do you do some or all of your household's grocery shopping and have bought any of the following from a supermarket in the last month?,pred
+P028,Deli / Pre-packaged meat,New Zealand,identical,1.0,4,False,Do you do some or all of your household's grocery shopping and have bought any of the following from a supermarket in the last month?,pred
+P032,Fresh Coffee,Australia,identical,1.0,2,False,In the past month have you purchased...,pred
+P033,Fresh Coffee,New Zealand,identical,1.0,2,False,In the past month have you purchased...,pred
+P034,Fresh Coffee,United Kingdom,identical,1.0,2,False,In the past month have you purchased...,pred
+P038,Household Cleaners & Personal Care,Australia,identical,1.0,6,False,In the past 3 months have you purchased,pred
+P039,Household Cleaners & Personal Care,New Zealand,identical,1.0,6,False,In the past 3 months have you purchased,pred
+P040,Household Cleaners (Indoor & Outdoor),New Zealand,identical,1.0,1,False,"In the past 3 months have you purchased household or outdoor cleaning products? (Note: this includes cleaning products for your kitchen, bathroom, house exterior, etc.)",pred
+P041,Household Cleaners (Indoor & Outdoor),United States,identical,1.0,1,False,"In the past 3 months have you purchased household or outdoor cleaning products? (Note: this includes cleaning products for your kitchen, bathroom, house exterior, etc.)",pred
+P042,Household Cleaners (Indoor),Australia,identical,1.0,1,False,In the past 3 months have you purchased household cleaners?,pred
+P043,Household Cleaners (Indoor),Australia,identical,1.0,1,False,In the past 3 months have you purchased household cleaners?,pred
+P044,Household Cleaners (Indoor),Australia,identical,1.0,1,False,In the past 3 months have you purchased household cleaners?,pred
+P045,Household Cleaners (Indoor),New Zealand,identical,1.0,1,False,In the past 3 months have you purchased household cleaners?,pred
+P046,Household Cleaners (Indoor),United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased household cleaners?,pred
+P047,Infant Formula/Toddler Milk,Australia,identical,1.0,2,True,In the past 2 years have you purchased infant milk formula or toddler milk?,pred
+P048,Infant Formula/Toddler Milk,New Zealand,substantive,0.25,5,False,Please select which of the following statements applies to you ...,pred
+P049,Infant Formula/Toddler Milk,United States,identical,1.0,2,True,In the past 2 years have you purchased infant milk formula or toddler milk?,pred
+P050,Investment Apps/Websites,New Zealand,identical,1.0,2,True,In the past 12 months have you used an investment website or app? (Note: this means managing/growing financial portfolios through investing/trading on an online website or app),pred
+P051,Investment Apps/Websites,United States,identical,1.0,2,True,In the past 12 months have you used an investment website or app? (Note: this means managing/growing financial portfolios through investing/trading on an online website or app),pred
+P056,"Mattresses, beds, and pillows",Australia,identical,1.0,2,True,"In the past 2 years have you purchased bedding items (e.g. mattresses, beds, and pillows)?",pred
+P057,"Mattresses, beds, and pillows",Australia,identical,1.0,2,True,"In the past 2 years have you purchased bedding items (e.g. mattresses, beds, and pillows)?",pred
+P058,"Mattresses, beds, and pillows",New Zealand,identical,1.0,2,True,"In the past 2 years have you purchased bedding items (e.g. mattresses, beds, and pillows)?",pred
+P059,"Mattresses, beds, and pillows",United States,identical,1.0,2,True,"In the past 2 years have you purchased bedding items (e.g. mattresses, beds, and pillows)?",pred
+P060,Medicinal cannabis,Australia,identical,1.0,2,True,In the past 12 months have you purchased medicinal cannabis products?,pred
+P061,Medicinal cannabis,New Zealand,identical,1.0,2,True,In the past 12 months have you purchased medicinal cannabis products?,pred
+P062,Men's Clothing (Male Only),Australia,identical,1.0,2,True,In the past 6 months have you purchased mens clothing?,pred
+P063,Men's Clothing (Male Only),New Zealand,identical,1.0,2,True,In the past 6 months have you purchased mens clothing?,pred
+P065,Nappies & wipes,Australia,identical,1.0,1,False,In the past 3 months have you purchased nappies/nappy pants/baby wipes?,pred
+P066,Nappies & wipes,Canada,substantive,0.923,1,False,In the past 3 months have you purchased diapers/training pants/baby wipes?,pred
+P067,Nappies & wipes,New Zealand,identical,1.0,1,False,In the past 3 months have you purchased nappies/nappy pants/baby wipes?,pred
+P068,Nappies & wipes,United Kingdom,identical,1.0,1,False,In the past 3 months have you purchased nappies/nappy pants/baby wipes?,pred
+P069,Nappies & wipes,United States,substantive,0.923,1,False,In the past 3 months have you purchased diapers/training pants/baby wipes?,pred
+P070,Online University Courses,New Zealand,identical,1.0,2,True,"In the past 3 years, have you enrolled or completed an online university course?",pred
+P071,Online University Courses,United States,substantive,0.902,2,True,"In the past 3 years, have you enrolled or completed an online college course?",pred
+P077,Premium Skincare (Female only),Australia,identical,1.0,1,False,"In the past 12 months have you purchased premium skincare? (Note: by premium skincare we mean products (excluding makeup) that are typical sold at a department store, boutique, or skincare specialist store, usually AUD$50+ per item)",pred
+P078,Premium Skincare (Female only),Canada,cosmetic,0.988,1,False,"In the past 12 months, have you purchased premium skincare? (Note: by premium skincare we mean products (excluding makeup) that are typically sold at a department store, boutique, or skincare specialist store, usually CAD$50+ per item)",pred
+P079,Premium Skincare (Female only),United Kingdom,parameter,0.978,1,False,"In the past 12 months have you purchased premium skincare? (Note: by premium skincare we mean products (excluding makeup) that are typical sold at a department store, boutique, or skincare specialist store, usually £30+ per item)",pred
+P080,Premium Skincare (Female only),United States,parameter,0.994,1,False,"In the past 12 months have you purchased premium skincare? (Note: by premium skincare we mean products (excluding makeup) that are typical sold at a department store, boutique, or skincare specialist store, usually USD$50+ per item)",pred
+P081,Premium Women's Clothing (Female only),Australia,identical,1.0,2,True,"In the past 2 years, have you purchased premium women’s clothing? (Note: by premium we mean women’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually AUD$120+ per item)",pred
+P082,Premium Women's Clothing (Female only),Australia,identical,1.0,2,True,"In the past 2 years, have you purchased premium women’s clothing? (Note: by premium we mean women’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually AUD$120+ per item)",pred
+P083,Premium Women's Clothing (Female only),Australia,identical,1.0,2,True,"In the past 2 years, have you purchased premium women’s clothing? (Note: by premium we mean women’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually AUD$120+ per item)",pred
+P084,Premium Women's Clothing (Female only),Australia,identical,1.0,2,True,"In the past 2 years, have you purchased premium women’s clothing? (Note: by premium we mean women’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually AUD$120+ per item)",pred
+P085,Premium Women's Clothing (Female only),United States,identical,1.0,2,True,"In the past 2 years, have you purchased premium women’s clothing? (Note: by premium we mean women’s clothing made with high-quality fabrics that is often more expensive than mass-produced brands, usually USD$120+ per item)",pred
+P091,Secondhand Car Retailers,New Zealand,identical,1.0,2,True,In the past 12 months have you sold or bought a used car?,pred
+P092,Secondhand Car Retailers,United Kingdom,identical,1.0,2,True,In the past 12 months have you sold or bought a used car?,pred
+P098,Ticket Platforms,Australia,identical,1.0,2,True,"In the past 12 months have you purchased tickets through a ticket platform? (Note: this could be for theatre, museums, sightseeing activities, sports games, etc.)",pred
+P099,Ticket Platforms,United Kingdom,identical,1.0,2,True,"In the past 12 months have you purchased tickets through a ticket platform? (Note: this could be for theatre, museums, sightseeing activities, sports games, etc.)",pred
+P100,Ticket Platforms,United Kingdom,identical,1.0,2,True,"In the past 12 months have you purchased tickets through a ticket platform? (Note: this could be for theatre, museums, sightseeing activities, sports games, etc.)",pred
+P101,Umbrellas,Australia,identical,1.0,2,True,In the past 3 years have you purchased an umbrella?,pred
+P102,Umbrellas,New Zealand,identical,1.0,2,True,In the past 3 years have you purchased an umbrella?,pred
+P103,Umbrellas,United Kingdom,identical,1.0,2,True,In the past 3 years have you purchased an umbrella?,pred
+P104,Utility Vehicle Accessories,Australia,identical,1.0,2,True,"In the past 3 years have you purchased accessories for a ute or four-wheel drive vehicle? (Note: this can include canopies, ute lids, roof racks, cross bars, side rails, etc.)",pred
+P105,Utility Vehicle Accessories,New Zealand,identical,1.0,2,True,"In the past 3 years have you purchased accessories for a ute or four-wheel drive vehicle? (Note: this can include canopies, ute lids, roof racks, cross bars, side rails, etc.)",pred
+P107,White Spirits,Australia,identical,1.0,4,False,"In the past 3 months have you purchased any of the following spirits? (Note: This could be in a drink at a bar or restaurant, or bottle at home)",pred
+P108,White Spirits,United Kingdom,substantive,0.826,1,False,"In the past 3 months have you purchased white spirits? (Note: this includes tequila, gin, vodka, etc)",pred
+P109,‘Better for you’ soft drinks,Australia,identical,1.0,1,False,"In the past 3 months, have you purchased a ‘better for you’ soft drink? (Note: by ‘better for you’ we mean soft drinks typically low in sugar, carbs or with natural flavours etc.)",pred
+P110,‘Better for you’ soft drinks,United States,cosmetic,0.938,1,False,"In the past 3 months, have you purchased a ‘better for you’ soda? (Note: by ‘better for you’ we mean sodas free from artificial sweeteners or artificial ingredients and low in sugar and calories)",pred

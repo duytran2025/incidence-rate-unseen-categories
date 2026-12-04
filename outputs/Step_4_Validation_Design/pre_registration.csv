@@ -1,0 +1,14 @@
+item,value,note
+created_at,2026-12-03 17:17:11,Written before any model was evaluated in this script
+training_rows,833,Data fingerprint
+training_categories,524,Data fingerprint
+seed,42,Folds are reproducible
+primary_scheme,"5 x 5-fold, grouped by category","Mirrors the prediction set, which has no category seen in training"
+H1_expected_mae_low,0.08,"Final model, grouped-CV MAE, lower end (probability scale)"
+H1_expected_mae_high,0.1,"Final model, grouped-CV MAE, upper end (probability scale)"
+H2_naive_baseline_mae,0.17,Predicting the global mean should score about this (+/- 0.02)
+H3_sibling_effect,error is larger for categories with no close name-neighbour,Tested using nn_top1_similarity terciles
+H4_leakage_demo,random row split gives a LOWER error than grouped split,Shows why grouping is needed
+H5_noise_floor,no honest model beats the noise floor,Mean floor MAE = 0.0296 (probability scale); a score below it points to leakage
+H6_interval_coverage,80% intervals should cover roughly 80% of held-out rows,Baseline intervals are checked here; the final calibrated intervals are built in Step 6
+content_hash,efd63b1e983ad155,Fingerprint of the expectations above (the timestamp is excluded)

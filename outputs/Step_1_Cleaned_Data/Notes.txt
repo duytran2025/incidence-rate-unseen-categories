@@ -1,0 +1,26 @@
+[1] loaded train (833, 9), pred (110, 7)
+[2] schema validated
+[3] target recomputed
+[4] options parsed and de-duplicated
+[5] oddities flagged
+[6] wording compared across geographies
+[7] duplicate groups tagged
+[8] train/prediction overlap checked
+[9] counts reconciled
+[10] wrote 5 CSV files to G:\My Drive\5.Job\Applied Jobs\Tracksuit\Take Home Test\Step_1_Cleaned_Data
+
+Data-quality log summary
+severity  issue                                                                 
+info      broad screener (6+ qualifying options)                                    14
+          open-or-likely flag summary                                                2
+          repeated category-geography                                               62
+          rounding summary                                                           1
+          summary                                                                    2
+          very similar training category name                                        1
+warning   category matches a training category once brackets are removed             4
+          currency tag does not match geography                                      8
+          percentage_3 differs from weight_3/base_weight_3 by more than rounding     1
+          placeholder token in options (e.g. [remove]) removed                       2
+          qualifier text mentions a topic unrelated to the category name             1
+          repeated options removed                                                   1
+          wording differs substantively from the same category in other rows        50

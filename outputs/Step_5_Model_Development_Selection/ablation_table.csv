@@ -1,0 +1,11 @@
+feature_group,ridge_MAE_without,gbm_MAE_without,ridge_change_when_dropped,gbm_change_when_dropped,ridge_change_when_added_to_base,gbm_change_when_added_to_base,verdict
+(reference) FULL model MAE,0.0733,0.0751,,,,,
+(reference) BASE model MAE,0.1526,0.1536,,,,,
+llm_prior,0.1524,0.1454,0.0791,0.0704,-0.0755,-0.0751,helps
+wording,0.0766,0.0758,0.0033,0.0007,0.0,0.0,helps
+geography,0.0758,0.0763,0.0024,0.0012,0.0,0.0,helps
+category_name,0.0752,0.075,0.0019,-0.0,-0.0008,-0.0011,no clear effect
+neighbour_target_encoding,0.0743,0.075,0.001,-0.0001,-0.0071,-0.0035,no clear effect
+neighbour,0.0742,0.0759,0.0009,0.0008,0.0005,-0.0006,no clear effect
+price,0.0729,0.0751,-0.0004,0.0,0.0,0.0,no clear effect
+semantic,0.072,0.0755,-0.0014,0.0005,0.0055,-0.0064,no clear effect
