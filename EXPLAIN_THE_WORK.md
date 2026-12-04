@@ -42,9 +42,9 @@ Step 10  Reproducible repo & submission
 10. **Reproducible repo & submission:** reproducible repository.
 
 # The three ideas that run through everything
-* **Honest validation.** The score that matters is error on categories the model has not seen. A random row split would reuse categories and flatter the result (Step 4: random 0.070 vs grouped 0.075 for the same model).
+* **Honest validation.** The score that matters is error on categories the model has not seen. A random row split would reuse categories and flatter the result.
 * **Noise is separated from signal.** Part of the error cannot be removed, so we know how close to the ceiling we are.
-* **Uncertainty is decomposed.** The interval is built from three named sources, each of which behaves differently as data grows.
+* **Uncertainty is decomposed.** The interval is built from three named sources (i.e. Sampling noise, Replicate noise, and Model uncertainty) - each of which behaves differently as data grows.
 
 # Explaining the work...
 
