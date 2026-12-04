@@ -35,9 +35,9 @@ python run_pipeline.py                                 # regenerates steps 1-9 i
 | Path | Contents |
 |---|---|
 | `predictions.csv` | the deliverable: prediction_id, point_estimate, lower_80, upper_80 |
-| `METHOD.md` | the method and validation write-up |
-| `APPLICATION.md` | the Air Conditioners (Australia to US) answer and trust statement |
 | `EXPLAIN_THE_WORK.md` | the decision behind each step |
+| `APPLICATION.md` | the Air Conditioners (Australia to US) answer and trust statement |
+| 'TRAINING_VALIDATION_SPLIT_EXPECTED_ERROR_AND_INTERVAL.md` | The validation split, the error we expect, and what the interval means
 | `src/` | one script per step (steps 1-9) plus the packaging script (step 10) |
 | `outputs/` | everything the scripts produced, one folder per step |
 | `llm_cache/` | the LLM prior prompts and the answers used; step 3 reads them, so no API call is needed |
