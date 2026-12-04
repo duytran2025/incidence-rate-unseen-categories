@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.key
+.DS_Store
+scratch/
+logs/
+.ipynb_checkpoints/
