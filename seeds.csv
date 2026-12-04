@@ -1,0 +1,12 @@
+file,line,code
+Step_2_Noise_Characterisation.py,79,SEED = 42
+Step_2_Noise_Characterisation.py,499,rng = np.random.default_rng(SEED)
+Step_3_Feature_Engineering.py,74,SEED = 42
+Step_4_Validation_Design.py,87,SEED = 42                      # master random seed (fold building and the inner interval folds)
+Step_4_Validation_Design.py,261,rng = np.random.default_rng(SEED)
+Step_4_Validation_Design.py,511,"rng = np.random.default_rng([SEED, SCHEME_ORDER[scheme], r, f if scheme != SCHEME_GEO else 99])   # determinis"
+Step_5_Model_Development_Selection.py,103,SEED = 42
+Step_5_Model_Development_Selection.py,360,"rng = np.random.default_rng([seed, SCHEME_ORDER[scheme], rep, fold])"
+Step_5_Model_Development_Selection.py,556,rng = np.random.default_rng(SEED)
+Step_7_Final_Fit_Prediction_Validation.py,93,SEED = 42
+Step_7_Final_Fit_Prediction_Validation.py,538,"rng = np.random.default_rng([SEED, 777])"
